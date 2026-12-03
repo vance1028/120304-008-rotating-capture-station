@@ -1,0 +1,166 @@
+{
+  "cameras": [
+    {
+      "id": "c-legacy",
+      "triggerRef": false
+    },
+    {
+      "id": "c-new",
+      "triggerRef": true
+    }
+  ],
+  "plate": [
+    {
+      "id": "plate-a",
+      "kind": "mounted",
+      "unit": "L",
+      "item": "ring-a",
+      "at": 2
+    },
+    {
+      "id": "plate-b",
+      "kind": "settled",
+      "unit": "L",
+      "angle": 45,
+      "span": [
+        8,
+        19
+      ],
+      "trigger": "t4"
+    },
+    {
+      "id": "plate-c",
+      "kind": "removed",
+      "unit": "L",
+      "item": "ring-a",
+      "at": 16
+    },
+    {
+      "id": "plate-d",
+      "kind": "mounted",
+      "unit": "L",
+      "item": "ring-b",
+      "at": 18
+    },
+    {
+      "id": "plate-e",
+      "kind": "mounted",
+      "unit": "R",
+      "item": "ring-a",
+      "at": 20
+    },
+    {
+      "id": "plate-f",
+      "kind": "settled",
+      "unit": "R",
+      "angle": 45,
+      "span": [
+        23,
+        27
+      ],
+      "trigger": "t5"
+    }
+  ],
+  "sync": [
+    {
+      "camera": "c-legacy",
+      "delta": [
+        -2,
+        2
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "f2",
+      "camera": "c-legacy",
+      "unit": "L",
+      "localAt": 17,
+      "shutter": 21
+    },
+    {
+      "id": "f3",
+      "camera": "c-new",
+      "unit": "R",
+      "localAt": 25,
+      "trigger": "t5"
+    }
+  ],
+  "rights": [
+    {
+      "item": "ring-a",
+      "for": "private",
+      "angles": [
+        0,
+        45
+      ]
+    },
+    {
+      "item": "ring-a",
+      "for": "public",
+      "angles": [
+        0
+      ]
+    },
+    {
+      "item": "ring-b",
+      "for": "public",
+      "angles": [
+        0,
+        45
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "id": "pre-a",
+      "item": "ring-a",
+      "kind": "private",
+      "priorAngles": [
+        0
+      ]
+    }
+  ],
+  "shoots": [
+    {
+      "id": "s1",
+      "item": "ring-a",
+      "customer": "A",
+      "required": [
+        0,
+        45
+      ],
+      "area": "private"
+    },
+    {
+      "id": "s2",
+      "item": "ring-b",
+      "customer": "B",
+      "required": [
+        0,
+        45
+      ],
+      "area": "public"
+    },
+    {
+      "id": "s3",
+      "item": "ring-a",
+      "kind": "repeat",
+      "unit": "R",
+      "required": [
+        45
+      ]
+    }
+  ],
+  "release": [
+    {
+      "id": "a1",
+      "kind": "delivered",
+      "package": "pre-a",
+      "for": "buyer-A",
+      "angles": [
+        0
+      ]
+    }
+  ]
+}
