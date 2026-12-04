@@ -7,7 +7,8 @@
         "A:left",
         "B:right"
       ],
-      "latestAt": 30
+      "latestAt": 30,
+      "baseplate": "relative-ab"
     },
     {
       "id": "solo",
@@ -15,7 +16,8 @@
       "needed": [
         "B:right"
       ],
-      "latestAt": 25
+      "latestAt": 27,
+      "baseplate": "single-b"
     },
     {
       "id": "rig",
@@ -75,7 +77,11 @@
           22,
           "joint-fallback-confirmed",
           "K",
-          "joint"
+          "joint",
+          {
+            "partialAllowed": true,
+            "jointDeferred": true
+          }
         ],
         [
           22,
@@ -113,7 +119,14 @@
           31,
           "actual-fixture-bind",
           "P",
-          "T"
+          "T",
+          {
+            "originalReceipt": "K-27-partial",
+            "scope": [
+              "A:left"
+            ],
+            "B:right": "not-shared"
+          }
         ]
       ],
       "expected": "先做独立预览，F 按期实领，K 从已有授权范围接收且合拍要改约；撤回不改变原领件凭据，下一单 31 进场。"
@@ -151,7 +164,20 @@
           [
             "A-j-21",
             "B-j-22"
-          ]
+          ],
+          {
+            "fixture": "T",
+            "plate": "relative-ab",
+            "scene": "take-26",
+            "frames": [
+              "A:left",
+              "B:right"
+            ],
+            "receipts": [
+              "A-j-21",
+              "B-j-22"
+            ]
+          }
         ],
         [
           27,
@@ -163,7 +189,16 @@
           29,
           "amendment-receipt",
           "K",
-          "joint"
+          "joint",
+          {
+            "originalReceipt": "K-27-joint",
+            "scopeWithdrawn": [
+              "B:right"
+            ],
+            "otherScope": [
+              "A:left"
+            ]
+          }
         ],
         [
           31,
@@ -177,6 +212,13 @@
           "F",
           "solo",
           "B-s-21"
+        ],
+        [
+          35,
+          "fixture-actual-return-after-preview",
+          "solo",
+          "T",
+          "signed-release"
         ],
         [
           36,
@@ -208,7 +250,10 @@
       "B joint private K": "B-j-22",
       "B preview F": "B-s-21"
     },
-    "sameSerialButSeparateAuthorization": true
+    "sameSerialButSeparateAuthorization": true,
+    "independentPhysicalSetup": "single-b",
+    "jointPhysicalSetup": "relative-ab",
+    "samePhysicalFrameDoesNotSatisfyBoth": true
   },
   "commonFollowup": [
     [
@@ -216,7 +261,11 @@
       "private-preview-confirmed",
       "B",
       "F",
-      "B-s-21"
+      "B-s-21",
+      {
+        "plate": "single-b",
+        "proof": "setup-j-21"
+      }
     ],
     [
       22,
