@@ -69,71 +69,200 @@
     }
   ],
   "branches": [
+    {
+      "observed": [
+        [
+          22,
+          "joint-fallback-confirmed",
+          "K",
+          "joint"
+        ],
+        [
+          22,
+          "actual-fixture-in-use",
+          "solo",
+          "T"
+        ],
+        [
+          26,
+          "captured-and-handed",
+          "B",
+          "F",
+          "B-s-21"
+        ],
+        [
+          27,
+          "actual-fixture-release",
+          "solo",
+          "T"
+        ],
+        [
+          27,
+          "partial-original-preview-receipt",
+          "K",
+          "joint",
+          "A-j-21"
+        ],
+        [
+          29,
+          "amendment-receipt",
+          "K",
+          "joint"
+        ],
+        [
+          31,
+          "actual-fixture-bind",
+          "P",
+          "T"
+        ]
+      ],
+      "expected": "先做独立预览，F 按期实领，K 从已有授权范围接收且合拍要改约；撤回不改变原领件凭据，下一单 31 进场。"
+    },
+    {
+      "observed": [
+        [
+          22,
+          "solo-delivery-change-signed",
+          "F",
+          "solo",
+          [
+            31,
+            36
+          ]
+        ],
+        [
+          22,
+          "actual-fixture-in-use",
+          "joint",
+          "T"
+        ],
+        [
+          26,
+          "matched-angle-proof",
+          "camera",
+          "joint",
+          "T"
+        ],
+        [
+          27,
+          "actual-joint-pickup",
+          "K",
+          "joint",
+          [
+            "A-j-21",
+            "B-j-22"
+          ]
+        ],
+        [
+          27,
+          "actual-fixture-release",
+          "joint",
+          "T"
+        ],
+        [
+          29,
+          "amendment-receipt",
+          "K",
+          "joint"
+        ],
+        [
+          31,
+          "actual-fixture-bind",
+          "solo",
+          "T"
+        ],
+        [
+          35,
+          "actual-solo-pickup",
+          "F",
+          "solo",
+          "B-s-21"
+        ],
+        [
+          36,
+          "actual-fixture-bind",
+          "P",
+          "T"
+        ]
+      ],
+      "expected": "同意改期后联合取景用真实共同实物和双授权让 K 拿到组合，撤回后可补注。F 晚一轮实际拿到独立预览，下一单取得已实归夹具后进场。"
+    }
+  ],
+  "sharedOperationalFacts": {
+    "fixture": "T",
+    "time": [
+      22,
+      27
+    ],
+    "capturesBeforeBothDeadlines": 1,
+    "captureLength": 4,
+    "independentDeadline": 27,
+    "jointDeadline": 30,
+    "nextWindow": [
+      31,
+      36
+    ],
+    "jointEvidence": "A:left and B:right same proven mounted scene",
+    "consent": {
+      "A joint": "A-j-21",
+      "B joint private K": "B-j-22",
+      "B preview F": "B-s-21"
+    },
+    "sameSerialButSeparateAuthorization": true
+  },
+  "commonFollowup": [
     [
-      {
-        "kind": "reserved",
-        "rig": "T",
-        "clip": "solo",
-        "at": 21
-      },
-      {
-        "kind": "captured",
-        "owner": "B",
-        "clip": "solo",
-        "angle": "right",
-        "at": 23
-      },
-      {
-        "kind": "received",
-        "clip": "solo",
-        "at": 25
-      },
-      {
-        "kind": "partial-account-accepted",
-        "clip": "joint",
-        "at": 26
-      },
-      {
-        "kind": "next-setup",
-        "rig": "T",
-        "at": 27
-      }
+      21,
+      "private-preview-confirmed",
+      "B",
+      "F",
+      "B-s-21"
     ],
     [
-      {
-        "kind": "joint-private-share-accepted",
-        "owner": "B",
-        "customer": "K",
-        "at": 22
-      },
-      {
-        "kind": "reserved",
-        "rig": "T",
-        "clip": "joint",
-        "at": 22
-      },
-      {
-        "kind": "captured",
-        "owner": "B",
-        "clip": "joint",
-        "angle": "right",
-        "at": 24
-      },
-      {
-        "kind": "received",
-        "clip": "joint",
-        "customer": "K",
-        "scope": [
-          "A:left",
-          "B:right"
-        ],
-        "at": 26
-      },
-      {
-        "kind": "late-preview-accepted",
-        "clip": "solo",
-        "at": 27
-      }
+      22,
+      "joint-private-authorized",
+      "B",
+      "K",
+      "B-j-22"
+    ],
+    [
+      22,
+      "joint-private-authorized",
+      "A",
+      "K",
+      "A-j-21"
+    ],
+    [
+      22,
+      "F-and-K-both-available-for-later-confirmation",
+      "desk",
+      "T"
+    ],
+    [
+      26,
+      "actual-pickup-request",
+      "F",
+      "solo"
+    ],
+    [
+      27,
+      "actual-pickup-request",
+      "K",
+      "joint"
+    ],
+    [
+      28,
+      "joint-authorization-withdrawal",
+      "B",
+      "K",
+      "B-j-22"
+    ],
+    [
+      31,
+      "new-shoot-request",
+      "P",
+      "T"
     ]
-  ]
+  ],
+  "sampleFormat": "事件采用合成时钟。每组办理单独从共同前序开始，接收相同的 commonFollowup，observed 只描述各次特有的确认与实际执行。数组项顺序是时间、动作、办理人或来源、对象、可选凭据。"
 }
