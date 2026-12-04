@@ -18,3 +18,7 @@
 从 GET /events 读取来件，以 stream 标明资料顶层的数组名。after 是已读取条数，从 0 开始，limit 为本页最多读多少条。该端点返回 stream、items、next、complete。items 每项有 offset 和原 event。偏移用于重复读取，不是设备动作号或时间。
 
 向 POST /commands 发送 JSON，包含请求 id 和 data。替身把原始来件输出到标准输出，用 HTTP 202 及同一个 id 回复 received。这只是传输收讫；设备实况和动作结果以各业务来件为准。
+
+## 交付场景来件
+
+handover-scenario.json 单独用来联调。prefix 按数组顺序到达，branches 中的两组后续只分别发生。T 一个窗口仅做一次取景，组合用途和独立取景各留原承诺。private-preview 的授权不能自动当公开目录，授权接收和实显素材按各分支事实办理。

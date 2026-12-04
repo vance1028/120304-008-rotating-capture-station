@@ -1,0 +1,139 @@
+{
+  "slots": [
+    {
+      "id": "joint",
+      "clip": "AB",
+      "needed": [
+        "A:left",
+        "B:right"
+      ],
+      "latestAt": 30
+    },
+    {
+      "id": "solo",
+      "clip": "B",
+      "needed": [
+        "B:right"
+      ],
+      "latestAt": 25
+    },
+    {
+      "id": "rig",
+      "fixture": "T",
+      "usableSpan": [
+        21,
+        27
+      ],
+      "rounds": 1
+    }
+  ],
+  "prefix": [
+    {
+      "kind": "old-preview-received",
+      "clip": "joint",
+      "customer": "K",
+      "scope": [
+        "A:left"
+      ],
+      "at": 17
+    },
+    {
+      "kind": "moved",
+      "rig": "T",
+      "from": "A",
+      "to": "B",
+      "at": 19
+    },
+    {
+      "kind": "ready-to-retake",
+      "rig": "T",
+      "candidate": [
+        "joint",
+        "solo"
+      ],
+      "at": 21
+    },
+    {
+      "kind": "scope-authorized",
+      "owner": "B",
+      "allowed": [
+        "private-preview"
+      ],
+      "at": 21
+    },
+    {
+      "kind": "receipt-still-open",
+      "clip": "joint",
+      "customer": "K",
+      "at": 21
+    }
+  ],
+  "branches": [
+    [
+      {
+        "kind": "reserved",
+        "rig": "T",
+        "clip": "solo",
+        "at": 21
+      },
+      {
+        "kind": "captured",
+        "owner": "B",
+        "clip": "solo",
+        "angle": "right",
+        "at": 23
+      },
+      {
+        "kind": "received",
+        "clip": "solo",
+        "at": 25
+      },
+      {
+        "kind": "partial-account-accepted",
+        "clip": "joint",
+        "at": 26
+      },
+      {
+        "kind": "next-setup",
+        "rig": "T",
+        "at": 27
+      }
+    ],
+    [
+      {
+        "kind": "joint-private-share-accepted",
+        "owner": "B",
+        "customer": "K",
+        "at": 22
+      },
+      {
+        "kind": "reserved",
+        "rig": "T",
+        "clip": "joint",
+        "at": 22
+      },
+      {
+        "kind": "captured",
+        "owner": "B",
+        "clip": "joint",
+        "angle": "right",
+        "at": 24
+      },
+      {
+        "kind": "received",
+        "clip": "joint",
+        "customer": "K",
+        "scope": [
+          "A:left",
+          "B:right"
+        ],
+        "at": 26
+      },
+      {
+        "kind": "late-preview-accepted",
+        "clip": "solo",
+        "at": 27
+      }
+    ]
+  ]
+}
