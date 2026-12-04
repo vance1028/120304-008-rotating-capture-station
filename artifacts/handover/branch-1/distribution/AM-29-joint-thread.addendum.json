@@ -1,0 +1,43 @@
+{
+  "id": "AM-29-joint-thread",
+  "type": "scope-annotation-addendum",
+  "status": "received",
+  "issuedAt": 28,
+  "receivedAt": 29,
+  "channel": "local-handover-desk",
+  "basis": {
+    "eventKind": "joint-authorization-withdrawal",
+    "eventSeq": 16,
+    "at": 28,
+    "credential": "B-j-22",
+    "owner": "B",
+    "grantee": "K",
+    "withdrawnScopes": [
+      "B:right"
+    ]
+  },
+  "targetKind": "catalog-thread",
+  "originalReceiptId": null,
+  "originalReceiptHash": null,
+  "originalFrameHashes": [],
+  "changes": [
+    {
+      "op": "withdraw-scope-annotation",
+      "credential": "B-j-22",
+      "removedScopes": [
+        "B:right"
+      ],
+      "effect": "授权自撤回时刻起失效；仅影响该授权对应范围"
+    },
+    {
+      "op": "retain-scope",
+      "scopes": [
+        "A:left"
+      ],
+      "effect": "其余授权范围与原领件凭据不变"
+    }
+  ],
+  "annotationText": "补注：联合目录线程中 B-j-22（B:right）授权于 t=28 收回；已交付的 A:left 部分预览凭据不变，合拍组合须凭新的共同授权与同场景取景后再引用。",
+  "receiptEventSeq": 17,
+  "confirmationArgs": null
+}

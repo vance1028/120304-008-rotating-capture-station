@@ -1,0 +1,73 @@
+{
+  "document": "local-handover-preview-package",
+  "packageId": "PKG-F-26-solo",
+  "receiptId": "F-26-solo",
+  "kind": "independent-preview-delivery",
+  "recipient": "F",
+  "deliveredAt": 26,
+  "branchId": "branch-1",
+  "clip": "solo",
+  "scope": [
+    "B:right"
+  ],
+  "authorizationAtDelivery": [
+    {
+      "id": "B-s-21",
+      "found": true,
+      "owner": "B",
+      "grantee": "F",
+      "purpose": "independent-preview-private",
+      "segment": "B:right",
+      "scope": "private-preview",
+      "grantedAt": 21,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 4
+    }
+  ],
+  "credentialRefs": [
+    "B-s-21"
+  ],
+  "physicalEvidence": {
+    "takeId": "take-solo-26",
+    "plateId": "single-b",
+    "plateKind": "single-standard",
+    "occupationId": "OCC-solo-22",
+    "interval": [
+      22,
+      26
+    ],
+    "relativeMeasurement": null,
+    "cameraWitness": {
+      "id": "cam-syn-takesolo26",
+      "triggerRef": true,
+      "trigger": "trg-take-solo-26"
+    }
+  },
+  "frameArtifacts": [
+    {
+      "frameId": "take-solo-26-B-right",
+      "fileBase": "take-solo-26-B-right",
+      "takeId": "take-solo-26",
+      "angleLabel": "B:right",
+      "files": {
+        "svg": "take-solo-26-B-right.svg",
+        "png": "take-solo-26-B-right.png"
+      },
+      "svgSha256": "fb91d04a9aed67abb0a5d01f9b017459b7f1a3fc9f95552ff0ed2e068f6ed8c6",
+      "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+      "width": 520,
+      "height": 300,
+      "filePaths": {
+        "svg": "frames/take-solo-26-B-right.svg",
+        "png": "frames/take-solo-26-B-right.png"
+      }
+    }
+  ],
+  "integrity": {
+    "receiptRecordHash": "8e2d26d7ef2f1451197e98c21c41165e4e164d29d3441c81b93f3824cb7430a0",
+    "sourceEventHash": "3015f43dbfed093907f10ff4a7a1f27164ce55fd99e5c03597426b4255c8d714",
+    "ledgerChainOk": true
+  },
+  "note": "合成静态帧（SVG/PNG），无视频；帧哈希与交付当时授权快照绑定。"
+}

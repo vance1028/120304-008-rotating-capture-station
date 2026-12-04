@@ -1,0 +1,75 @@
+{
+  "branchId": "branch-1",
+  "items": [
+    {
+      "id": "DLV-F-26-solo",
+      "kind": "preview-package",
+      "recipient": "F",
+      "channel": "local-handover-desk",
+      "at": 26,
+      "packageId": "PKG-F-26-solo",
+      "receiptId": "F-26-solo",
+      "credentialRefs": [
+        "B-s-21"
+      ],
+      "frameArtifacts": [
+        {
+          "frameId": "take-solo-26-B-right",
+          "fileBase": "take-solo-26-B-right",
+          "takeId": "take-solo-26",
+          "angleLabel": "B:right",
+          "files": {
+            "svg": "take-solo-26-B-right.svg",
+            "png": "take-solo-26-B-right.png"
+          },
+          "svgSha256": "fb91d04a9aed67abb0a5d01f9b017459b7f1a3fc9f95552ff0ed2e068f6ed8c6",
+          "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+          "width": 520,
+          "height": 300
+        }
+      ],
+      "status": "received-by-recipient",
+      "summary": "F 领取 independent-preview-delivery（B:right）"
+    },
+    {
+      "id": "DLV-K-27-partial",
+      "kind": "preview-package",
+      "recipient": "K",
+      "channel": "local-handover-desk",
+      "at": 27,
+      "packageId": "PKG-K-27-partial",
+      "receiptId": "K-27-partial",
+      "credentialRefs": [
+        "A-j-21"
+      ],
+      "frameArtifacts": [
+        {
+          "frameId": "take-a-segment-27-A-left",
+          "fileBase": "take-a-segment-27-A-left",
+          "takeId": "take-a-segment-27",
+          "angleLabel": "A:left",
+          "files": {
+            "svg": "take-a-segment-27-A-left.svg",
+            "png": "take-a-segment-27-A-left.png"
+          },
+          "svgSha256": "55074c2a8efd172ab1fb3afab28ad222b68276020b27880b453b0054fb6368c2",
+          "pngSha256": "e08fa343cceca0b41b7f91aaddb9f06cd7f731784cc48c97ec8dc0711804e11a",
+          "width": 520,
+          "height": 300
+        }
+      ],
+      "status": "received-by-recipient",
+      "summary": "K 领取 partial-original-preview-receipt（A:left）"
+    },
+    {
+      "id": "DLV-AM-29-joint-thread",
+      "kind": "amendment-addendum",
+      "recipient": "K",
+      "channel": "local-handover-desk",
+      "at": 28,
+      "amendmentId": "AM-29-joint-thread",
+      "status": "received-by-recipient",
+      "summary": "补注：联合目录线程中 B-j-22（B:right）授权于 t=28 收回；已交付的 A:left 部分预览凭据不变，合拍组合须凭新的共同授权与同场景取景后再引用。"
+    }
+  ]
+}

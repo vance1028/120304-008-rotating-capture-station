@@ -1,0 +1,394 @@
+{
+  "source": "inputs.json (device-station streams)",
+  "cameraCount": 2,
+  "findings": [
+    {
+      "id": "plate-fact-streams",
+      "severity": "info",
+      "title": "底板在位与稳定角度由独立事实提供",
+      "detail": {
+        "mounted": [
+          {
+            "id": "plate-a",
+            "item": "ring-a",
+            "unit": "L",
+            "at": 2
+          },
+          {
+            "id": "plate-d",
+            "item": "ring-b",
+            "unit": "L",
+            "at": 18
+          },
+          {
+            "id": "plate-e",
+            "item": "ring-a",
+            "unit": "R",
+            "at": 20
+          }
+        ],
+        "settled": [
+          {
+            "id": "plate-b",
+            "unit": "L",
+            "angle": 45,
+            "span": [
+              8,
+              19
+            ],
+            "trigger": "t4"
+          },
+          {
+            "id": "plate-f",
+            "unit": "R",
+            "angle": 45,
+            "span": [
+              23,
+              27
+            ],
+            "trigger": "t5"
+          }
+        ],
+        "removed": [
+          {
+            "id": "plate-c",
+            "item": "ring-a",
+            "unit": "L",
+            "at": 16
+          }
+        ]
+      }
+    },
+    {
+      "id": "trigger-chain-plate-b",
+      "severity": "warning",
+      "title": "触发链 t4（plate-b）未闭合",
+      "detail": {
+        "plate": "plate-b",
+        "trigger": "t4",
+        "unit": "L",
+        "angle": 45,
+        "span": [
+          8,
+          19
+        ],
+        "frame": null,
+        "camera": null,
+        "cameraTriggerRef": null,
+        "unitMatch": null,
+        "frameLocalAtInSettledSpan": null,
+        "closed": false,
+        "verdict": "open",
+        "reason": "稳定角度有事实但没有同触发编号的帧"
+      }
+    },
+    {
+      "id": "trigger-chain-plate-f",
+      "severity": "ok",
+      "title": "触发链 t5（plate-f）闭合",
+      "detail": {
+        "plate": "plate-f",
+        "trigger": "t5",
+        "unit": "R",
+        "angle": 45,
+        "span": [
+          23,
+          27
+        ],
+        "frame": "f3",
+        "camera": "c-new",
+        "cameraTriggerRef": true,
+        "unitMatch": true,
+        "frameLocalAtInSettledSpan": true,
+        "closed": true,
+        "verdict": "closed",
+        "reason": "触发-稳定角度-帧三者闭合"
+      }
+    },
+    {
+      "id": "clock-reconciliation",
+      "severity": "info",
+      "title": "相机时钟偏移按台架时标解释",
+      "detail": [
+        {
+          "frame": "f2",
+          "camera": "c-legacy",
+          "localAt": 17,
+          "shutter": 21,
+          "delta": [
+            -2,
+            2
+          ],
+          "rigWindow": [
+            15,
+            19
+          ],
+          "hasTrigger": false,
+          "cameraTriggerRef": false,
+          "note": "按同一演练台架时标解释偏移带；无 triggerRef 的相机不能把帧回链到 settled 触发"
+        },
+        {
+          "frame": "f3",
+          "camera": "c-new",
+          "reconciled": false,
+          "reason": "无同步偏移记录"
+        }
+      ]
+    },
+    {
+      "id": "rights-s1",
+      "severity": "ok",
+      "title": "拍摄单 s1（ring-a/private）角度授权全覆盖",
+      "detail": {
+        "shoot": "s1",
+        "item": "ring-a",
+        "customer": "A",
+        "area": "private",
+        "required": [
+          0,
+          45
+        ],
+        "grantedAngles": [
+          0,
+          45
+        ],
+        "missing": [],
+        "covered": true
+      }
+    },
+    {
+      "id": "rights-s2",
+      "severity": "ok",
+      "title": "拍摄单 s2（ring-b/public）角度授权全覆盖",
+      "detail": {
+        "shoot": "s2",
+        "item": "ring-b",
+        "customer": "B",
+        "area": "public",
+        "required": [
+          0,
+          45
+        ],
+        "grantedAngles": [
+          0,
+          45
+        ],
+        "missing": [],
+        "covered": true
+      }
+    },
+    {
+      "id": "rights-s3",
+      "severity": "ok",
+      "title": "拍摄单 s3（ring-a/private）角度授权全覆盖",
+      "detail": {
+        "shoot": "s3",
+        "item": "ring-a",
+        "customer": null,
+        "area": "private",
+        "required": [
+          45
+        ],
+        "grantedAngles": [
+          0,
+          45
+        ],
+        "missing": [],
+        "covered": true
+      }
+    },
+    {
+      "id": "delivered-a1",
+      "severity": "ok",
+      "title": "已交预览 pre-a -> buyer-A 的授权与实物可查回",
+      "detail": {
+        "releaseId": "a1",
+        "kind": "delivered",
+        "package": "pre-a",
+        "recipient": "buyer-A",
+        "angles": [
+          0
+        ],
+        "delivery": {
+          "id": "pre-a",
+          "item": "ring-a",
+          "kind": "private",
+          "priorAngles": [
+            0
+          ]
+        },
+        "authorization": {
+          "item": "ring-a",
+          "for": "private",
+          "angles": [
+            0,
+            45
+          ]
+        },
+        "anglesWithinRights": true,
+        "pendingAngles": [
+          45,
+          45
+        ]
+      }
+    }
+  ],
+  "triggerChains": [
+    {
+      "plate": "plate-b",
+      "trigger": "t4",
+      "unit": "L",
+      "angle": 45,
+      "span": [
+        8,
+        19
+      ],
+      "frame": null,
+      "camera": null,
+      "cameraTriggerRef": null,
+      "unitMatch": null,
+      "frameLocalAtInSettledSpan": null,
+      "closed": false,
+      "verdict": "open",
+      "reason": "稳定角度有事实但没有同触发编号的帧"
+    },
+    {
+      "plate": "plate-f",
+      "trigger": "t5",
+      "unit": "R",
+      "angle": 45,
+      "span": [
+        23,
+        27
+      ],
+      "frame": "f3",
+      "camera": "c-new",
+      "cameraTriggerRef": true,
+      "unitMatch": true,
+      "frameLocalAtInSettledSpan": true,
+      "closed": true,
+      "verdict": "closed",
+      "reason": "触发-稳定角度-帧三者闭合"
+    }
+  ],
+  "clockReconciliation": [
+    {
+      "frame": "f2",
+      "camera": "c-legacy",
+      "localAt": 17,
+      "shutter": 21,
+      "delta": [
+        -2,
+        2
+      ],
+      "rigWindow": [
+        15,
+        19
+      ],
+      "hasTrigger": false,
+      "cameraTriggerRef": false,
+      "note": "按同一演练台架时标解释偏移带；无 triggerRef 的相机不能把帧回链到 settled 触发"
+    },
+    {
+      "frame": "f3",
+      "camera": "c-new",
+      "reconciled": false,
+      "reason": "无同步偏移记录"
+    }
+  ],
+  "rightsCoverage": [
+    {
+      "shoot": "s1",
+      "item": "ring-a",
+      "customer": "A",
+      "area": "private",
+      "required": [
+        0,
+        45
+      ],
+      "grantedAngles": [
+        0,
+        45
+      ],
+      "missing": [],
+      "covered": true
+    },
+    {
+      "shoot": "s2",
+      "item": "ring-b",
+      "customer": "B",
+      "area": "public",
+      "required": [
+        0,
+        45
+      ],
+      "grantedAngles": [
+        0,
+        45
+      ],
+      "missing": [],
+      "covered": true
+    },
+    {
+      "shoot": "s3",
+      "item": "ring-a",
+      "customer": null,
+      "area": "private",
+      "required": [
+        45
+      ],
+      "grantedAngles": [
+        0,
+        45
+      ],
+      "missing": [],
+      "covered": true
+    }
+  ],
+  "deliveredPreviews": [
+    {
+      "releaseId": "a1",
+      "kind": "delivered",
+      "package": "pre-a",
+      "recipient": "buyer-A",
+      "angles": [
+        0
+      ],
+      "delivery": {
+        "id": "pre-a",
+        "item": "ring-a",
+        "kind": "private",
+        "priorAngles": [
+          0
+        ]
+      },
+      "authorization": {
+        "item": "ring-a",
+        "for": "private",
+        "angles": [
+          0,
+          45
+        ]
+      },
+      "anglesWithinRights": true,
+      "pendingAngles": [
+        45,
+        45
+      ]
+    }
+  ],
+  "summary": {
+    "closedTriggerChains": [
+      "plate-f"
+    ],
+    "openTriggerChains": [
+      {
+        "plate": "plate-b",
+        "reason": "稳定角度有事实但没有同触发编号的帧"
+      }
+    ],
+    "deliveredPreviewCount": 1,
+    "chainOk": true
+  },
+  "inputHash": "6393460cf7e85c44749da4bbe99b898ca1b9a0eaa4715c6dedc73530256e1e1b"
+}

@@ -1,0 +1,53 @@
+{
+  "query": "P",
+  "found": true,
+  "kind": "shoot-order-entry",
+  "title": "新拍摄单 P 的夹具进场门",
+  "branchId": "branch-1",
+  "request": {
+    "id": "ORDER-P",
+    "order": "P",
+    "kind": "new-shoot-order",
+    "at": 31,
+    "rig": "T",
+    "status": "requested",
+    "sourceSeq": 18
+  },
+  "scheduleDecision": {
+    "order": "P",
+    "requestedAt": 31,
+    "earliestEntryAt": 31,
+    "observedBindAt": 31,
+    "gate": [
+      "新单请求到达 t=31",
+      "夹具在 t=31 首次满足“已实归且可绑定”"
+    ],
+    "matchesObserved": true
+  },
+  "fixtureSegments": [
+    {
+      "id": "OCC-P-31",
+      "occupant": "P",
+      "rig": "T",
+      "startAt": 31,
+      "endAt": null,
+      "startKind": "actual-fixture-bind",
+      "startEventSeq": 19,
+      "endEventSeq": null,
+      "releaseMode": null,
+      "context": {
+        "originalReceipt": "K-27-partial",
+        "scope": [
+          "A:left"
+        ],
+        "B:right": "not-shared"
+      },
+      "status": "occupied"
+    }
+  ],
+  "integrity": {
+    "ledgerChainOk": true,
+    "ledgerEntries": 35,
+    "failedChecks": []
+  }
+}

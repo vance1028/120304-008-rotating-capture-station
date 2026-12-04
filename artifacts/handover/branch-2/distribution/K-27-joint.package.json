@@ -1,0 +1,112 @@
+{
+  "document": "local-handover-preview-package",
+  "packageId": "PKG-K-27-joint",
+  "receiptId": "K-27-joint",
+  "kind": "combined-catalog-reception",
+  "recipient": "K",
+  "deliveredAt": 27,
+  "branchId": "branch-2",
+  "clip": "joint",
+  "scope": [
+    "A:left",
+    "B:right"
+  ],
+  "authorizationAtDelivery": [
+    {
+      "id": "A-j-21",
+      "found": true,
+      "owner": "A",
+      "grantee": "K",
+      "purpose": "joint-private-catalog",
+      "segment": "A:left",
+      "scope": "joint-private",
+      "grantedAt": 22,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 7
+    },
+    {
+      "id": "B-j-22",
+      "found": true,
+      "owner": "B",
+      "grantee": "K",
+      "purpose": "joint-private-catalog",
+      "segment": "B:right",
+      "scope": "joint-private",
+      "grantedAt": 22,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 6
+    }
+  ],
+  "credentialRefs": [
+    "A-j-21",
+    "B-j-22"
+  ],
+  "physicalEvidence": {
+    "takeId": "take-26",
+    "plateId": "relative-ab",
+    "plateKind": "relative-double",
+    "occupationId": "OCC-joint-22",
+    "interval": [
+      22,
+      26
+    ],
+    "relativeMeasurement": {
+      "axis": "relative-x",
+      "spanMm": 120,
+      "gapMm": 64,
+      "measuredFrom": "take-26",
+      "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+    },
+    "cameraWitness": {
+      "id": "cam-syn-take26",
+      "triggerRef": true,
+      "trigger": "trg-take-26"
+    }
+  },
+  "frameArtifacts": [
+    {
+      "frameId": "take-26-A-left",
+      "fileBase": "take-26-A-left",
+      "takeId": "take-26",
+      "angleLabel": "A:left",
+      "files": {
+        "svg": "take-26-A-left.svg",
+        "png": "take-26-A-left.png"
+      },
+      "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+      "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+      "width": 520,
+      "height": 300,
+      "filePaths": {
+        "svg": "frames/take-26-A-left.svg",
+        "png": "frames/take-26-A-left.png"
+      }
+    },
+    {
+      "frameId": "take-26-B-right",
+      "fileBase": "take-26-B-right",
+      "takeId": "take-26",
+      "angleLabel": "B:right",
+      "files": {
+        "svg": "take-26-B-right.svg",
+        "png": "take-26-B-right.png"
+      },
+      "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+      "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+      "width": 520,
+      "height": 300,
+      "filePaths": {
+        "svg": "frames/take-26-B-right.svg",
+        "png": "frames/take-26-B-right.png"
+      }
+    }
+  ],
+  "integrity": {
+    "receiptRecordHash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20",
+    "sourceEventHash": "44716f6d1c018f673d518b0322ea71cd80e116785600a45e8c6cf762c483a555",
+    "ledgerChainOk": true
+  },
+  "note": "合成静态帧（SVG/PNG），无视频；帧哈希与交付当时授权快照绑定。"
+}

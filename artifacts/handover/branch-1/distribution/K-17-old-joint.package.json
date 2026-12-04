@@ -1,0 +1,25 @@
+{
+  "document": "local-handover-preview-package",
+  "receiptId": "K-17-old-joint",
+  "kind": "legacy-delivered-preview",
+  "recipient": "K",
+  "deliveredAt": 17,
+  "branchId": "branch-1",
+  "clip": "joint",
+  "scope": [
+    "A:left"
+  ],
+  "authorizationAtDelivery": [],
+  "credentialRefs": [],
+  "physicalEvidence": {
+    "lineage": "incoming delivery fact",
+    "sourceEventHash": "d514708fa6cd53d6e603aeb56371d0233f174edbf6419d510d784d475e5e8129"
+  },
+  "frameArtifacts": [],
+  "integrity": {
+    "receiptRecordHash": "7d9d62ac5404ec1d3fad9a702c9e45b8388577309ac4c5203f818dc58e7fbcc9",
+    "sourceEventHash": "d514708fa6cd53d6e603aeb56371d0233f174edbf6419d510d784d475e5e8129",
+    "ledgerChainOk": true
+  },
+  "note": "合成静态帧（SVG/PNG），无视频；帧哈希与交付当时授权快照绑定。"
+}

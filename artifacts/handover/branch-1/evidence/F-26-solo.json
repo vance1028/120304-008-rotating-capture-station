@@ -1,0 +1,99 @@
+{
+  "query": "F-26-solo",
+  "found": true,
+  "kind": "receipt-evidence",
+  "title": "领取回执 F-26-solo（F · t=26）",
+  "branchId": "branch-1",
+  "delivery": {
+    "id": "F-26-solo",
+    "kind": "independent-preview-delivery",
+    "recipient": "F",
+    "at": 26,
+    "packageId": "PKG-F-26-solo",
+    "clip": "solo",
+    "credentialRefs": [
+      "B-s-21"
+    ],
+    "scope": [
+      "B:right"
+    ],
+    "frameArtifacts": [
+      {
+        "frameId": "take-solo-26-B-right",
+        "fileBase": "take-solo-26-B-right",
+        "takeId": "take-solo-26",
+        "angleLabel": "B:right",
+        "files": {
+          "svg": "take-solo-26-B-right.svg",
+          "png": "take-solo-26-B-right.png"
+        },
+        "svgSha256": "fb91d04a9aed67abb0a5d01f9b017459b7f1a3fc9f95552ff0ed2e068f6ed8c6",
+        "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+        "width": 520,
+        "height": 300
+      }
+    ],
+    "authSnapshot": [
+      {
+        "id": "B-s-21",
+        "found": true,
+        "owner": "B",
+        "grantee": "F",
+        "purpose": "independent-preview-private",
+        "segment": "B:right",
+        "scope": "private-preview",
+        "grantedAt": 21,
+        "withdrawnAt": null,
+        "stateAtDelivery": "active-at-delivery",
+        "sourceSeq": 4
+      }
+    ],
+    "captureTakeId": "take-solo-26",
+    "extraEvidence": null,
+    "status": "received",
+    "amendmentIds": [],
+    "redeliveries": [],
+    "sourceEventSeq": 12,
+    "eventHash": "3015f43dbfed093907f10ff4a7a1f27164ce55fd99e5c03597426b4255c8d714",
+    "recordHash": "8e2d26d7ef2f1451197e98c21c41165e4e164d29d3441c81b93f3824cb7430a0"
+  },
+  "authorizationAtDelivery": [
+    {
+      "id": "B-s-21",
+      "found": true,
+      "owner": "B",
+      "grantee": "F",
+      "purpose": "independent-preview-private",
+      "segment": "B:right",
+      "scope": "private-preview",
+      "grantedAt": 21,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 4
+    }
+  ],
+  "capture": {
+    "takeId": "take-solo-26",
+    "plateId": "single-b",
+    "frames": [
+      {
+        "frameId": "take-solo-26-B-right",
+        "fileBase": "take-solo-26-B-right",
+        "angleLabel": "B:right",
+        "files": {
+          "svg": "take-solo-26-B-right.svg",
+          "png": "take-solo-26-B-right.png"
+        },
+        "svgSha256": "fb91d04a9aed67abb0a5d01f9b017459b7f1a3fc9f95552ff0ed2e068f6ed8c6",
+        "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f"
+      }
+    ],
+    "relativeMeasurement": null
+  },
+  "amendments": [],
+  "integrity": {
+    "ledgerChainOk": true,
+    "ledgerEntries": 35,
+    "failedChecks": []
+  }
+}

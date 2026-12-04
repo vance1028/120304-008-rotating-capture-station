@@ -1,0 +1,32 @@
+{
+  "query": "K-17-old-joint",
+  "found": true,
+  "kind": "receipt-evidence",
+  "title": "领取回执 K-17-old-joint（K · t=17）",
+  "branchId": "branch-1",
+  "delivery": {
+    "id": "K-17-old-joint",
+    "kind": "legacy-delivered-preview",
+    "recipient": "K",
+    "clip": "joint",
+    "at": 17,
+    "scope": [
+      "A:left"
+    ],
+    "credentialRefs": [],
+    "frameArtifacts": [],
+    "authSnapshot": [],
+    "status": "received-before-window",
+    "sourceEventSeq": 0,
+    "eventHash": "d514708fa6cd53d6e603aeb56371d0233f174edbf6419d510d784d475e5e8129",
+    "recordHash": "7d9d62ac5404ec1d3fad9a702c9e45b8388577309ac4c5203f818dc58e7fbcc9"
+  },
+  "authorizationAtDelivery": [],
+  "capture": null,
+  "amendments": [],
+  "integrity": {
+    "ledgerChainOk": true,
+    "ledgerEntries": 35,
+    "failedChecks": []
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "query": "B-s-21",
+  "found": true,
+  "kind": "delivered-independent-preview",
+  "title": "已交独立预览 B-s-21：B 档商品 → 指定客人 F（约定单件标准底板 single-b）",
+  "branchId": "branch-1",
+  "answer": "独立预览凭据 B-s-21 于 t=26 对收件人 F 完成领取；授权基础是 t=21 的 private-preview 范围授权与 t=21 的具体预览约定（装夹证据 setup-j-21，底板 single-b）。未发生改期，在原期限 t=27 前交付。t=28 收回的是 B-j-22（B 对 K 的联合私享 B:right），与 B-s-21 对 F 的独立预览是不同授权，撤回不波及本件。",
+  "delivery": {
+    "receiptId": "F-26-solo",
+    "kind": "independent-preview-delivery",
+    "recipient": "F",
+    "deliveredAt": 26,
+    "packageId": "PKG-F-26-solo",
+    "scope": [
+      "B:right"
+    ],
+    "status": "received",
+    "sourceEventHash": "3015f43dbfed093907f10ff4a7a1f27164ce55fd99e5c03597426b4255c8d714",
+    "recordHash": "8e2d26d7ef2f1451197e98c21c41165e4e164d29d3441c81b93f3824cb7430a0",
+    "redeliveries": []
+  },
+  "authorizationAtDelivery": [
+    {
+      "id": "B-s-21",
+      "found": true,
+      "owner": "B",
+      "grantee": "F",
+      "purpose": "independent-preview-private",
+      "segment": "B:right",
+      "scope": "private-preview",
+      "grantedAt": 21,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 4
+    }
+  ],
+  "authorizationChain": {
+    "scopeGrant": {
+      "id": "SCOPE-B-private-preview-21",
+      "owner": "B",
+      "scope": [
+        "private-preview"
+      ],
+      "at": 21
+    },
+    "previewCredential": {
+      "id": "B-s-21",
+      "owner": "B",
+      "grantee": "F",
+      "at": 21,
+      "plate": "single-b",
+      "setupProof": "setup-j-21",
+      "status": "delivered",
+      "rescheduleWindow": null,
+      "consentId": null
+    },
+    "rescheduleConsent": null,
+    "unaffectedByWithdrawal": {
+      "withdrawnCredential": "B-j-22",
+      "withdrawnAt": 28,
+      "scopes": [
+        "B:right"
+      ],
+      "principle": "撤回只影响相应授权"
+    }
+  },
+  "physicalBasis": {
+    "contractualSetup": {
+      "slot": "solo",
+      "requiredBaseplate": "single-b",
+      "angles": [
+        "B:right"
+      ],
+      "rule": "独立预览只用单件标准底板；定向由实物装夹决定"
+    },
+    "setupProof": "setup-j-21",
+    "capture": {
+      "takeId": "take-solo-26",
+      "plateId": "single-b",
+      "plateKind": "single-standard",
+      "capturedAt": 26,
+      "occupationId": "OCC-solo-22",
+      "interval": [
+        22,
+        26
+      ],
+      "cameraWitness": {
+        "id": "cam-syn-takesolo26",
+        "triggerRef": true,
+        "trigger": "trg-take-solo-26"
+      },
+      "frames": [
+        {
+          "frameId": "take-solo-26-B-right",
+          "fileBase": "take-solo-26-B-right",
+          "angleLabel": "B:right",
+          "files": {
+            "svg": "take-solo-26-B-right.svg",
+            "png": "take-solo-26-B-right.png"
+          },
+          "svgSha256": "fb91d04a9aed67abb0a5d01f9b017459b7f1a3fc9f95552ff0ed2e068f6ed8c6",
+          "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f"
+        }
+      ],
+      "mountBasis": null
+    },
+    "fixtureOccupation": {
+      "occupationId": "OCC-solo-22",
+      "rig": "T",
+      "occupant": "solo",
+      "interval": [
+        22,
+        27
+      ],
+      "releaseMode": "release",
+      "facts": "actual-fixture-bind/in-use → actual-fixture-release/return（夹具事实流）"
+    },
+    "factStreamSeparation": "夹具 T 在位/占用来自夹具事件流；样品装夹、45° 定向与帧哈希来自底板/取景事实流，两者独立提供、在取景记录处交叉引用。"
+  },
+  "integrity": {
+    "ledgerChainOk": true,
+    "ledgerEntries": 35,
+    "failedChecks": []
+  },
+  "deviceStreamCrossCheck": {
+    "source": "inputs.json (device-station streams)",
+    "closedTriggerChains": [
+      "plate-f"
+    ],
+    "openTriggerChains": [
+      {
+        "plate": "plate-b",
+        "reason": "稳定角度有事实但没有同触发编号的帧"
+      }
+    ],
+    "note": "设备来件流（cameras/plate/frames/sync/rights）与交接层夹具 T 占用流互为独立事实；R/45° 闭合触发链与本演练 B:right 的 45° 装夹定向同构。"
+  }
+}

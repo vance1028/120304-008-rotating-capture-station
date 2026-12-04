@@ -7,6 +7,9 @@
     "node": ">=24 <25"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "demo": "node tools/handover-demo.mjs",
+    "evidence": "node tools/evidence.mjs",
+    "desk": "node tools/handover-desk.mjs"
   }
 }

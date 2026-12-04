@@ -1,0 +1,99 @@
+{
+  "query": "K-27-partial",
+  "found": true,
+  "kind": "receipt-evidence",
+  "title": "领取回执 K-27-partial（K · t=27）",
+  "branchId": "branch-1",
+  "delivery": {
+    "id": "K-27-partial",
+    "kind": "partial-original-preview-receipt",
+    "recipient": "K",
+    "at": 27,
+    "packageId": "PKG-K-27-partial",
+    "clip": "joint",
+    "credentialRefs": [
+      "A-j-21"
+    ],
+    "scope": [
+      "A:left"
+    ],
+    "frameArtifacts": [
+      {
+        "frameId": "take-a-segment-27-A-left",
+        "fileBase": "take-a-segment-27-A-left",
+        "takeId": "take-a-segment-27",
+        "angleLabel": "A:left",
+        "files": {
+          "svg": "take-a-segment-27-A-left.svg",
+          "png": "take-a-segment-27-A-left.png"
+        },
+        "svgSha256": "55074c2a8efd172ab1fb3afab28ad222b68276020b27880b453b0054fb6368c2",
+        "pngSha256": "e08fa343cceca0b41b7f91aaddb9f06cd7f731784cc48c97ec8dc0711804e11a",
+        "width": 520,
+        "height": 300
+      }
+    ],
+    "authSnapshot": [
+      {
+        "id": "A-j-21",
+        "found": true,
+        "owner": "A",
+        "grantee": "K",
+        "purpose": "joint-private-catalog",
+        "segment": "A:left",
+        "scope": "joint-private",
+        "grantedAt": 22,
+        "withdrawnAt": null,
+        "stateAtDelivery": "active-at-delivery",
+        "sourceSeq": 7
+      }
+    ],
+    "captureTakeId": "take-a-segment-27",
+    "extraEvidence": null,
+    "status": "received",
+    "amendmentIds": [],
+    "redeliveries": [],
+    "sourceEventSeq": 14,
+    "eventHash": "2267c42fb5822a5ff59ba085cf20bde3601b554da9e29c8db19c9fd86d7442e9",
+    "recordHash": "182df4a32478bb323e604d6800045175a37917a534f5009aa08644298fd58788"
+  },
+  "authorizationAtDelivery": [
+    {
+      "id": "A-j-21",
+      "found": true,
+      "owner": "A",
+      "grantee": "K",
+      "purpose": "joint-private-catalog",
+      "segment": "A:left",
+      "scope": "joint-private",
+      "grantedAt": 22,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 7
+    }
+  ],
+  "capture": {
+    "takeId": "take-a-segment-27",
+    "plateId": "single-a",
+    "frames": [
+      {
+        "frameId": "take-a-segment-27-A-left",
+        "fileBase": "take-a-segment-27-A-left",
+        "angleLabel": "A:left",
+        "files": {
+          "svg": "take-a-segment-27-A-left.svg",
+          "png": "take-a-segment-27-A-left.png"
+        },
+        "svgSha256": "55074c2a8efd172ab1fb3afab28ad222b68276020b27880b453b0054fb6368c2",
+        "pngSha256": "e08fa343cceca0b41b7f91aaddb9f06cd7f731784cc48c97ec8dc0711804e11a"
+      }
+    ],
+    "relativeMeasurement": null
+  },
+  "amendments": [],
+  "integrity": {
+    "ledgerChainOk": true,
+    "ledgerEntries": 35,
+    "failedChecks": []
+  }
+}

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif">
+  <rect width="720" height="440" fill="#f8fafc"/>
+  <rect x="0" y="0" width="720" height="58" fill="#0f172a"/>
+  <text x="24" y="37" font-size="21" font-weight="700" fill="#f8fafc">合成帧 take-26-B-right ｜ 同一次取景 take-26（静态帧，非视频）</text>
+  <text x="696" y="37" text-anchor="end" font-size="14" fill="#94a3b8">合成时钟 t=26</text>
+
+  <!-- 双件相对底板 -->
+  <rect x="70" y="140" width="580" height="200" rx="18" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2"/>
+  <text x="92" y="168" font-size="15" font-weight="700" fill="#334155">底板 relative-ab（两件同时装入 · 另一块底板）</text>
+  
+    <g>
+      <!-- 夹具压爪 -->
+      <rect x="160" y="148" width="116" height="14" rx="3" fill="#475569"/>
+      <rect x="166" y="162" width="14" height="34" rx="3" fill="#64748b"/>
+      <rect x="256" y="162" width="14" height="34" rx="3" fill="#64748b"/>
+      <!-- 样品（环形件）与定向标记 -->
+      <circle cx="218" cy="226" r="42" fill="#ffffff" stroke="#1d4ed8" stroke-width="9"/>
+      <circle cx="218" cy="226" r="16" fill="#3b82f6" opacity="0.35" stroke="#1d4ed8" stroke-width="2"/>
+      <line x1="218" y1="226" x2="250.5" y2="258.5" stroke="#0f172a" stroke-width="3"/>
+      <circle cx="250.5" cy="258.5" r="6" fill="#0f172a"/>
+      <path d="M 276 226 A 58 58 0 0 1 259.0 267.0"
+      fill="none" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="284" y="220" font-size="15" fill="#1d4ed8" font-weight="700">45° 装夹定向</text>
+      <text x="218" y="298" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">B:right · B 位</text>
+    </g>
+
+    <g>
+      <!-- 夹具压爪 -->
+      <rect x="444" y="148" width="116" height="14" rx="3" fill="#475569"/>
+      <rect x="450" y="162" width="14" height="34" rx="3" fill="#64748b"/>
+      <rect x="540" y="162" width="14" height="34" rx="3" fill="#64748b"/>
+      <!-- 样品（环形件）与定向标记 -->
+      <circle cx="502" cy="226" r="42" fill="#ffffff" stroke="#b45309" stroke-width="9"/>
+      <circle cx="502" cy="226" r="16" fill="#f59e0b" opacity="0.35" stroke="#b45309" stroke-width="2"/>
+      <line x1="502" y1="226" x2="534.5" y2="258.5" stroke="#0f172a" stroke-width="3"/>
+      <circle cx="534.5" cy="258.5" r="6" fill="#0f172a"/>
+      <path d="M 560 226 A 58 58 0 0 1 543.0 267.0"
+      fill="none" stroke="#b45309" stroke-width="2" stroke-dasharray="5 4"/>
+    <text x="568" y="220" font-size="15" fill="#b45309" font-weight="700">45° 装夹定向</text>
+      <text x="502" y="298" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">A:left · A 位</text>
+    </g>
+  <!-- 同一次相对位置量取 -->
+  <line x1="218" y1="330" x2="502" y2="330" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="218" y1="320" x2="218" y2="340" stroke="#0f766e" stroke-width="2.5"/>
+  <line x1="502" y1="320" x2="502" y2="340" stroke="#0f766e" stroke-width="2.5"/>
+  <rect x="286" y="312" width="148" height="26" rx="6" fill="#ccfbf1"/>
+  <text x="360" y="330" text-anchor="middle" font-size="14" font-weight="700" fill="#115e59">相对量取 120 mm（同一取景）</text>
+
+  <!-- 相机/触发见证 -->
+  <g transform="translate(586,78)">
+    <rect x="0" y="10" width="58" height="38" rx="7" fill="#1e293b"/>
+    <rect x="12" y="0" width="22" height="12" rx="3" fill="#1e293b"/>
+    <circle cx="29" cy="29" r="12" fill="#38bdf8" stroke="#e2e8f0" stroke-width="3"/>
+    <text x="29" y="66" text-anchor="middle" font-size="12" fill="#334155">cam-syn-take26 · 回触发 trg-take-26</text>
+  </g>
+
+  <text x="24" y="414" font-size="13" fill="#475569">夹具 T 占用段 [22, 26] ｜ 定向由实物装夹决定 45°/R ｜ 授权凭据 B-j-22</text>
+</svg>

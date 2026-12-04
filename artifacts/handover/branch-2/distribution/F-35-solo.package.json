@@ -1,0 +1,73 @@
+{
+  "document": "local-handover-preview-package",
+  "packageId": "PKG-F-35-solo",
+  "receiptId": "F-35-solo",
+  "kind": "independent-preview-delivery-after-reschedule",
+  "recipient": "F",
+  "deliveredAt": 35,
+  "branchId": "branch-2",
+  "clip": "solo",
+  "scope": [
+    "B:right"
+  ],
+  "authorizationAtDelivery": [
+    {
+      "id": "B-s-21",
+      "found": true,
+      "owner": "B",
+      "grantee": "F",
+      "purpose": "independent-preview-private",
+      "segment": "B:right",
+      "scope": "private-preview",
+      "grantedAt": 21,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 4
+    }
+  ],
+  "credentialRefs": [
+    "B-s-21"
+  ],
+  "physicalEvidence": {
+    "takeId": "take-solo-35",
+    "plateId": "single-b",
+    "plateKind": "single-standard",
+    "occupationId": "OCC-solo-31",
+    "interval": [
+      31,
+      35
+    ],
+    "relativeMeasurement": null,
+    "cameraWitness": {
+      "id": "cam-syn-takesolo35",
+      "triggerRef": true,
+      "trigger": "trg-take-solo-35"
+    }
+  },
+  "frameArtifacts": [
+    {
+      "frameId": "take-solo-35-B-right",
+      "fileBase": "take-solo-35-B-right",
+      "takeId": "take-solo-35",
+      "angleLabel": "B:right",
+      "files": {
+        "svg": "take-solo-35-B-right.svg",
+        "png": "take-solo-35-B-right.png"
+      },
+      "svgSha256": "86e99a68a05bb30b227e6676ca7202ae019af86434665f5731aa7f6934233730",
+      "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+      "width": 520,
+      "height": 300,
+      "filePaths": {
+        "svg": "frames/take-solo-35-B-right.svg",
+        "png": "frames/take-solo-35-B-right.png"
+      }
+    }
+  ],
+  "integrity": {
+    "receiptRecordHash": "68224874b3cdb7c2a36ca12664c0d084605a59a30e82a44185cd97f5dbc9e1de",
+    "sourceEventHash": "c82df01d44721bbd6ecfa7b41d8c5a232e9b497c6fe84a063a67983cc4f09362",
+    "ledgerChainOk": true
+  },
+  "note": "合成静态帧（SVG/PNG），无视频；帧哈希与交付当时授权快照绑定。"
+}

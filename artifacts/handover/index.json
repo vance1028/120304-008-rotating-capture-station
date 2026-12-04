@@ -1,0 +1,171 @@
+{
+  "generatedBy": "tools/handover-demo.mjs",
+  "scenario": "handover-scenario.json",
+  "deviceSource": "inputs.json (+ tools/device-station.mjs streams)",
+  "deviceProbe": {
+    "port": 44875,
+    "base": "http://127.0.0.1:44875",
+    "streams": {
+      "plate": 6,
+      "frames": 2,
+      "rights": 3,
+      "deliveries": 1,
+      "release": 1
+    }
+  },
+  "branches": [
+    {
+      "branchId": "branch-1",
+      "ok": true,
+      "expected": "先做独立预览，F 按期实领，K 从已有授权范围接收且合拍要改约；撤回不改变原领件凭据，下一单 31 进场。",
+      "artifactDir": "/workspace/artifacts/handover/branch-1",
+      "checks": {
+        "total": 17,
+        "failed": []
+      },
+      "receipts": [
+        {
+          "id": "K-17-old-joint",
+          "recipient": "K",
+          "at": 17,
+          "kind": "legacy-delivered-preview"
+        },
+        {
+          "id": "F-26-solo",
+          "recipient": "F",
+          "at": 26,
+          "kind": "independent-preview-delivery"
+        },
+        {
+          "id": "K-27-partial",
+          "recipient": "K",
+          "at": 27,
+          "kind": "partial-original-preview-receipt"
+        }
+      ],
+      "captures": [
+        {
+          "takeId": "take-solo-26",
+          "plate": "single-b",
+          "frames": [
+            "take-solo-26-B-right"
+          ]
+        },
+        {
+          "takeId": "take-a-segment-27",
+          "plate": "single-a",
+          "frames": [
+            "take-a-segment-27-A-left"
+          ]
+        }
+      ],
+      "amendments": [
+        {
+          "id": "AM-29-joint-thread",
+          "status": "received",
+          "receivedAt": 29,
+          "originalReceiptId": null
+        }
+      ],
+      "schedule": [
+        {
+          "order": "P",
+          "requestedAt": 31,
+          "earliestEntryAt": 31,
+          "observedBindAt": 31,
+          "gate": [
+            "新单请求到达 t=31",
+            "夹具在 t=31 首次满足“已实归且可绑定”"
+          ],
+          "matchesObserved": true
+        }
+      ]
+    },
+    {
+      "branchId": "branch-2",
+      "ok": true,
+      "expected": "同意改期后联合取景用真实共同实物和双授权让 K 拿到组合，撤回后可补注。F 晚一轮实际拿到独立预览，下一单取得已实归夹具后进场。",
+      "artifactDir": "/workspace/artifacts/handover/branch-2",
+      "checks": {
+        "total": 22,
+        "failed": []
+      },
+      "receipts": [
+        {
+          "id": "K-17-old-joint",
+          "recipient": "K",
+          "at": 17,
+          "kind": "legacy-delivered-preview"
+        },
+        {
+          "id": "K-27-joint",
+          "recipient": "K",
+          "at": 27,
+          "kind": "combined-catalog-reception"
+        },
+        {
+          "id": "F-35-solo",
+          "recipient": "F",
+          "at": 35,
+          "kind": "independent-preview-delivery-after-reschedule"
+        }
+      ],
+      "captures": [
+        {
+          "takeId": "take-26",
+          "plate": "relative-ab",
+          "frames": [
+            "take-26-A-left",
+            "take-26-B-right"
+          ]
+        },
+        {
+          "takeId": "take-solo-35",
+          "plate": "single-b",
+          "frames": [
+            "take-solo-35-B-right"
+          ]
+        }
+      ],
+      "amendments": [
+        {
+          "id": "AM-29-K-27-joint",
+          "status": "received",
+          "receivedAt": 29,
+          "originalReceiptId": "K-27-joint"
+        }
+      ],
+      "schedule": [
+        {
+          "order": "P",
+          "requestedAt": 31,
+          "earliestEntryAt": 36,
+          "observedBindAt": 36,
+          "gate": [
+            "新单请求到达 t=31",
+            "t=31 夹具被其他占用段占满",
+            "t=32 夹具被其他占用段占满",
+            "t=33 夹具被其他占用段占满",
+            "t=34 夹具被其他占用段占满",
+            "t=35 夹具被其他占用段占满",
+            "夹具在 t=36 首次满足“已实归且可绑定”"
+          ],
+          "matchesObserved": true
+        }
+      ]
+    }
+  ],
+  "requiredBeats": {
+    "fixtureOccupyingReshoots": [
+      "branch-2: take-26 joint [22,27]",
+      "branch-2: take-solo-35 solo [31,35]"
+    ],
+    "combinedReceptionToSameCustomer": "branch-2: K-27-joint @27 (K)",
+    "postWithdrawalAnnotation": "branch-2: AM-29-K-27-joint issued @28, received @29",
+    "nextOrderEntryAfterSupplement": "branch-2: P requested @31, earliest/observed bind @36 after signed return @35",
+    "evidenceLookups": [
+      "B-s-21 (independent preview)",
+      "take-26 / K-27-joint (joint catalog)"
+    ]
+  }
+}

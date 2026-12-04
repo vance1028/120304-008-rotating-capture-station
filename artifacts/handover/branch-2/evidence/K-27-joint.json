@@ -1,0 +1,280 @@
+{
+  "query": "K-27-joint",
+  "found": true,
+  "kind": "joint-catalog-capture-evidence",
+  "title": "联合目录取景证据 take-26：A:left 与 B:right 在同一已装夹场景、同一次相对位置量取",
+  "branchId": "branch-2",
+  "answer": "联合取景 take-26 于 t=26 取得 matched-angle-proof：两件样品同时装入另一块底板 relative-ab，A:left 与 B:right 两帧来自同一 proven mounted scene，相对量取 120mm 一次完成；客商 K 于 t=27 一次组合领取 K-27-joint，交付当时 A-j-21（A）与 B-j-22（B）两份共同引用授权均有效。B 于 t=28 收回 B-j-22（发生在领件之后），系统已实际办理补注 AM-29-K-27-joint：标注撤回范围 B:right、保留 A:left，原回执哈希不变。",
+  "capture": {
+    "takeId": "take-26",
+    "slot": "joint",
+    "plateId": "relative-ab",
+    "plateKind": "relative-double",
+    "capturedAt": 26,
+    "proofKind": "matched-angle-proof",
+    "occupationId": "OCC-joint-22",
+    "interval": [
+      22,
+      26
+    ],
+    "relativeMeasurement": {
+      "axis": "relative-x",
+      "spanMm": 120,
+      "gapMm": 64,
+      "measuredFrom": "take-26",
+      "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+    },
+    "cameraWitness": {
+      "id": "cam-syn-take26",
+      "triggerRef": true,
+      "trigger": "trg-take-26"
+    },
+    "frames": [
+      {
+        "frameId": "take-26-A-left",
+        "fileBase": "take-26-A-left",
+        "angleLabel": "A:left",
+        "files": {
+          "svg": "take-26-A-left.svg",
+          "png": "take-26-A-left.png"
+        },
+        "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+        "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12"
+      },
+      {
+        "frameId": "take-26-B-right",
+        "fileBase": "take-26-B-right",
+        "angleLabel": "B:right",
+        "files": {
+          "svg": "take-26-B-right.svg",
+          "png": "take-26-B-right.png"
+        },
+        "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+        "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28"
+      }
+    ]
+  },
+  "reception": {
+    "receiptId": "K-27-joint",
+    "recipient": "K",
+    "at": 27,
+    "packageId": "PKG-K-27-joint",
+    "credentialRefs": [
+      "A-j-21",
+      "B-j-22"
+    ],
+    "scope": [
+      "A:left",
+      "B:right"
+    ],
+    "status": "annotated",
+    "extraEvidence": {
+      "fixture": "T",
+      "plate": "relative-ab",
+      "scene": "take-26",
+      "frames": [
+        "A:left",
+        "B:right"
+      ],
+      "receipts": [
+        "A-j-21",
+        "B-j-22"
+      ]
+    },
+    "recordHash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20",
+    "eventHash": "44716f6d1c018f673d518b0322ea71cd80e116785600a45e8c6cf762c483a555"
+  },
+  "authorizationAtDelivery": [
+    {
+      "id": "A-j-21",
+      "found": true,
+      "owner": "A",
+      "grantee": "K",
+      "purpose": "joint-private-catalog",
+      "segment": "A:left",
+      "scope": "joint-private",
+      "grantedAt": 22,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 7
+    },
+    {
+      "id": "B-j-22",
+      "found": true,
+      "owner": "B",
+      "grantee": "K",
+      "purpose": "joint-private-catalog",
+      "segment": "B:right",
+      "scope": "joint-private",
+      "grantedAt": 22,
+      "withdrawnAt": null,
+      "stateAtDelivery": "active-at-delivery",
+      "sourceSeq": 6
+    }
+  ],
+  "authorizationCurrent": [
+    {
+      "id": "A-j-21",
+      "owner": "A",
+      "segment": "A:left",
+      "at": 22,
+      "status": "active",
+      "withdrawnAt": null
+    },
+    {
+      "id": "B-j-22",
+      "owner": "B",
+      "segment": "B:right",
+      "at": 22,
+      "status": "withdrawn",
+      "withdrawnAt": 28
+    }
+  ],
+  "withdrawalAndAmendment": {
+    "amendmentId": "AM-29-K-27-joint",
+    "status": "received",
+    "issuedAt": 28,
+    "receivedAt": 29,
+    "changes": [
+      {
+        "op": "withdraw-scope-annotation",
+        "credential": "B-j-22",
+        "removedScopes": [
+          "B:right"
+        ],
+        "effect": "授权自撤回时刻起失效；仅影响该授权对应范围"
+      },
+      {
+        "op": "retain-scope",
+        "scopes": [
+          "A:left"
+        ],
+        "effect": "其余授权范围与原领件凭据不变"
+      }
+    ],
+    "originalReceiptHash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20",
+    "addendum": {
+      "id": "AM-29-K-27-joint",
+      "type": "scope-annotation-addendum",
+      "status": "received",
+      "issuedAt": 28,
+      "receivedAt": 29,
+      "channel": "local-handover-desk",
+      "basis": {
+        "eventKind": "joint-authorization-withdrawal",
+        "eventSeq": 16,
+        "at": 28,
+        "credential": "B-j-22",
+        "owner": "B",
+        "grantee": "K",
+        "withdrawnScopes": [
+          "B:right"
+        ]
+      },
+      "targetKind": "receipt",
+      "originalReceiptId": "K-27-joint",
+      "originalReceiptHash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20",
+      "originalFrameHashes": [
+        {
+          "frameId": "take-26-A-left",
+          "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12"
+        },
+        {
+          "frameId": "take-26-B-right",
+          "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28"
+        }
+      ],
+      "changes": [
+        {
+          "op": "withdraw-scope-annotation",
+          "credential": "B-j-22",
+          "removedScopes": [
+            "B:right"
+          ],
+          "effect": "授权自撤回时刻起失效；仅影响该授权对应范围"
+        },
+        {
+          "op": "retain-scope",
+          "scopes": [
+            "A:left"
+          ],
+          "effect": "其余授权范围与原领件凭据不变"
+        }
+      ],
+      "annotationText": "补注：B 于 t=28 收回授权 B-j-22（B:right）。您 t=27 领取的 K-27-joint 原包凭据与帧哈希保持不变；该范围自 t=28 起不再随联合目录引用，保留范围：A:left。",
+      "receiptEventSeq": 17,
+      "confirmationArgs": {
+        "originalReceipt": "K-27-joint",
+        "scopeWithdrawn": [
+          "B:right"
+        ],
+        "otherScope": [
+          "A:left"
+        ]
+      }
+    }
+  },
+  "physicalBasis": {
+    "contractualSetup": {
+      "slot": "joint",
+      "requiredBaseplate": "relative-ab",
+      "neededAngles": [
+        "A:left",
+        "B:right"
+      ],
+      "latestAt": 30
+    },
+    "fixtureOccupation": {
+      "occupationId": "OCC-joint-22",
+      "interval": [
+        22,
+        27
+      ],
+      "startKind": "actual-fixture-in-use",
+      "releaseMode": "release",
+      "facts": "t=22 actual-fixture-in-use(joint,T) → t=26 matched-angle-proof(camera,joint,T) → t=27 actual-joint-pickup(K,joint) → t=27 actual-fixture-release(joint,T)"
+    },
+    "mountFacts": [
+      {
+        "mountId": "take-26-scene",
+        "plateId": "relative-ab",
+        "plateKind": "relative-double",
+        "scene": "take-26",
+        "at": 26,
+        "slot": "joint",
+        "angles": [
+          "A:left",
+          "B:right"
+        ],
+        "relativeMeasurement": {
+          "axis": "relative-x",
+          "spanMm": 120,
+          "gapMm": 64,
+          "measuredFrom": "take-26",
+          "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+        },
+        "proofEventSeq": 12,
+        "mountBasis": null
+      }
+    ],
+    "factStreamSeparation": "夹具 T 占用与底板 relative-ab 装夹/相对量取是不同事实来源；领取证据块把两者交叉引用到 take-26。"
+  },
+  "integrity": {
+    "ledgerChainOk": true,
+    "ledgerEntries": 38,
+    "failedChecks": []
+  },
+  "deviceStreamCrossCheck": {
+    "source": "inputs.json (device-station streams)",
+    "closedTriggerChains": [
+      "plate-f"
+    ],
+    "openTriggerChains": [
+      {
+        "plate": "plate-b",
+        "reason": "稳定角度有事实但没有同触发编号的帧"
+      }
+    ],
+    "note": "设备来件流（cameras/plate/frames/sync/rights）与交接层夹具 T 占用流互为独立事实；R/45° 闭合触发链与本演练 B:right 的 45° 装夹定向同构。"
+  }
+}

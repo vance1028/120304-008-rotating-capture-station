@@ -1,0 +1,154 @@
+{
+  "query": "pre-a",
+  "found": true,
+  "layer": "device-stream",
+  "kind": "already-delivered-independent-preview",
+  "title": "设备流已交独立预览 pre-a（ring-a → buyer-A）",
+  "conclusion": "已交独立预览 pre-a 已按当时授权（private 0/45°）与底板实物事实查回；其 尚有角度 45° 待补。",
+  "delivery": {
+    "releaseId": "a1",
+    "status": "delivered",
+    "recipient": "buyer-A",
+    "deliveredAngles": [
+      0
+    ],
+    "package": "pre-a",
+    "deliveryRecord": {
+      "id": "pre-a",
+      "item": "ring-a",
+      "kind": "private",
+      "priorAngles": [
+        0
+      ]
+    }
+  },
+  "authorizationAsOf": {
+    "item": "ring-a",
+    "for": "private",
+    "angles": [
+      0,
+      45
+    ]
+  },
+  "physicalBasis": {
+    "plateFacts": {
+      "mounted": [
+        {
+          "id": "plate-a",
+          "item": "ring-a",
+          "unit": "L",
+          "at": 2
+        },
+        {
+          "id": "plate-d",
+          "item": "ring-b",
+          "unit": "L",
+          "at": 18
+        },
+        {
+          "id": "plate-e",
+          "item": "ring-a",
+          "unit": "R",
+          "at": 20
+        }
+      ],
+      "settled": [
+        {
+          "id": "plate-b",
+          "unit": "L",
+          "angle": 45,
+          "span": [
+            8,
+            19
+          ],
+          "trigger": "t4"
+        },
+        {
+          "id": "plate-f",
+          "unit": "R",
+          "angle": 45,
+          "span": [
+            23,
+            27
+          ],
+          "trigger": "t5"
+        }
+      ],
+      "removed": [
+        {
+          "id": "plate-c",
+          "item": "ring-a",
+          "unit": "L",
+          "at": 16
+        }
+      ]
+    },
+    "triggerChains": [
+      {
+        "plate": "plate-b",
+        "trigger": "t4",
+        "unit": "L",
+        "angle": 45,
+        "span": [
+          8,
+          19
+        ],
+        "frame": null,
+        "camera": null,
+        "cameraTriggerRef": null,
+        "unitMatch": null,
+        "frameLocalAtInSettledSpan": null,
+        "closed": false,
+        "verdict": "open",
+        "reason": "稳定角度有事实但没有同触发编号的帧"
+      },
+      {
+        "plate": "plate-f",
+        "trigger": "t5",
+        "unit": "R",
+        "angle": 45,
+        "span": [
+          23,
+          27
+        ],
+        "frame": "f3",
+        "camera": "c-new",
+        "cameraTriggerRef": true,
+        "unitMatch": true,
+        "frameLocalAtInSettledSpan": true,
+        "closed": true,
+        "verdict": "closed",
+        "reason": "触发-稳定角度-帧三者闭合"
+      }
+    ],
+    "clockReconciliation": [
+      {
+        "frame": "f2",
+        "camera": "c-legacy",
+        "localAt": 17,
+        "shutter": 21,
+        "delta": [
+          -2,
+          2
+        ],
+        "rigWindow": [
+          15,
+          19
+        ],
+        "hasTrigger": false,
+        "cameraTriggerRef": false,
+        "note": "按同一演练台架时标解释偏移带；无 triggerRef 的相机不能把帧回链到 settled 触发"
+      },
+      {
+        "frame": "f3",
+        "camera": "c-new",
+        "reconciled": false,
+        "reason": "无同步偏移记录"
+      }
+    ]
+  },
+  "pendingAngles": [
+    45
+  ],
+  "note": "设备层事实与交接层夹具 T 占用事实分属不同来件流；本档案只使用 inputs.json 的 plate/frame/camera/rights/release 事实。"
+}

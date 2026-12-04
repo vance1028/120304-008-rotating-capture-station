@@ -1,0 +1,194 @@
+{
+  "generatedBy": "src/frames.mjs (deterministic synthetic still frames; no video)",
+  "count": 3,
+  "frames": [
+    {
+      "frameId": "take-26-A-left",
+      "fileBase": "take-26-A-left",
+      "angleLabel": "A:left",
+      "files": {
+        "svg": "take-26-A-left.svg",
+        "png": "take-26-A-left.png"
+      },
+      "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+      "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+      "width": 520,
+      "height": 300,
+      "scene": {
+        "frameId": "take-26-A-left",
+        "takeId": "take-26",
+        "angleLabel": "A:left",
+        "merchant": "A",
+        "unit": "L",
+        "clampedDeg": 45,
+        "plateId": "relative-ab",
+        "plateKind": "relative-double",
+        "fixtureId": "T",
+        "occupationId": "OCC-joint-22",
+        "interval": [
+          22,
+          26
+        ],
+        "captureAt": 26,
+        "camera": {
+          "id": "cam-syn-take26",
+          "triggerRef": true,
+          "trigger": "trg-take-26"
+        },
+        "credentialRefs": [
+          "A-j-21"
+        ],
+        "recipient": "K",
+        "companion": {
+          "angleLabel": "B:right",
+          "merchant": "B",
+          "unit": "R",
+          "clampedDeg": 45,
+          "title": "B 档样品 · 右向搭配角"
+        },
+        "relative": {
+          "axis": "relative-x",
+          "spanMm": 120,
+          "gapMm": 64,
+          "measuredFrom": "take-26",
+          "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+        },
+        "mountBasis": null
+      },
+      "takeId": "take-26",
+      "plateId": "relative-ab",
+      "plateKind": "relative-double",
+      "occupationId": "OCC-joint-22",
+      "interval": [
+        22,
+        26
+      ],
+      "relativeMeasurement": {
+        "axis": "relative-x",
+        "spanMm": 120,
+        "gapMm": 64,
+        "measuredFrom": "take-26",
+        "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+      }
+    },
+    {
+      "frameId": "take-26-B-right",
+      "fileBase": "take-26-B-right",
+      "angleLabel": "B:right",
+      "files": {
+        "svg": "take-26-B-right.svg",
+        "png": "take-26-B-right.png"
+      },
+      "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+      "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+      "width": 520,
+      "height": 300,
+      "scene": {
+        "frameId": "take-26-B-right",
+        "takeId": "take-26",
+        "angleLabel": "B:right",
+        "merchant": "B",
+        "unit": "R",
+        "clampedDeg": 45,
+        "plateId": "relative-ab",
+        "plateKind": "relative-double",
+        "fixtureId": "T",
+        "occupationId": "OCC-joint-22",
+        "interval": [
+          22,
+          26
+        ],
+        "captureAt": 26,
+        "camera": {
+          "id": "cam-syn-take26",
+          "triggerRef": true,
+          "trigger": "trg-take-26"
+        },
+        "credentialRefs": [
+          "B-j-22"
+        ],
+        "recipient": "K",
+        "companion": {
+          "angleLabel": "A:left",
+          "merchant": "A",
+          "unit": "L",
+          "clampedDeg": 45,
+          "title": "A 档样品 · 左向搭配角"
+        },
+        "relative": {
+          "axis": "relative-x",
+          "spanMm": 120,
+          "gapMm": 64,
+          "measuredFrom": "take-26",
+          "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+        },
+        "mountBasis": null
+      },
+      "takeId": "take-26",
+      "plateId": "relative-ab",
+      "plateKind": "relative-double",
+      "occupationId": "OCC-joint-22",
+      "interval": [
+        22,
+        26
+      ],
+      "relativeMeasurement": {
+        "axis": "relative-x",
+        "spanMm": 120,
+        "gapMm": 64,
+        "measuredFrom": "take-26",
+        "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+      }
+    },
+    {
+      "frameId": "take-solo-35-B-right",
+      "fileBase": "take-solo-35-B-right",
+      "angleLabel": "B:right",
+      "files": {
+        "svg": "take-solo-35-B-right.svg",
+        "png": "take-solo-35-B-right.png"
+      },
+      "svgSha256": "86e99a68a05bb30b227e6676ca7202ae019af86434665f5731aa7f6934233730",
+      "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+      "width": 520,
+      "height": 300,
+      "scene": {
+        "frameId": "take-solo-35-B-right",
+        "takeId": "take-solo-35",
+        "angleLabel": "B:right",
+        "merchant": "B",
+        "unit": "R",
+        "clampedDeg": 45,
+        "plateId": "single-b",
+        "plateKind": "single-standard",
+        "fixtureId": "T",
+        "occupationId": "OCC-solo-31",
+        "interval": [
+          31,
+          35
+        ],
+        "captureAt": 35,
+        "camera": {
+          "id": "cam-syn-takesolo35",
+          "triggerRef": true,
+          "trigger": "trg-take-solo-35"
+        },
+        "credentialRefs": [
+          "B-s-21"
+        ],
+        "recipient": "F",
+        "relative": null,
+        "mountBasis": null
+      },
+      "takeId": "take-solo-35",
+      "plateId": "single-b",
+      "plateKind": "single-standard",
+      "occupationId": "OCC-solo-31",
+      "interval": [
+        31,
+        35
+      ],
+      "relativeMeasurement": null
+    }
+  ]
+}

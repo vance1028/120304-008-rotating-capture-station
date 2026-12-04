@@ -1,0 +1,22 @@
+{
+  "found": false,
+  "query": "take-solo-26",
+  "available": [
+    "B-s-21",
+    "F-26-solo",
+    "F-35-solo",
+    "take-26",
+    "K-27-joint",
+    "K-27-partial",
+    "K-17-old-joint",
+    "A-j-21",
+    "B-j-22",
+    "AM-29-K-27-joint",
+    "AM-29-joint-thread",
+    "P",
+    "pre-a",
+    "a1"
+  ],
+  "branchId": "branch-1",
+  "hint": "可查回的 id 见 available；也可用 node tools/evidence.mjs <id> --branch 1|2"
+}

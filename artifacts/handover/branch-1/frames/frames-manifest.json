@@ -1,0 +1,110 @@
+{
+  "generatedBy": "src/frames.mjs (deterministic synthetic still frames; no video)",
+  "count": 2,
+  "frames": [
+    {
+      "frameId": "take-solo-26-B-right",
+      "fileBase": "take-solo-26-B-right",
+      "angleLabel": "B:right",
+      "files": {
+        "svg": "take-solo-26-B-right.svg",
+        "png": "take-solo-26-B-right.png"
+      },
+      "svgSha256": "fb91d04a9aed67abb0a5d01f9b017459b7f1a3fc9f95552ff0ed2e068f6ed8c6",
+      "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+      "width": 520,
+      "height": 300,
+      "scene": {
+        "frameId": "take-solo-26-B-right",
+        "takeId": "take-solo-26",
+        "angleLabel": "B:right",
+        "merchant": "B",
+        "unit": "R",
+        "clampedDeg": 45,
+        "plateId": "single-b",
+        "plateKind": "single-standard",
+        "fixtureId": "T",
+        "occupationId": "OCC-solo-22",
+        "interval": [
+          22,
+          26
+        ],
+        "captureAt": 26,
+        "camera": {
+          "id": "cam-syn-takesolo26",
+          "triggerRef": true,
+          "trigger": "trg-take-solo-26"
+        },
+        "credentialRefs": [
+          "B-s-21"
+        ],
+        "recipient": "F",
+        "relative": null,
+        "mountBasis": null
+      },
+      "takeId": "take-solo-26",
+      "plateId": "single-b",
+      "plateKind": "single-standard",
+      "occupationId": "OCC-solo-22",
+      "interval": [
+        22,
+        26
+      ],
+      "relativeMeasurement": null
+    },
+    {
+      "frameId": "take-a-segment-27-A-left",
+      "fileBase": "take-a-segment-27-A-left",
+      "angleLabel": "A:left",
+      "files": {
+        "svg": "take-a-segment-27-A-left.svg",
+        "png": "take-a-segment-27-A-left.png"
+      },
+      "svgSha256": "55074c2a8efd172ab1fb3afab28ad222b68276020b27880b453b0054fb6368c2",
+      "pngSha256": "e08fa343cceca0b41b7f91aaddb9f06cd7f731784cc48c97ec8dc0711804e11a",
+      "width": 520,
+      "height": 300,
+      "scene": {
+        "frameId": "take-a-segment-27-A-left",
+        "takeId": "take-a-segment-27",
+        "angleLabel": "A:left",
+        "merchant": "A",
+        "unit": "L",
+        "clampedDeg": 45,
+        "plateId": "single-a",
+        "plateKind": "single-standard",
+        "fixtureId": "T",
+        "occupationId": null,
+        "interval": [
+          27,
+          27
+        ],
+        "captureAt": 27,
+        "camera": {
+          "id": "cam-syn-takeasegment27",
+          "triggerRef": true,
+          "trigger": "trg-take-a-segment-27"
+        },
+        "credentialRefs": [
+          "A-j-21"
+        ],
+        "recipient": "K",
+        "relative": null,
+        "mountBasis": {
+          "mode": "existing-segment-reissue",
+          "lineageEvent": "old-preview-received@17",
+          "note": "A 段在夹具移交 B（t=19）前已装夹并向 K 交付过 A:left；本次按 t=22 A-j-21 授权范围转交，不构成 relative-ab 合拍取景"
+        }
+      },
+      "takeId": "take-a-segment-27",
+      "plateId": "single-a",
+      "plateKind": "single-standard",
+      "occupationId": null,
+      "interval": [
+        27,
+        27
+      ],
+      "relativeMeasurement": null
+    }
+  ]
+}

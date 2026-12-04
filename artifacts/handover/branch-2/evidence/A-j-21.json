@@ -1,0 +1,37 @@
+{
+  "query": "A-j-21",
+  "found": true,
+  "kind": "authorization-record",
+  "title": "授权凭据 A-j-21（A → K · joint-private-catalog）",
+  "branchId": "branch-2",
+  "answer": "授权 A-j-21 于 t=22 登记，范围 A:left；至本分支终局仍有效。 引用它的回执：K-27-joint@t27；相关补注：无。",
+  "authorization": {
+    "id": "A-j-21",
+    "purpose": "joint-private-catalog",
+    "owner": "A",
+    "grantee": "K",
+    "segment": "A:left",
+    "scope": "joint-private",
+    "at": 22,
+    "withdrawnAt": null,
+    "sourceSeq": 7
+  },
+  "receipts": [
+    {
+      "id": "K-27-joint",
+      "recipient": "K",
+      "at": 27,
+      "scope": [
+        "A:left",
+        "B:right"
+      ],
+      "status": "annotated"
+    }
+  ],
+  "amendments": [],
+  "integrity": {
+    "ledgerChainOk": true,
+    "ledgerEntries": 38,
+    "failedChecks": []
+  }
+}

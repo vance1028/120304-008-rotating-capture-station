@@ -1,0 +1,100 @@
+{
+  "query": "B-j-22",
+  "found": true,
+  "kind": "authorization-record",
+  "title": "授权凭据 B-j-22（B → K · joint-private-catalog）",
+  "branchId": "branch-2",
+  "answer": "授权 B-j-22 于 t=22 登记，范围 B:right；已于 t=28 撤回，撤回仅影响本授权。 引用它的回执：K-27-joint@t27；相关补注：AM-29-K-27-joint。",
+  "authorization": {
+    "id": "B-j-22",
+    "purpose": "joint-private-catalog",
+    "owner": "B",
+    "grantee": "K",
+    "segment": "B:right",
+    "scope": "joint-private",
+    "at": 22,
+    "withdrawnAt": 28,
+    "sourceSeq": 6,
+    "status": "withdrawn",
+    "withdrawalEventSeq": 16
+  },
+  "receipts": [
+    {
+      "id": "K-27-joint",
+      "recipient": "K",
+      "at": 27,
+      "scope": [
+        "A:left",
+        "B:right"
+      ],
+      "status": "annotated"
+    }
+  ],
+  "amendments": [
+    {
+      "id": "AM-29-K-27-joint",
+      "type": "scope-annotation-addendum",
+      "status": "received",
+      "issuedAt": 28,
+      "receivedAt": 29,
+      "channel": "local-handover-desk",
+      "basis": {
+        "eventKind": "joint-authorization-withdrawal",
+        "eventSeq": 16,
+        "at": 28,
+        "credential": "B-j-22",
+        "owner": "B",
+        "grantee": "K",
+        "withdrawnScopes": [
+          "B:right"
+        ]
+      },
+      "targetKind": "receipt",
+      "originalReceiptId": "K-27-joint",
+      "originalReceiptHash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20",
+      "originalFrameHashes": [
+        {
+          "frameId": "take-26-A-left",
+          "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12"
+        },
+        {
+          "frameId": "take-26-B-right",
+          "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28"
+        }
+      ],
+      "changes": [
+        {
+          "op": "withdraw-scope-annotation",
+          "credential": "B-j-22",
+          "removedScopes": [
+            "B:right"
+          ],
+          "effect": "授权自撤回时刻起失效；仅影响该授权对应范围"
+        },
+        {
+          "op": "retain-scope",
+          "scopes": [
+            "A:left"
+          ],
+          "effect": "其余授权范围与原领件凭据不变"
+        }
+      ],
+      "annotationText": "补注：B 于 t=28 收回授权 B-j-22（B:right）。您 t=27 领取的 K-27-joint 原包凭据与帧哈希保持不变；该范围自 t=28 起不再随联合目录引用，保留范围：A:left。",
+      "receiptEventSeq": 17,
+      "confirmationArgs": {
+        "originalReceipt": "K-27-joint",
+        "scopeWithdrawn": [
+          "B:right"
+        ],
+        "otherScope": [
+          "A:left"
+        ]
+      }
+    }
+  ],
+  "integrity": {
+    "ledgerChainOk": true,
+    "ledgerEntries": 38,
+    "failedChecks": []
+  }
+}

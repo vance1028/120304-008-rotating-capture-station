@@ -1,0 +1,5225 @@
+{
+  "ok": true,
+  "branchIndex": 1,
+  "branchId": "branch-2",
+  "branchExpected": "同意改期后联合取景用真实共同实物和双授权让 K 拿到组合，撤回后可补注。F 晚一轮实际拿到独立预览，下一单取得已实归夹具后进场。",
+  "scenario": {
+    "slots": [
+      {
+        "id": "joint",
+        "clip": "AB",
+        "needed": [
+          "A:left",
+          "B:right"
+        ],
+        "latestAt": 30,
+        "baseplate": "relative-ab"
+      },
+      {
+        "id": "solo",
+        "clip": "B",
+        "needed": [
+          "B:right"
+        ],
+        "latestAt": 27,
+        "baseplate": "single-b"
+      },
+      {
+        "id": "rig",
+        "fixture": "T",
+        "usableSpan": [
+          21,
+          27
+        ],
+        "rounds": 1
+      }
+    ],
+    "prefix": [
+      {
+        "kind": "old-preview-received",
+        "clip": "joint",
+        "customer": "K",
+        "scope": [
+          "A:left"
+        ],
+        "at": 17
+      },
+      {
+        "kind": "moved",
+        "rig": "T",
+        "from": "A",
+        "to": "B",
+        "at": 19
+      },
+      {
+        "kind": "ready-to-retake",
+        "rig": "T",
+        "candidate": [
+          "joint",
+          "solo"
+        ],
+        "at": 21
+      },
+      {
+        "kind": "scope-authorized",
+        "owner": "B",
+        "allowed": [
+          "private-preview"
+        ],
+        "at": 21
+      },
+      {
+        "kind": "receipt-still-open",
+        "clip": "joint",
+        "customer": "K",
+        "at": 21
+      }
+    ],
+    "branches": [
+      {
+        "observed": [
+          [
+            22,
+            "joint-fallback-confirmed",
+            "K",
+            "joint",
+            {
+              "partialAllowed": true,
+              "jointDeferred": true
+            }
+          ],
+          [
+            22,
+            "actual-fixture-in-use",
+            "solo",
+            "T"
+          ],
+          [
+            26,
+            "captured-and-handed",
+            "B",
+            "F",
+            "B-s-21"
+          ],
+          [
+            27,
+            "actual-fixture-release",
+            "solo",
+            "T"
+          ],
+          [
+            27,
+            "partial-original-preview-receipt",
+            "K",
+            "joint",
+            "A-j-21"
+          ],
+          [
+            29,
+            "amendment-receipt",
+            "K",
+            "joint"
+          ],
+          [
+            31,
+            "actual-fixture-bind",
+            "P",
+            "T",
+            {
+              "originalReceipt": "K-27-partial",
+              "scope": [
+                "A:left"
+              ],
+              "B:right": "not-shared"
+            }
+          ]
+        ],
+        "expected": "先做独立预览，F 按期实领，K 从已有授权范围接收且合拍要改约；撤回不改变原领件凭据，下一单 31 进场。"
+      },
+      {
+        "observed": [
+          [
+            22,
+            "solo-delivery-change-signed",
+            "F",
+            "solo",
+            [
+              31,
+              36
+            ]
+          ],
+          [
+            22,
+            "actual-fixture-in-use",
+            "joint",
+            "T"
+          ],
+          [
+            26,
+            "matched-angle-proof",
+            "camera",
+            "joint",
+            "T"
+          ],
+          [
+            27,
+            "actual-joint-pickup",
+            "K",
+            "joint",
+            [
+              "A-j-21",
+              "B-j-22"
+            ],
+            {
+              "fixture": "T",
+              "plate": "relative-ab",
+              "scene": "take-26",
+              "frames": [
+                "A:left",
+                "B:right"
+              ],
+              "receipts": [
+                "A-j-21",
+                "B-j-22"
+              ]
+            }
+          ],
+          [
+            27,
+            "actual-fixture-release",
+            "joint",
+            "T"
+          ],
+          [
+            29,
+            "amendment-receipt",
+            "K",
+            "joint",
+            {
+              "originalReceipt": "K-27-joint",
+              "scopeWithdrawn": [
+                "B:right"
+              ],
+              "otherScope": [
+                "A:left"
+              ]
+            }
+          ],
+          [
+            31,
+            "actual-fixture-bind",
+            "solo",
+            "T"
+          ],
+          [
+            35,
+            "actual-solo-pickup",
+            "F",
+            "solo",
+            "B-s-21"
+          ],
+          [
+            35,
+            "fixture-actual-return-after-preview",
+            "solo",
+            "T",
+            "signed-release"
+          ],
+          [
+            36,
+            "actual-fixture-bind",
+            "P",
+            "T"
+          ]
+        ],
+        "expected": "同意改期后联合取景用真实共同实物和双授权让 K 拿到组合，撤回后可补注。F 晚一轮实际拿到独立预览，下一单取得已实归夹具后进场。"
+      }
+    ],
+    "sharedOperationalFacts": {
+      "fixture": "T",
+      "time": [
+        22,
+        27
+      ],
+      "capturesBeforeBothDeadlines": 1,
+      "captureLength": 4,
+      "independentDeadline": 27,
+      "jointDeadline": 30,
+      "nextWindow": [
+        31,
+        36
+      ],
+      "jointEvidence": "A:left and B:right same proven mounted scene",
+      "consent": {
+        "A joint": "A-j-21",
+        "B joint private K": "B-j-22",
+        "B preview F": "B-s-21"
+      },
+      "sameSerialButSeparateAuthorization": true,
+      "independentPhysicalSetup": "single-b",
+      "jointPhysicalSetup": "relative-ab",
+      "samePhysicalFrameDoesNotSatisfyBoth": true
+    },
+    "commonFollowup": [
+      [
+        21,
+        "private-preview-confirmed",
+        "B",
+        "F",
+        "B-s-21",
+        {
+          "plate": "single-b",
+          "proof": "setup-j-21"
+        }
+      ],
+      [
+        22,
+        "joint-private-authorized",
+        "B",
+        "K",
+        "B-j-22"
+      ],
+      [
+        22,
+        "joint-private-authorized",
+        "A",
+        "K",
+        "A-j-21"
+      ],
+      [
+        22,
+        "F-and-K-both-available-for-later-confirmation",
+        "desk",
+        "T"
+      ],
+      [
+        26,
+        "actual-pickup-request",
+        "F",
+        "solo"
+      ],
+      [
+        27,
+        "actual-pickup-request",
+        "K",
+        "joint"
+      ],
+      [
+        28,
+        "joint-authorization-withdrawal",
+        "B",
+        "K",
+        "B-j-22"
+      ],
+      [
+        31,
+        "new-shoot-request",
+        "P",
+        "T"
+      ]
+    ],
+    "sampleFormat": "事件采用合成时钟。每组办理单独从共同前序开始，接收相同的 commonFollowup，observed 只描述各次特有的确认与实际执行。数组项顺序是时间、动作、办理人或来源、对象、可选凭据。"
+  },
+  "timeline": {
+    "events": [
+      {
+        "at": 17,
+        "kind": "old-preview-received",
+        "by": null,
+        "object": "joint",
+        "args": {
+          "clip": "joint",
+          "customer": "K",
+          "scope": [
+            "A:left"
+          ]
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": {
+          "kind": "old-preview-received",
+          "clip": "joint",
+          "customer": "K",
+          "scope": [
+            "A:left"
+          ],
+          "at": 17
+        },
+        "meta": {
+          "item": {
+            "kind": "old-preview-received",
+            "clip": "joint",
+            "customer": "K",
+            "scope": [
+              "A:left"
+            ],
+            "at": 17
+          },
+          "stream": "prefix",
+          "sourceIndex": 0,
+          "globalIndex": 0
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 0,
+        "globalIndex": 0,
+        "eventHash": "d514708fa6cd53d6e603aeb56371d0233f174edbf6419d510d784d475e5e8129",
+        "seq": 0
+      },
+      {
+        "at": 19,
+        "kind": "moved",
+        "by": null,
+        "object": "T",
+        "args": {
+          "rig": "T",
+          "from": "A",
+          "to": "B"
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [
+          "T"
+        ],
+        "raw": {
+          "kind": "moved",
+          "rig": "T",
+          "from": "A",
+          "to": "B",
+          "at": 19
+        },
+        "meta": {
+          "item": {
+            "kind": "moved",
+            "rig": "T",
+            "from": "A",
+            "to": "B",
+            "at": 19
+          },
+          "stream": "prefix",
+          "sourceIndex": 1,
+          "globalIndex": 1
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 1,
+        "globalIndex": 1,
+        "eventHash": "dbaf2b29691d8973792a4d2ed03bbfc625c03b161ce0dfa2504c05e7d2c96e58",
+        "seq": 1
+      },
+      {
+        "at": 21,
+        "kind": "ready-to-retake",
+        "by": null,
+        "object": "T",
+        "args": {
+          "rig": "T",
+          "candidate": [
+            "joint",
+            "solo"
+          ]
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [
+          "T"
+        ],
+        "raw": {
+          "kind": "ready-to-retake",
+          "rig": "T",
+          "candidate": [
+            "joint",
+            "solo"
+          ],
+          "at": 21
+        },
+        "meta": {
+          "item": {
+            "kind": "ready-to-retake",
+            "rig": "T",
+            "candidate": [
+              "joint",
+              "solo"
+            ],
+            "at": 21
+          },
+          "stream": "prefix",
+          "sourceIndex": 2,
+          "globalIndex": 2
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 2,
+        "globalIndex": 2,
+        "eventHash": "64ea45d0cd939c45886a8ecfb3fd8b2495eda7c6367c5edd2225739f63cf677d",
+        "seq": 2
+      },
+      {
+        "at": 21,
+        "kind": "scope-authorized",
+        "by": "B",
+        "object": null,
+        "args": {
+          "owner": "B",
+          "allowed": [
+            "private-preview"
+          ]
+        },
+        "allowed": [
+          "private-preview"
+        ],
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": {
+          "kind": "scope-authorized",
+          "owner": "B",
+          "allowed": [
+            "private-preview"
+          ],
+          "at": 21
+        },
+        "meta": {
+          "item": {
+            "kind": "scope-authorized",
+            "owner": "B",
+            "allowed": [
+              "private-preview"
+            ],
+            "at": 21
+          },
+          "stream": "prefix",
+          "sourceIndex": 3,
+          "globalIndex": 3
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 3,
+        "globalIndex": 3,
+        "eventHash": "afef57deca1f3274fff5397358cfaecc84535ef6c1f2041ac0107ecc2134e96f",
+        "seq": 3
+      },
+      {
+        "at": 21,
+        "kind": "private-preview-confirmed",
+        "by": "B",
+        "object": "F",
+        "args": {
+          "plate": "single-b",
+          "proof": "setup-j-21"
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "B-s-21"
+        ],
+        "refs": [],
+        "raw": [
+          21,
+          "private-preview-confirmed",
+          "B",
+          "F",
+          "B-s-21",
+          {
+            "plate": "single-b",
+            "proof": "setup-j-21"
+          }
+        ],
+        "meta": {
+          "item": [
+            21,
+            "private-preview-confirmed",
+            "B",
+            "F",
+            "B-s-21",
+            {
+              "plate": "single-b",
+              "proof": "setup-j-21"
+            }
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 0,
+          "globalIndex": 5
+        },
+        "rig": null,
+        "rest": [
+          "B-s-21",
+          {
+            "plate": "single-b",
+            "proof": "setup-j-21"
+          }
+        ],
+        "stream": "commonFollowup",
+        "sourceIndex": 0,
+        "globalIndex": 5,
+        "eventHash": "3139a590f3205821cbdbddb77c5c43ae4781d15749f819aaa3ae1249c6591700",
+        "seq": 4
+      },
+      {
+        "at": 21,
+        "kind": "receipt-still-open",
+        "by": null,
+        "object": "joint",
+        "args": {
+          "clip": "joint",
+          "customer": "K"
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": {
+          "kind": "receipt-still-open",
+          "clip": "joint",
+          "customer": "K",
+          "at": 21
+        },
+        "meta": {
+          "item": {
+            "kind": "receipt-still-open",
+            "clip": "joint",
+            "customer": "K",
+            "at": 21
+          },
+          "stream": "prefix",
+          "sourceIndex": 4,
+          "globalIndex": 4
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 4,
+        "globalIndex": 4,
+        "eventHash": "354e4c3afb799fa30100917799b5ef836890a72012faca1d282e002a9428e4cf",
+        "seq": 5
+      },
+      {
+        "at": 22,
+        "kind": "joint-private-authorized",
+        "by": "B",
+        "object": "K",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "B-j-22"
+        ],
+        "refs": [],
+        "raw": [
+          22,
+          "joint-private-authorized",
+          "B",
+          "K",
+          "B-j-22"
+        ],
+        "meta": {
+          "item": [
+            22,
+            "joint-private-authorized",
+            "B",
+            "K",
+            "B-j-22"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 1,
+          "globalIndex": 6
+        },
+        "rig": null,
+        "rest": [
+          "B-j-22"
+        ],
+        "stream": "commonFollowup",
+        "sourceIndex": 1,
+        "globalIndex": 6,
+        "eventHash": "0c3b6bf66a296dd451b50da1530c7932bfdb30f9da01359e0a9d3fbfbdad943b",
+        "seq": 6
+      },
+      {
+        "at": 22,
+        "kind": "joint-private-authorized",
+        "by": "A",
+        "object": "K",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "A-j-21"
+        ],
+        "refs": [],
+        "raw": [
+          22,
+          "joint-private-authorized",
+          "A",
+          "K",
+          "A-j-21"
+        ],
+        "meta": {
+          "item": [
+            22,
+            "joint-private-authorized",
+            "A",
+            "K",
+            "A-j-21"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 2,
+          "globalIndex": 7
+        },
+        "rig": null,
+        "rest": [
+          "A-j-21"
+        ],
+        "stream": "commonFollowup",
+        "sourceIndex": 2,
+        "globalIndex": 7,
+        "eventHash": "f8b2b9e7d056ae2c3418f5d9ceb193e866f3c4ded3a536aecbd3316b0e679867",
+        "seq": 7
+      },
+      {
+        "at": 22,
+        "kind": "solo-delivery-change-signed",
+        "by": "F",
+        "object": "solo",
+        "args": {},
+        "allowed": null,
+        "window": [
+          31,
+          36
+        ],
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          22,
+          "solo-delivery-change-signed",
+          "F",
+          "solo",
+          [
+            31,
+            36
+          ]
+        ],
+        "meta": {
+          "item": [
+            22,
+            "solo-delivery-change-signed",
+            "F",
+            "solo",
+            [
+              31,
+              36
+            ]
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 0,
+          "globalIndex": 13
+        },
+        "rig": null,
+        "rest": [
+          [
+            31,
+            36
+          ]
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 0,
+        "globalIndex": 13,
+        "eventHash": "6aa5bbf1dd2fc6d64fd6c196d5424473dc04edb403ba27b06ffefc9c51863b87",
+        "seq": 8
+      },
+      {
+        "at": 22,
+        "kind": "F-and-K-both-available-for-later-confirmation",
+        "by": "desk",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          22,
+          "F-and-K-both-available-for-later-confirmation",
+          "desk",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            22,
+            "F-and-K-both-available-for-later-confirmation",
+            "desk",
+            "T"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 3,
+          "globalIndex": 8
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "commonFollowup",
+        "sourceIndex": 3,
+        "globalIndex": 8,
+        "eventHash": "d77442ffbbb2fc274760487546dea783ffd1b2bdd62d4c6f7cc059cb327744e8",
+        "seq": 9
+      },
+      {
+        "at": 22,
+        "kind": "actual-fixture-in-use",
+        "by": "joint",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          22,
+          "actual-fixture-in-use",
+          "joint",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            22,
+            "actual-fixture-in-use",
+            "joint",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 1,
+          "globalIndex": 14
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "branch-observed",
+        "sourceIndex": 1,
+        "globalIndex": 14,
+        "eventHash": "a127233967df6302a97f8499ff6edc27414b23779add82736e946b6bdc476d4c",
+        "seq": 10
+      },
+      {
+        "at": 26,
+        "kind": "actual-pickup-request",
+        "by": "F",
+        "object": "solo",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          26,
+          "actual-pickup-request",
+          "F",
+          "solo"
+        ],
+        "meta": {
+          "item": [
+            26,
+            "actual-pickup-request",
+            "F",
+            "solo"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 4,
+          "globalIndex": 9
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "commonFollowup",
+        "sourceIndex": 4,
+        "globalIndex": 9,
+        "eventHash": "ec3548cb42a5129c947a432fc21fb30c72466002101cb57510c275e40297cbc5",
+        "seq": 11
+      },
+      {
+        "at": 26,
+        "kind": "matched-angle-proof",
+        "by": "camera",
+        "object": "joint",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [
+          "T"
+        ],
+        "raw": [
+          26,
+          "matched-angle-proof",
+          "camera",
+          "joint",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            26,
+            "matched-angle-proof",
+            "camera",
+            "joint",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 2,
+          "globalIndex": 15
+        },
+        "rig": "T",
+        "rest": [
+          "T"
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 2,
+        "globalIndex": 15,
+        "eventHash": "bcaf3d6d198349013e3749a64bb3d20e56fc940152825179145e2c4a6bb1c4ce",
+        "seq": 12
+      },
+      {
+        "at": 27,
+        "kind": "actual-pickup-request",
+        "by": "K",
+        "object": "joint",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          27,
+          "actual-pickup-request",
+          "K",
+          "joint"
+        ],
+        "meta": {
+          "item": [
+            27,
+            "actual-pickup-request",
+            "K",
+            "joint"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 5,
+          "globalIndex": 10
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "commonFollowup",
+        "sourceIndex": 5,
+        "globalIndex": 10,
+        "eventHash": "92464d81bff5d5c2da25cc74ce4222dbc434ba09e7584cfa73e54111c93c166f",
+        "seq": 13
+      },
+      {
+        "at": 27,
+        "kind": "actual-joint-pickup",
+        "by": "K",
+        "object": "joint",
+        "args": {
+          "fixture": "T",
+          "plate": "relative-ab",
+          "scene": "take-26",
+          "frames": [
+            "A:left",
+            "B:right"
+          ],
+          "receipts": [
+            "A-j-21",
+            "B-j-22"
+          ]
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "A-j-21",
+          "B-j-22"
+        ],
+        "refs": [],
+        "raw": [
+          27,
+          "actual-joint-pickup",
+          "K",
+          "joint",
+          [
+            "A-j-21",
+            "B-j-22"
+          ],
+          {
+            "fixture": "T",
+            "plate": "relative-ab",
+            "scene": "take-26",
+            "frames": [
+              "A:left",
+              "B:right"
+            ],
+            "receipts": [
+              "A-j-21",
+              "B-j-22"
+            ]
+          }
+        ],
+        "meta": {
+          "item": [
+            27,
+            "actual-joint-pickup",
+            "K",
+            "joint",
+            [
+              "A-j-21",
+              "B-j-22"
+            ],
+            {
+              "fixture": "T",
+              "plate": "relative-ab",
+              "scene": "take-26",
+              "frames": [
+                "A:left",
+                "B:right"
+              ],
+              "receipts": [
+                "A-j-21",
+                "B-j-22"
+              ]
+            }
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 3,
+          "globalIndex": 16
+        },
+        "rig": null,
+        "rest": [
+          [
+            "A-j-21",
+            "B-j-22"
+          ],
+          {
+            "fixture": "T",
+            "plate": "relative-ab",
+            "scene": "take-26",
+            "frames": [
+              "A:left",
+              "B:right"
+            ],
+            "receipts": [
+              "A-j-21",
+              "B-j-22"
+            ]
+          }
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 3,
+        "globalIndex": 16,
+        "eventHash": "44716f6d1c018f673d518b0322ea71cd80e116785600a45e8c6cf762c483a555",
+        "seq": 14
+      },
+      {
+        "at": 27,
+        "kind": "actual-fixture-release",
+        "by": "joint",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          27,
+          "actual-fixture-release",
+          "joint",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            27,
+            "actual-fixture-release",
+            "joint",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 4,
+          "globalIndex": 17
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "branch-observed",
+        "sourceIndex": 4,
+        "globalIndex": 17,
+        "eventHash": "c88ca01283883ca15c56218c1b961001b32edcf3b40f94b65ee1d1bea157ffc6",
+        "seq": 15
+      },
+      {
+        "at": 28,
+        "kind": "joint-authorization-withdrawal",
+        "by": "B",
+        "object": "K",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "B-j-22"
+        ],
+        "refs": [],
+        "raw": [
+          28,
+          "joint-authorization-withdrawal",
+          "B",
+          "K",
+          "B-j-22"
+        ],
+        "meta": {
+          "item": [
+            28,
+            "joint-authorization-withdrawal",
+            "B",
+            "K",
+            "B-j-22"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 6,
+          "globalIndex": 11
+        },
+        "rig": null,
+        "rest": [
+          "B-j-22"
+        ],
+        "stream": "commonFollowup",
+        "sourceIndex": 6,
+        "globalIndex": 11,
+        "eventHash": "63d0ff103700e0f719a6d434f0db61685e4323b4ac8c4071cbe97a665993f223",
+        "seq": 16
+      },
+      {
+        "at": 29,
+        "kind": "amendment-receipt",
+        "by": "K",
+        "object": "joint",
+        "args": {
+          "originalReceipt": "K-27-joint",
+          "scopeWithdrawn": [
+            "B:right"
+          ],
+          "otherScope": [
+            "A:left"
+          ]
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          29,
+          "amendment-receipt",
+          "K",
+          "joint",
+          {
+            "originalReceipt": "K-27-joint",
+            "scopeWithdrawn": [
+              "B:right"
+            ],
+            "otherScope": [
+              "A:left"
+            ]
+          }
+        ],
+        "meta": {
+          "item": [
+            29,
+            "amendment-receipt",
+            "K",
+            "joint",
+            {
+              "originalReceipt": "K-27-joint",
+              "scopeWithdrawn": [
+                "B:right"
+              ],
+              "otherScope": [
+                "A:left"
+              ]
+            }
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 5,
+          "globalIndex": 18
+        },
+        "rig": null,
+        "rest": [
+          {
+            "originalReceipt": "K-27-joint",
+            "scopeWithdrawn": [
+              "B:right"
+            ],
+            "otherScope": [
+              "A:left"
+            ]
+          }
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 5,
+        "globalIndex": 18,
+        "eventHash": "052684f78c8b0c76c89d758aecd95235dd618a330fbf472706d6ef944fa0d4be",
+        "seq": 17
+      },
+      {
+        "at": 31,
+        "kind": "new-shoot-request",
+        "by": "P",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          31,
+          "new-shoot-request",
+          "P",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            31,
+            "new-shoot-request",
+            "P",
+            "T"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 7,
+          "globalIndex": 12
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "commonFollowup",
+        "sourceIndex": 7,
+        "globalIndex": 12,
+        "eventHash": "11ffc0d80619780ea238ac181e5e73bc73c708294da7128b5a734fd76a820bc8",
+        "seq": 18
+      },
+      {
+        "at": 31,
+        "kind": "actual-fixture-bind",
+        "by": "solo",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          31,
+          "actual-fixture-bind",
+          "solo",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            31,
+            "actual-fixture-bind",
+            "solo",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 6,
+          "globalIndex": 19
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "branch-observed",
+        "sourceIndex": 6,
+        "globalIndex": 19,
+        "eventHash": "9eb0278d42615ea6e5af4de58af0f4f2f191f1ccb3c338445e18d81723bde5d2",
+        "seq": 19
+      },
+      {
+        "at": 35,
+        "kind": "actual-solo-pickup",
+        "by": "F",
+        "object": "solo",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "B-s-21"
+        ],
+        "refs": [],
+        "raw": [
+          35,
+          "actual-solo-pickup",
+          "F",
+          "solo",
+          "B-s-21"
+        ],
+        "meta": {
+          "item": [
+            35,
+            "actual-solo-pickup",
+            "F",
+            "solo",
+            "B-s-21"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 7,
+          "globalIndex": 20
+        },
+        "rig": null,
+        "rest": [
+          "B-s-21"
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 7,
+        "globalIndex": 20,
+        "eventHash": "c82df01d44721bbd6ecfa7b41d8c5a232e9b497c6fe84a063a67983cc4f09362",
+        "seq": 20
+      },
+      {
+        "at": 35,
+        "kind": "fixture-actual-return-after-preview",
+        "by": "solo",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [
+          "signed-release"
+        ],
+        "raw": [
+          35,
+          "fixture-actual-return-after-preview",
+          "solo",
+          "T",
+          "signed-release"
+        ],
+        "meta": {
+          "item": [
+            35,
+            "fixture-actual-return-after-preview",
+            "solo",
+            "T",
+            "signed-release"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 8,
+          "globalIndex": 21
+        },
+        "rig": "T",
+        "rest": [
+          "signed-release"
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 8,
+        "globalIndex": 21,
+        "eventHash": "16171a971aca1b01d025a55377c324a3d1f2773619d86b4771bc275ae2bd563e",
+        "seq": 21
+      },
+      {
+        "at": 36,
+        "kind": "actual-fixture-bind",
+        "by": "P",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          36,
+          "actual-fixture-bind",
+          "P",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            36,
+            "actual-fixture-bind",
+            "P",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 9,
+          "globalIndex": 22
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "branch-observed",
+        "sourceIndex": 9,
+        "globalIndex": 22,
+        "eventHash": "3638c0dc0749695e9ddaaac4f537bdce4f1c2c102f25538b40340d6331282170",
+        "seq": 22
+      }
+    ]
+  },
+  "state": {
+    "branchIndex": 1,
+    "branchId": "branch-2",
+    "branchExpected": "同意改期后联合取景用真实共同实物和双授权让 K 拿到组合，撤回后可补注。F 晚一轮实际拿到独立预览，下一单取得已实归夹具后进场。",
+    "slots": [
+      {
+        "id": "joint",
+        "clip": "AB",
+        "needed": [
+          "A:left",
+          "B:right"
+        ],
+        "latestAt": 30,
+        "baseplate": "relative-ab"
+      },
+      {
+        "id": "solo",
+        "clip": "B",
+        "needed": [
+          "B:right"
+        ],
+        "latestAt": 27,
+        "baseplate": "single-b"
+      },
+      {
+        "id": "rig",
+        "fixture": "T",
+        "usableSpan": [
+          21,
+          27
+        ],
+        "rounds": 1
+      }
+    ],
+    "sharedFacts": {
+      "fixture": "T",
+      "time": [
+        22,
+        27
+      ],
+      "capturesBeforeBothDeadlines": 1,
+      "captureLength": 4,
+      "independentDeadline": 27,
+      "jointDeadline": 30,
+      "nextWindow": [
+        31,
+        36
+      ],
+      "jointEvidence": "A:left and B:right same proven mounted scene",
+      "consent": {
+        "A joint": "A-j-21",
+        "B joint private K": "B-j-22",
+        "B preview F": "B-s-21"
+      },
+      "sameSerialButSeparateAuthorization": true,
+      "independentPhysicalSetup": "single-b",
+      "jointPhysicalSetup": "relative-ab",
+      "samePhysicalFrameDoesNotSatisfyBoth": true
+    },
+    "events": [
+      {
+        "at": 17,
+        "kind": "old-preview-received",
+        "by": null,
+        "object": "joint",
+        "args": {
+          "clip": "joint",
+          "customer": "K",
+          "scope": [
+            "A:left"
+          ]
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": {
+          "kind": "old-preview-received",
+          "clip": "joint",
+          "customer": "K",
+          "scope": [
+            "A:left"
+          ],
+          "at": 17
+        },
+        "meta": {
+          "item": {
+            "kind": "old-preview-received",
+            "clip": "joint",
+            "customer": "K",
+            "scope": [
+              "A:left"
+            ],
+            "at": 17
+          },
+          "stream": "prefix",
+          "sourceIndex": 0,
+          "globalIndex": 0
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 0,
+        "globalIndex": 0,
+        "eventHash": "d514708fa6cd53d6e603aeb56371d0233f174edbf6419d510d784d475e5e8129",
+        "seq": 0
+      },
+      {
+        "at": 19,
+        "kind": "moved",
+        "by": null,
+        "object": "T",
+        "args": {
+          "rig": "T",
+          "from": "A",
+          "to": "B"
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [
+          "T"
+        ],
+        "raw": {
+          "kind": "moved",
+          "rig": "T",
+          "from": "A",
+          "to": "B",
+          "at": 19
+        },
+        "meta": {
+          "item": {
+            "kind": "moved",
+            "rig": "T",
+            "from": "A",
+            "to": "B",
+            "at": 19
+          },
+          "stream": "prefix",
+          "sourceIndex": 1,
+          "globalIndex": 1
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 1,
+        "globalIndex": 1,
+        "eventHash": "dbaf2b29691d8973792a4d2ed03bbfc625c03b161ce0dfa2504c05e7d2c96e58",
+        "seq": 1
+      },
+      {
+        "at": 21,
+        "kind": "ready-to-retake",
+        "by": null,
+        "object": "T",
+        "args": {
+          "rig": "T",
+          "candidate": [
+            "joint",
+            "solo"
+          ]
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [
+          "T"
+        ],
+        "raw": {
+          "kind": "ready-to-retake",
+          "rig": "T",
+          "candidate": [
+            "joint",
+            "solo"
+          ],
+          "at": 21
+        },
+        "meta": {
+          "item": {
+            "kind": "ready-to-retake",
+            "rig": "T",
+            "candidate": [
+              "joint",
+              "solo"
+            ],
+            "at": 21
+          },
+          "stream": "prefix",
+          "sourceIndex": 2,
+          "globalIndex": 2
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 2,
+        "globalIndex": 2,
+        "eventHash": "64ea45d0cd939c45886a8ecfb3fd8b2495eda7c6367c5edd2225739f63cf677d",
+        "seq": 2
+      },
+      {
+        "at": 21,
+        "kind": "scope-authorized",
+        "by": "B",
+        "object": null,
+        "args": {
+          "owner": "B",
+          "allowed": [
+            "private-preview"
+          ]
+        },
+        "allowed": [
+          "private-preview"
+        ],
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": {
+          "kind": "scope-authorized",
+          "owner": "B",
+          "allowed": [
+            "private-preview"
+          ],
+          "at": 21
+        },
+        "meta": {
+          "item": {
+            "kind": "scope-authorized",
+            "owner": "B",
+            "allowed": [
+              "private-preview"
+            ],
+            "at": 21
+          },
+          "stream": "prefix",
+          "sourceIndex": 3,
+          "globalIndex": 3
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 3,
+        "globalIndex": 3,
+        "eventHash": "afef57deca1f3274fff5397358cfaecc84535ef6c1f2041ac0107ecc2134e96f",
+        "seq": 3
+      },
+      {
+        "at": 21,
+        "kind": "private-preview-confirmed",
+        "by": "B",
+        "object": "F",
+        "args": {
+          "plate": "single-b",
+          "proof": "setup-j-21"
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "B-s-21"
+        ],
+        "refs": [],
+        "raw": [
+          21,
+          "private-preview-confirmed",
+          "B",
+          "F",
+          "B-s-21",
+          {
+            "plate": "single-b",
+            "proof": "setup-j-21"
+          }
+        ],
+        "meta": {
+          "item": [
+            21,
+            "private-preview-confirmed",
+            "B",
+            "F",
+            "B-s-21",
+            {
+              "plate": "single-b",
+              "proof": "setup-j-21"
+            }
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 0,
+          "globalIndex": 5
+        },
+        "rig": null,
+        "rest": [
+          "B-s-21",
+          {
+            "plate": "single-b",
+            "proof": "setup-j-21"
+          }
+        ],
+        "stream": "commonFollowup",
+        "sourceIndex": 0,
+        "globalIndex": 5,
+        "eventHash": "3139a590f3205821cbdbddb77c5c43ae4781d15749f819aaa3ae1249c6591700",
+        "seq": 4
+      },
+      {
+        "at": 21,
+        "kind": "receipt-still-open",
+        "by": null,
+        "object": "joint",
+        "args": {
+          "clip": "joint",
+          "customer": "K"
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": {
+          "kind": "receipt-still-open",
+          "clip": "joint",
+          "customer": "K",
+          "at": 21
+        },
+        "meta": {
+          "item": {
+            "kind": "receipt-still-open",
+            "clip": "joint",
+            "customer": "K",
+            "at": 21
+          },
+          "stream": "prefix",
+          "sourceIndex": 4,
+          "globalIndex": 4
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "prefix",
+        "sourceIndex": 4,
+        "globalIndex": 4,
+        "eventHash": "354e4c3afb799fa30100917799b5ef836890a72012faca1d282e002a9428e4cf",
+        "seq": 5
+      },
+      {
+        "at": 22,
+        "kind": "joint-private-authorized",
+        "by": "B",
+        "object": "K",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "B-j-22"
+        ],
+        "refs": [],
+        "raw": [
+          22,
+          "joint-private-authorized",
+          "B",
+          "K",
+          "B-j-22"
+        ],
+        "meta": {
+          "item": [
+            22,
+            "joint-private-authorized",
+            "B",
+            "K",
+            "B-j-22"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 1,
+          "globalIndex": 6
+        },
+        "rig": null,
+        "rest": [
+          "B-j-22"
+        ],
+        "stream": "commonFollowup",
+        "sourceIndex": 1,
+        "globalIndex": 6,
+        "eventHash": "0c3b6bf66a296dd451b50da1530c7932bfdb30f9da01359e0a9d3fbfbdad943b",
+        "seq": 6
+      },
+      {
+        "at": 22,
+        "kind": "joint-private-authorized",
+        "by": "A",
+        "object": "K",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "A-j-21"
+        ],
+        "refs": [],
+        "raw": [
+          22,
+          "joint-private-authorized",
+          "A",
+          "K",
+          "A-j-21"
+        ],
+        "meta": {
+          "item": [
+            22,
+            "joint-private-authorized",
+            "A",
+            "K",
+            "A-j-21"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 2,
+          "globalIndex": 7
+        },
+        "rig": null,
+        "rest": [
+          "A-j-21"
+        ],
+        "stream": "commonFollowup",
+        "sourceIndex": 2,
+        "globalIndex": 7,
+        "eventHash": "f8b2b9e7d056ae2c3418f5d9ceb193e866f3c4ded3a536aecbd3316b0e679867",
+        "seq": 7
+      },
+      {
+        "at": 22,
+        "kind": "solo-delivery-change-signed",
+        "by": "F",
+        "object": "solo",
+        "args": {},
+        "allowed": null,
+        "window": [
+          31,
+          36
+        ],
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          22,
+          "solo-delivery-change-signed",
+          "F",
+          "solo",
+          [
+            31,
+            36
+          ]
+        ],
+        "meta": {
+          "item": [
+            22,
+            "solo-delivery-change-signed",
+            "F",
+            "solo",
+            [
+              31,
+              36
+            ]
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 0,
+          "globalIndex": 13
+        },
+        "rig": null,
+        "rest": [
+          [
+            31,
+            36
+          ]
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 0,
+        "globalIndex": 13,
+        "eventHash": "6aa5bbf1dd2fc6d64fd6c196d5424473dc04edb403ba27b06ffefc9c51863b87",
+        "seq": 8
+      },
+      {
+        "at": 22,
+        "kind": "F-and-K-both-available-for-later-confirmation",
+        "by": "desk",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          22,
+          "F-and-K-both-available-for-later-confirmation",
+          "desk",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            22,
+            "F-and-K-both-available-for-later-confirmation",
+            "desk",
+            "T"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 3,
+          "globalIndex": 8
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "commonFollowup",
+        "sourceIndex": 3,
+        "globalIndex": 8,
+        "eventHash": "d77442ffbbb2fc274760487546dea783ffd1b2bdd62d4c6f7cc059cb327744e8",
+        "seq": 9
+      },
+      {
+        "at": 22,
+        "kind": "actual-fixture-in-use",
+        "by": "joint",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          22,
+          "actual-fixture-in-use",
+          "joint",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            22,
+            "actual-fixture-in-use",
+            "joint",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 1,
+          "globalIndex": 14
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "branch-observed",
+        "sourceIndex": 1,
+        "globalIndex": 14,
+        "eventHash": "a127233967df6302a97f8499ff6edc27414b23779add82736e946b6bdc476d4c",
+        "seq": 10
+      },
+      {
+        "at": 26,
+        "kind": "actual-pickup-request",
+        "by": "F",
+        "object": "solo",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          26,
+          "actual-pickup-request",
+          "F",
+          "solo"
+        ],
+        "meta": {
+          "item": [
+            26,
+            "actual-pickup-request",
+            "F",
+            "solo"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 4,
+          "globalIndex": 9
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "commonFollowup",
+        "sourceIndex": 4,
+        "globalIndex": 9,
+        "eventHash": "ec3548cb42a5129c947a432fc21fb30c72466002101cb57510c275e40297cbc5",
+        "seq": 11
+      },
+      {
+        "at": 26,
+        "kind": "matched-angle-proof",
+        "by": "camera",
+        "object": "joint",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [
+          "T"
+        ],
+        "raw": [
+          26,
+          "matched-angle-proof",
+          "camera",
+          "joint",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            26,
+            "matched-angle-proof",
+            "camera",
+            "joint",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 2,
+          "globalIndex": 15
+        },
+        "rig": "T",
+        "rest": [
+          "T"
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 2,
+        "globalIndex": 15,
+        "eventHash": "bcaf3d6d198349013e3749a64bb3d20e56fc940152825179145e2c4a6bb1c4ce",
+        "seq": 12
+      },
+      {
+        "at": 27,
+        "kind": "actual-pickup-request",
+        "by": "K",
+        "object": "joint",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          27,
+          "actual-pickup-request",
+          "K",
+          "joint"
+        ],
+        "meta": {
+          "item": [
+            27,
+            "actual-pickup-request",
+            "K",
+            "joint"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 5,
+          "globalIndex": 10
+        },
+        "rig": null,
+        "rest": [],
+        "stream": "commonFollowup",
+        "sourceIndex": 5,
+        "globalIndex": 10,
+        "eventHash": "92464d81bff5d5c2da25cc74ce4222dbc434ba09e7584cfa73e54111c93c166f",
+        "seq": 13
+      },
+      {
+        "at": 27,
+        "kind": "actual-joint-pickup",
+        "by": "K",
+        "object": "joint",
+        "args": {
+          "fixture": "T",
+          "plate": "relative-ab",
+          "scene": "take-26",
+          "frames": [
+            "A:left",
+            "B:right"
+          ],
+          "receipts": [
+            "A-j-21",
+            "B-j-22"
+          ]
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "A-j-21",
+          "B-j-22"
+        ],
+        "refs": [],
+        "raw": [
+          27,
+          "actual-joint-pickup",
+          "K",
+          "joint",
+          [
+            "A-j-21",
+            "B-j-22"
+          ],
+          {
+            "fixture": "T",
+            "plate": "relative-ab",
+            "scene": "take-26",
+            "frames": [
+              "A:left",
+              "B:right"
+            ],
+            "receipts": [
+              "A-j-21",
+              "B-j-22"
+            ]
+          }
+        ],
+        "meta": {
+          "item": [
+            27,
+            "actual-joint-pickup",
+            "K",
+            "joint",
+            [
+              "A-j-21",
+              "B-j-22"
+            ],
+            {
+              "fixture": "T",
+              "plate": "relative-ab",
+              "scene": "take-26",
+              "frames": [
+                "A:left",
+                "B:right"
+              ],
+              "receipts": [
+                "A-j-21",
+                "B-j-22"
+              ]
+            }
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 3,
+          "globalIndex": 16
+        },
+        "rig": null,
+        "rest": [
+          [
+            "A-j-21",
+            "B-j-22"
+          ],
+          {
+            "fixture": "T",
+            "plate": "relative-ab",
+            "scene": "take-26",
+            "frames": [
+              "A:left",
+              "B:right"
+            ],
+            "receipts": [
+              "A-j-21",
+              "B-j-22"
+            ]
+          }
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 3,
+        "globalIndex": 16,
+        "eventHash": "44716f6d1c018f673d518b0322ea71cd80e116785600a45e8c6cf762c483a555",
+        "seq": 14
+      },
+      {
+        "at": 27,
+        "kind": "actual-fixture-release",
+        "by": "joint",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          27,
+          "actual-fixture-release",
+          "joint",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            27,
+            "actual-fixture-release",
+            "joint",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 4,
+          "globalIndex": 17
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "branch-observed",
+        "sourceIndex": 4,
+        "globalIndex": 17,
+        "eventHash": "c88ca01283883ca15c56218c1b961001b32edcf3b40f94b65ee1d1bea157ffc6",
+        "seq": 15
+      },
+      {
+        "at": 28,
+        "kind": "joint-authorization-withdrawal",
+        "by": "B",
+        "object": "K",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "B-j-22"
+        ],
+        "refs": [],
+        "raw": [
+          28,
+          "joint-authorization-withdrawal",
+          "B",
+          "K",
+          "B-j-22"
+        ],
+        "meta": {
+          "item": [
+            28,
+            "joint-authorization-withdrawal",
+            "B",
+            "K",
+            "B-j-22"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 6,
+          "globalIndex": 11
+        },
+        "rig": null,
+        "rest": [
+          "B-j-22"
+        ],
+        "stream": "commonFollowup",
+        "sourceIndex": 6,
+        "globalIndex": 11,
+        "eventHash": "63d0ff103700e0f719a6d434f0db61685e4323b4ac8c4071cbe97a665993f223",
+        "seq": 16
+      },
+      {
+        "at": 29,
+        "kind": "amendment-receipt",
+        "by": "K",
+        "object": "joint",
+        "args": {
+          "originalReceipt": "K-27-joint",
+          "scopeWithdrawn": [
+            "B:right"
+          ],
+          "otherScope": [
+            "A:left"
+          ]
+        },
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          29,
+          "amendment-receipt",
+          "K",
+          "joint",
+          {
+            "originalReceipt": "K-27-joint",
+            "scopeWithdrawn": [
+              "B:right"
+            ],
+            "otherScope": [
+              "A:left"
+            ]
+          }
+        ],
+        "meta": {
+          "item": [
+            29,
+            "amendment-receipt",
+            "K",
+            "joint",
+            {
+              "originalReceipt": "K-27-joint",
+              "scopeWithdrawn": [
+                "B:right"
+              ],
+              "otherScope": [
+                "A:left"
+              ]
+            }
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 5,
+          "globalIndex": 18
+        },
+        "rig": null,
+        "rest": [
+          {
+            "originalReceipt": "K-27-joint",
+            "scopeWithdrawn": [
+              "B:right"
+            ],
+            "otherScope": [
+              "A:left"
+            ]
+          }
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 5,
+        "globalIndex": 18,
+        "eventHash": "052684f78c8b0c76c89d758aecd95235dd618a330fbf472706d6ef944fa0d4be",
+        "seq": 17
+      },
+      {
+        "at": 31,
+        "kind": "new-shoot-request",
+        "by": "P",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          31,
+          "new-shoot-request",
+          "P",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            31,
+            "new-shoot-request",
+            "P",
+            "T"
+          ],
+          "stream": "commonFollowup",
+          "sourceIndex": 7,
+          "globalIndex": 12
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "commonFollowup",
+        "sourceIndex": 7,
+        "globalIndex": 12,
+        "eventHash": "11ffc0d80619780ea238ac181e5e73bc73c708294da7128b5a734fd76a820bc8",
+        "seq": 18
+      },
+      {
+        "at": 31,
+        "kind": "actual-fixture-bind",
+        "by": "solo",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          31,
+          "actual-fixture-bind",
+          "solo",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            31,
+            "actual-fixture-bind",
+            "solo",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 6,
+          "globalIndex": 19
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "branch-observed",
+        "sourceIndex": 6,
+        "globalIndex": 19,
+        "eventHash": "9eb0278d42615ea6e5af4de58af0f4f2f191f1ccb3c338445e18d81723bde5d2",
+        "seq": 19
+      },
+      {
+        "at": 35,
+        "kind": "actual-solo-pickup",
+        "by": "F",
+        "object": "solo",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [
+          "B-s-21"
+        ],
+        "refs": [],
+        "raw": [
+          35,
+          "actual-solo-pickup",
+          "F",
+          "solo",
+          "B-s-21"
+        ],
+        "meta": {
+          "item": [
+            35,
+            "actual-solo-pickup",
+            "F",
+            "solo",
+            "B-s-21"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 7,
+          "globalIndex": 20
+        },
+        "rig": null,
+        "rest": [
+          "B-s-21"
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 7,
+        "globalIndex": 20,
+        "eventHash": "c82df01d44721bbd6ecfa7b41d8c5a232e9b497c6fe84a063a67983cc4f09362",
+        "seq": 20
+      },
+      {
+        "at": 35,
+        "kind": "fixture-actual-return-after-preview",
+        "by": "solo",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [
+          "signed-release"
+        ],
+        "raw": [
+          35,
+          "fixture-actual-return-after-preview",
+          "solo",
+          "T",
+          "signed-release"
+        ],
+        "meta": {
+          "item": [
+            35,
+            "fixture-actual-return-after-preview",
+            "solo",
+            "T",
+            "signed-release"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 8,
+          "globalIndex": 21
+        },
+        "rig": "T",
+        "rest": [
+          "signed-release"
+        ],
+        "stream": "branch-observed",
+        "sourceIndex": 8,
+        "globalIndex": 21,
+        "eventHash": "16171a971aca1b01d025a55377c324a3d1f2773619d86b4771bc275ae2bd563e",
+        "seq": 21
+      },
+      {
+        "at": 36,
+        "kind": "actual-fixture-bind",
+        "by": "P",
+        "object": "T",
+        "args": {},
+        "allowed": null,
+        "window": null,
+        "credentials": [],
+        "refs": [],
+        "raw": [
+          36,
+          "actual-fixture-bind",
+          "P",
+          "T"
+        ],
+        "meta": {
+          "item": [
+            36,
+            "actual-fixture-bind",
+            "P",
+            "T"
+          ],
+          "stream": "branch-observed",
+          "sourceIndex": 9,
+          "globalIndex": 22
+        },
+        "rig": "T",
+        "rest": [],
+        "stream": "branch-observed",
+        "sourceIndex": 9,
+        "globalIndex": 22,
+        "eventHash": "3638c0dc0749695e9ddaaac4f537bdce4f1c2c102f25538b40340d6331282170",
+        "seq": 22
+      }
+    ],
+    "scopeGrants": [
+      {
+        "id": "SCOPE-B-private-preview-21",
+        "owner": "B",
+        "scope": "private-preview",
+        "allowed": [
+          "private-preview"
+        ],
+        "at": 21,
+        "sourceSeq": 3
+      }
+    ],
+    "auths": [
+      {
+        "id": "B-s-21",
+        "purpose": "independent-preview-private",
+        "owner": "B",
+        "grantee": "F",
+        "scope": "private-preview",
+        "segment": "B:right",
+        "at": 21,
+        "withdrawnAt": null,
+        "sourceSeq": 4
+      },
+      {
+        "id": "B-j-22",
+        "purpose": "joint-private-catalog",
+        "owner": "B",
+        "grantee": "K",
+        "segment": "B:right",
+        "scope": "joint-private",
+        "at": 22,
+        "withdrawnAt": 28,
+        "sourceSeq": 6,
+        "status": "withdrawn",
+        "withdrawalEventSeq": 16
+      },
+      {
+        "id": "A-j-21",
+        "purpose": "joint-private-catalog",
+        "owner": "A",
+        "grantee": "K",
+        "segment": "A:left",
+        "scope": "joint-private",
+        "at": 22,
+        "withdrawnAt": null,
+        "sourceSeq": 7
+      }
+    ],
+    "promises": [
+      {
+        "id": "B-s-21",
+        "kind": "independent-preview-promise",
+        "owner": "B",
+        "recipient": "F",
+        "at": 21,
+        "scope": "private-preview",
+        "slot": "solo",
+        "angleLabel": "B:right",
+        "plateId": "single-b",
+        "setupProof": "setup-j-21",
+        "status": "delivered",
+        "rescheduleWindow": [
+          31,
+          36
+        ],
+        "consentId": "CONS-F-reschedule-22",
+        "deliveryReceiptId": "F-35-solo",
+        "sourceSeq": 4
+      }
+    ],
+    "consents": [
+      {
+        "id": "CONS-F-reschedule-22",
+        "kind": "delivery-reschedule",
+        "originalRecipient": "F",
+        "slot": "solo",
+        "window": [
+          31,
+          36
+        ],
+        "at": 22,
+        "signed": true,
+        "sourceSeq": 8
+      }
+    ],
+    "requests": [
+      {
+        "id": "REQ-11",
+        "at": 26,
+        "requester": "F",
+        "slot": "solo",
+        "status": "matched",
+        "sourceSeq": 11,
+        "matchedAt": 35,
+        "matchedRecipient": "F"
+      },
+      {
+        "id": "REQ-13",
+        "at": 27,
+        "requester": "K",
+        "slot": "joint",
+        "status": "matched",
+        "sourceSeq": 13,
+        "matchedAt": 27,
+        "matchedRecipient": "K"
+      },
+      {
+        "id": "ORDER-P",
+        "order": "P",
+        "kind": "new-shoot-order",
+        "at": 31,
+        "rig": "T",
+        "status": "requested",
+        "sourceSeq": 18
+      }
+    ],
+    "fixture": {
+      "id": "T",
+      "segments": [
+        {
+          "id": "OCC-joint-22",
+          "occupant": "joint",
+          "rig": "T",
+          "startAt": 22,
+          "endAt": 27,
+          "startKind": "actual-fixture-in-use",
+          "startEventSeq": 10,
+          "endEventSeq": 15,
+          "releaseMode": "release",
+          "context": null,
+          "status": "released"
+        },
+        {
+          "id": "OCC-solo-31",
+          "occupant": "solo",
+          "rig": "T",
+          "startAt": 31,
+          "endAt": 35,
+          "startKind": "actual-fixture-bind",
+          "startEventSeq": 19,
+          "endEventSeq": 21,
+          "releaseMode": "signed-return",
+          "context": null,
+          "status": "released"
+        },
+        {
+          "id": "OCC-P-36",
+          "occupant": "P",
+          "rig": "T",
+          "startAt": 36,
+          "endAt": null,
+          "startKind": "actual-fixture-bind",
+          "startEventSeq": 22,
+          "endEventSeq": null,
+          "releaseMode": null,
+          "context": null,
+          "status": "occupied"
+        }
+      ]
+    },
+    "mounts": [
+      {
+        "mountId": "setup-j-21",
+        "plateId": "single-b",
+        "plateKind": "single-standard",
+        "scene": "setup-j-21",
+        "at": 21,
+        "slot": "solo",
+        "angles": [
+          "B:right"
+        ],
+        "relativeMeasurement": null,
+        "proofEventSeq": 4,
+        "note": "独立预览原约：单件标准底板，档位与 B:right 定向由实物装夹决定"
+      },
+      {
+        "mountId": "take-26-scene",
+        "plateId": "relative-ab",
+        "plateKind": "relative-double",
+        "scene": "take-26",
+        "at": 26,
+        "slot": "joint",
+        "angles": [
+          "A:left",
+          "B:right"
+        ],
+        "relativeMeasurement": {
+          "axis": "relative-x",
+          "spanMm": 120,
+          "gapMm": 64,
+          "measuredFrom": "take-26",
+          "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+        },
+        "proofEventSeq": 12,
+        "mountBasis": null
+      },
+      {
+        "mountId": "setup-j-21-reset",
+        "plateId": "single-b",
+        "plateKind": "single-standard",
+        "scene": "take-solo-35",
+        "at": 35,
+        "slot": "solo",
+        "angles": [
+          "B:right"
+        ],
+        "relativeMeasurement": null,
+        "proofEventSeq": 20,
+        "mountBasis": null
+      }
+    ],
+    "captures": [
+      {
+        "takeId": "take-26",
+        "slot": "joint",
+        "plateId": "relative-ab",
+        "plateKind": "relative-double",
+        "at": 26,
+        "proofKind": "matched-angle-proof",
+        "proofEventSeq": 12,
+        "occupationId": "OCC-joint-22",
+        "interval": [
+          22,
+          26
+        ],
+        "frames": [
+          {
+            "frameId": "take-26-A-left",
+            "fileBase": "take-26-A-left",
+            "takeId": "take-26",
+            "angleLabel": "A:left",
+            "scene": {
+              "frameId": "take-26-A-left",
+              "takeId": "take-26",
+              "angleLabel": "A:left",
+              "merchant": "A",
+              "unit": "L",
+              "clampedDeg": 45,
+              "plateId": "relative-ab",
+              "plateKind": "relative-double",
+              "fixtureId": "T",
+              "occupationId": "OCC-joint-22",
+              "interval": [
+                22,
+                26
+              ],
+              "captureAt": 26,
+              "camera": {
+                "id": "cam-syn-take26",
+                "triggerRef": true,
+                "trigger": "trg-take-26"
+              },
+              "credentialRefs": [
+                "A-j-21"
+              ],
+              "recipient": "K",
+              "companion": {
+                "angleLabel": "B:right",
+                "merchant": "B",
+                "unit": "R",
+                "clampedDeg": 45,
+                "title": "B 档样品 · 右向搭配角"
+              },
+              "relative": {
+                "axis": "relative-x",
+                "spanMm": 120,
+                "gapMm": 64,
+                "measuredFrom": "take-26",
+                "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+              },
+              "mountBasis": null
+            },
+            "files": {
+              "svg": "take-26-A-left.svg",
+              "png": "take-26-A-left.png"
+            },
+            "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+            "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+            "width": 520,
+            "height": 300
+          },
+          {
+            "frameId": "take-26-B-right",
+            "fileBase": "take-26-B-right",
+            "takeId": "take-26",
+            "angleLabel": "B:right",
+            "scene": {
+              "frameId": "take-26-B-right",
+              "takeId": "take-26",
+              "angleLabel": "B:right",
+              "merchant": "B",
+              "unit": "R",
+              "clampedDeg": 45,
+              "plateId": "relative-ab",
+              "plateKind": "relative-double",
+              "fixtureId": "T",
+              "occupationId": "OCC-joint-22",
+              "interval": [
+                22,
+                26
+              ],
+              "captureAt": 26,
+              "camera": {
+                "id": "cam-syn-take26",
+                "triggerRef": true,
+                "trigger": "trg-take-26"
+              },
+              "credentialRefs": [
+                "B-j-22"
+              ],
+              "recipient": "K",
+              "companion": {
+                "angleLabel": "A:left",
+                "merchant": "A",
+                "unit": "L",
+                "clampedDeg": 45,
+                "title": "A 档样品 · 左向搭配角"
+              },
+              "relative": {
+                "axis": "relative-x",
+                "spanMm": 120,
+                "gapMm": 64,
+                "measuredFrom": "take-26",
+                "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+              },
+              "mountBasis": null
+            },
+            "files": {
+              "svg": "take-26-B-right.svg",
+              "png": "take-26-B-right.png"
+            },
+            "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+            "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+            "width": 520,
+            "height": 300
+          }
+        ],
+        "relativeMeasurement": {
+          "axis": "relative-x",
+          "spanMm": 120,
+          "gapMm": 64,
+          "measuredFrom": "take-26",
+          "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+        },
+        "cameraWitness": {
+          "id": "cam-syn-take26",
+          "triggerRef": true,
+          "trigger": "trg-take-26"
+        },
+        "mountBasis": null,
+        "status": "captured"
+      },
+      {
+        "takeId": "take-solo-35",
+        "slot": "solo",
+        "plateId": "single-b",
+        "plateKind": "single-standard",
+        "at": 35,
+        "proofKind": "actual-solo-pickup",
+        "proofEventSeq": 20,
+        "occupationId": "OCC-solo-31",
+        "interval": [
+          31,
+          35
+        ],
+        "frames": [
+          {
+            "frameId": "take-solo-35-B-right",
+            "fileBase": "take-solo-35-B-right",
+            "takeId": "take-solo-35",
+            "angleLabel": "B:right",
+            "scene": {
+              "frameId": "take-solo-35-B-right",
+              "takeId": "take-solo-35",
+              "angleLabel": "B:right",
+              "merchant": "B",
+              "unit": "R",
+              "clampedDeg": 45,
+              "plateId": "single-b",
+              "plateKind": "single-standard",
+              "fixtureId": "T",
+              "occupationId": "OCC-solo-31",
+              "interval": [
+                31,
+                35
+              ],
+              "captureAt": 35,
+              "camera": {
+                "id": "cam-syn-takesolo35",
+                "triggerRef": true,
+                "trigger": "trg-take-solo-35"
+              },
+              "credentialRefs": [
+                "B-s-21"
+              ],
+              "recipient": "F",
+              "relative": null,
+              "mountBasis": null
+            },
+            "files": {
+              "svg": "take-solo-35-B-right.svg",
+              "png": "take-solo-35-B-right.png"
+            },
+            "svgSha256": "86e99a68a05bb30b227e6676ca7202ae019af86434665f5731aa7f6934233730",
+            "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+            "width": 520,
+            "height": 300
+          }
+        ],
+        "relativeMeasurement": null,
+        "cameraWitness": {
+          "id": "cam-syn-takesolo35",
+          "triggerRef": true,
+          "trigger": "trg-take-solo-35"
+        },
+        "mountBasis": null,
+        "status": "captured"
+      }
+    ],
+    "receipts": [
+      {
+        "id": "K-17-old-joint",
+        "kind": "legacy-delivered-preview",
+        "recipient": "K",
+        "clip": "joint",
+        "at": 17,
+        "scope": [
+          "A:left"
+        ],
+        "credentialRefs": [],
+        "frameArtifacts": [],
+        "authSnapshot": [],
+        "status": "received-before-window",
+        "sourceEventSeq": 0,
+        "eventHash": "d514708fa6cd53d6e603aeb56371d0233f174edbf6419d510d784d475e5e8129",
+        "raw": {
+          "kind": "old-preview-received",
+          "clip": "joint",
+          "customer": "K",
+          "scope": [
+            "A:left"
+          ],
+          "at": 17
+        },
+        "recordHash": "15891642699a780bc47886a13b0df0f9fe0a189eace7e34e84ca617ddb7ea950"
+      },
+      {
+        "id": "K-27-joint",
+        "kind": "combined-catalog-reception",
+        "recipient": "K",
+        "at": 27,
+        "packageId": "PKG-K-27-joint",
+        "clip": "joint",
+        "credentialRefs": [
+          "A-j-21",
+          "B-j-22"
+        ],
+        "scope": [
+          "A:left",
+          "B:right"
+        ],
+        "frameArtifacts": [
+          {
+            "frameId": "take-26-A-left",
+            "fileBase": "take-26-A-left",
+            "takeId": "take-26",
+            "angleLabel": "A:left",
+            "files": {
+              "svg": "take-26-A-left.svg",
+              "png": "take-26-A-left.png"
+            },
+            "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+            "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+            "width": 520,
+            "height": 300
+          },
+          {
+            "frameId": "take-26-B-right",
+            "fileBase": "take-26-B-right",
+            "takeId": "take-26",
+            "angleLabel": "B:right",
+            "files": {
+              "svg": "take-26-B-right.svg",
+              "png": "take-26-B-right.png"
+            },
+            "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+            "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+            "width": 520,
+            "height": 300
+          }
+        ],
+        "authSnapshot": [
+          {
+            "id": "A-j-21",
+            "found": true,
+            "owner": "A",
+            "grantee": "K",
+            "purpose": "joint-private-catalog",
+            "segment": "A:left",
+            "scope": "joint-private",
+            "grantedAt": 22,
+            "withdrawnAt": null,
+            "stateAtDelivery": "active-at-delivery",
+            "sourceSeq": 7
+          },
+          {
+            "id": "B-j-22",
+            "found": true,
+            "owner": "B",
+            "grantee": "K",
+            "purpose": "joint-private-catalog",
+            "segment": "B:right",
+            "scope": "joint-private",
+            "grantedAt": 22,
+            "withdrawnAt": null,
+            "stateAtDelivery": "active-at-delivery",
+            "sourceSeq": 6
+          }
+        ],
+        "captureTakeId": "take-26",
+        "extraEvidence": {
+          "fixture": "T",
+          "plate": "relative-ab",
+          "scene": "take-26",
+          "frames": [
+            "A:left",
+            "B:right"
+          ],
+          "receipts": [
+            "A-j-21",
+            "B-j-22"
+          ]
+        },
+        "status": "annotated",
+        "amendmentIds": [
+          "AM-29-K-27-joint"
+        ],
+        "redeliveries": [],
+        "sourceEventSeq": 14,
+        "eventHash": "44716f6d1c018f673d518b0322ea71cd80e116785600a45e8c6cf762c483a555",
+        "raw": [
+          27,
+          "actual-joint-pickup",
+          "K",
+          "joint",
+          [
+            "A-j-21",
+            "B-j-22"
+          ],
+          {
+            "fixture": "T",
+            "plate": "relative-ab",
+            "scene": "take-26",
+            "frames": [
+              "A:left",
+              "B:right"
+            ],
+            "receipts": [
+              "A-j-21",
+              "B-j-22"
+            ]
+          }
+        ],
+        "recordHash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20"
+      },
+      {
+        "id": "F-35-solo",
+        "kind": "independent-preview-delivery-after-reschedule",
+        "recipient": "F",
+        "at": 35,
+        "packageId": "PKG-F-35-solo",
+        "clip": "solo",
+        "credentialRefs": [
+          "B-s-21"
+        ],
+        "scope": [
+          "B:right"
+        ],
+        "frameArtifacts": [
+          {
+            "frameId": "take-solo-35-B-right",
+            "fileBase": "take-solo-35-B-right",
+            "takeId": "take-solo-35",
+            "angleLabel": "B:right",
+            "files": {
+              "svg": "take-solo-35-B-right.svg",
+              "png": "take-solo-35-B-right.png"
+            },
+            "svgSha256": "86e99a68a05bb30b227e6676ca7202ae019af86434665f5731aa7f6934233730",
+            "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+            "width": 520,
+            "height": 300
+          }
+        ],
+        "authSnapshot": [
+          {
+            "id": "B-s-21",
+            "found": true,
+            "owner": "B",
+            "grantee": "F",
+            "purpose": "independent-preview-private",
+            "segment": "B:right",
+            "scope": "private-preview",
+            "grantedAt": 21,
+            "withdrawnAt": null,
+            "stateAtDelivery": "active-at-delivery",
+            "sourceSeq": 4
+          }
+        ],
+        "captureTakeId": "take-solo-35",
+        "extraEvidence": null,
+        "status": "received",
+        "amendmentIds": [],
+        "redeliveries": [],
+        "sourceEventSeq": 20,
+        "eventHash": "c82df01d44721bbd6ecfa7b41d8c5a232e9b497c6fe84a063a67983cc4f09362",
+        "raw": [
+          35,
+          "actual-solo-pickup",
+          "F",
+          "solo",
+          "B-s-21"
+        ],
+        "recordHash": "68224874b3cdb7c2a36ca12664c0d084605a59a30e82a44185cd97f5dbc9e1de"
+      }
+    ],
+    "amendments": [
+      {
+        "id": "AM-29-K-27-joint",
+        "type": "scope-annotation-addendum",
+        "status": "received",
+        "issuedAt": 28,
+        "receivedAt": 29,
+        "channel": "local-handover-desk",
+        "basis": {
+          "eventKind": "joint-authorization-withdrawal",
+          "eventSeq": 16,
+          "at": 28,
+          "credential": "B-j-22",
+          "owner": "B",
+          "grantee": "K",
+          "withdrawnScopes": [
+            "B:right"
+          ]
+        },
+        "targetKind": "receipt",
+        "originalReceiptId": "K-27-joint",
+        "originalReceiptHash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20",
+        "originalFrameHashes": [
+          {
+            "frameId": "take-26-A-left",
+            "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12"
+          },
+          {
+            "frameId": "take-26-B-right",
+            "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28"
+          }
+        ],
+        "changes": [
+          {
+            "op": "withdraw-scope-annotation",
+            "credential": "B-j-22",
+            "removedScopes": [
+              "B:right"
+            ],
+            "effect": "授权自撤回时刻起失效；仅影响该授权对应范围"
+          },
+          {
+            "op": "retain-scope",
+            "scopes": [
+              "A:left"
+            ],
+            "effect": "其余授权范围与原领件凭据不变"
+          }
+        ],
+        "annotationText": "补注：B 于 t=28 收回授权 B-j-22（B:right）。您 t=27 领取的 K-27-joint 原包凭据与帧哈希保持不变；该范围自 t=28 起不再随联合目录引用，保留范围：A:left。",
+        "receiptEventSeq": 17,
+        "confirmationArgs": {
+          "originalReceipt": "K-27-joint",
+          "scopeWithdrawn": [
+            "B:right"
+          ],
+          "otherScope": [
+            "A:left"
+          ]
+        }
+      }
+    ],
+    "outbox": [
+      {
+        "id": "DLV-K-27-joint",
+        "kind": "preview-package",
+        "recipient": "K",
+        "channel": "local-handover-desk",
+        "at": 27,
+        "packageId": "PKG-K-27-joint",
+        "receiptId": "K-27-joint",
+        "credentialRefs": [
+          "A-j-21",
+          "B-j-22"
+        ],
+        "frameArtifacts": [
+          {
+            "frameId": "take-26-A-left",
+            "fileBase": "take-26-A-left",
+            "takeId": "take-26",
+            "angleLabel": "A:left",
+            "files": {
+              "svg": "take-26-A-left.svg",
+              "png": "take-26-A-left.png"
+            },
+            "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+            "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+            "width": 520,
+            "height": 300
+          },
+          {
+            "frameId": "take-26-B-right",
+            "fileBase": "take-26-B-right",
+            "takeId": "take-26",
+            "angleLabel": "B:right",
+            "files": {
+              "svg": "take-26-B-right.svg",
+              "png": "take-26-B-right.png"
+            },
+            "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+            "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+            "width": 520,
+            "height": 300
+          }
+        ],
+        "status": "received-by-recipient",
+        "summary": "K 领取 combined-catalog-reception（A:left,B:right）"
+      },
+      {
+        "id": "DLV-AM-29-K-27-joint",
+        "kind": "amendment-addendum",
+        "recipient": "K",
+        "channel": "local-handover-desk",
+        "at": 28,
+        "amendmentId": "AM-29-K-27-joint",
+        "status": "received-by-recipient",
+        "summary": "补注：B 于 t=28 收回授权 B-j-22（B:right）。您 t=27 领取的 K-27-joint 原包凭据与帧哈希保持不变；该范围自 t=28 起不再随联合目录引用，保留范围：A:left。"
+      },
+      {
+        "id": "DLV-F-35-solo",
+        "kind": "preview-package",
+        "recipient": "F",
+        "channel": "local-handover-desk",
+        "at": 35,
+        "packageId": "PKG-F-35-solo",
+        "receiptId": "F-35-solo",
+        "credentialRefs": [
+          "B-s-21"
+        ],
+        "frameArtifacts": [
+          {
+            "frameId": "take-solo-35-B-right",
+            "fileBase": "take-solo-35-B-right",
+            "takeId": "take-solo-35",
+            "angleLabel": "B:right",
+            "files": {
+              "svg": "take-solo-35-B-right.svg",
+              "png": "take-solo-35-B-right.png"
+            },
+            "svgSha256": "86e99a68a05bb30b227e6676ca7202ae019af86434665f5731aa7f6934233730",
+            "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+            "width": 520,
+            "height": 300
+          }
+        ],
+        "status": "received-by-recipient",
+        "summary": "F 领取 independent-preview-delivery-after-reschedule（B:right）"
+      }
+    ],
+    "checks": [
+      {
+        "id": "legacy-preview-explainable",
+        "title": "t=17 已交组合片段预览保留为可查回凭据",
+        "ok": true,
+        "detail": {
+          "id": "K-17-old-joint",
+          "kind": "legacy-delivered-preview",
+          "recipient": "K",
+          "clip": "joint",
+          "at": 17,
+          "scope": [
+            "A:left"
+          ],
+          "credentialRefs": [],
+          "frameArtifacts": [],
+          "authSnapshot": [],
+          "status": "received-before-window",
+          "sourceEventSeq": 0,
+          "eventHash": "d514708fa6cd53d6e603aeb56371d0233f174edbf6419d510d784d475e5e8129",
+          "raw": {
+            "kind": "old-preview-received",
+            "clip": "joint",
+            "customer": "K",
+            "scope": [
+              "A:left"
+            ],
+            "at": 17
+          },
+          "recordHash": "15891642699a780bc47886a13b0df0f9fe0a189eace7e34e84ca617ddb7ea950"
+        }
+      },
+      {
+        "id": "scope-grant-B-private",
+        "title": "B 方独立预览范围授权（private-preview）登记",
+        "ok": true,
+        "detail": {
+          "id": "SCOPE-B-private-preview-21",
+          "owner": "B",
+          "scope": "private-preview",
+          "allowed": [
+            "private-preview"
+          ],
+          "at": 21,
+          "sourceSeq": 3
+        }
+      },
+      {
+        "id": "reschedule-requires-original-recipient",
+        "title": "独立预览改到下一轮由原收件人 F 签署确认且窗口匹配",
+        "ok": true,
+        "detail": {
+          "id": "CONS-F-reschedule-22",
+          "kind": "delivery-reschedule",
+          "originalRecipient": "F",
+          "slot": "solo",
+          "window": [
+            31,
+            36
+          ],
+          "at": 22,
+          "signed": true,
+          "sourceSeq": 8
+        }
+      },
+      {
+        "id": "fixture-inuse-10",
+        "title": "夹具 T 实际进入占用（joint 取景轮）",
+        "ok": true,
+        "detail": {
+          "occupationId": "OCC-joint-22"
+        }
+      },
+      {
+        "id": "joint-same-scene-proof",
+        "title": "联合目录两角度来自同一已装夹场景 take-26（relative-ab，同一次相对量取）",
+        "ok": true,
+        "detail": {
+          "takeId": "take-26",
+          "plate": "relative-ab",
+          "frameHashes": [
+            {
+              "frameId": "take-26-A-left",
+              "fileBase": "take-26-A-left",
+              "takeId": "take-26",
+              "angleLabel": "A:left",
+              "files": {
+                "svg": "take-26-A-left.svg",
+                "png": "take-26-A-left.png"
+              },
+              "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+              "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+              "width": 520,
+              "height": 300
+            },
+            {
+              "frameId": "take-26-B-right",
+              "fileBase": "take-26-B-right",
+              "takeId": "take-26",
+              "angleLabel": "B:right",
+              "files": {
+                "svg": "take-26-B-right.svg",
+                "png": "take-26-B-right.png"
+              },
+              "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+              "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+              "width": 520,
+              "height": 300
+            }
+          ]
+        }
+      },
+      {
+        "id": "joint-combined-reception",
+        "title": "同一客商 K 在 t=27 一次领取组合目录（双授权 + 同场景双角度实物依据）",
+        "ok": true,
+        "detail": {
+          "receipt": "K-27-joint",
+          "authSnapshot": [
+            {
+              "id": "A-j-21",
+              "found": true,
+              "owner": "A",
+              "grantee": "K",
+              "purpose": "joint-private-catalog",
+              "segment": "A:left",
+              "scope": "joint-private",
+              "grantedAt": 22,
+              "withdrawnAt": null,
+              "stateAtDelivery": "active-at-delivery",
+              "sourceSeq": 7
+            },
+            {
+              "id": "B-j-22",
+              "found": true,
+              "owner": "B",
+              "grantee": "K",
+              "purpose": "joint-private-catalog",
+              "segment": "B:right",
+              "scope": "joint-private",
+              "grantedAt": 22,
+              "withdrawnAt": null,
+              "stateAtDelivery": "active-at-delivery",
+              "sourceSeq": 6
+            }
+          ],
+          "frameArtifacts": [
+            {
+              "frameId": "take-26-A-left",
+              "fileBase": "take-26-A-left",
+              "takeId": "take-26",
+              "angleLabel": "A:left",
+              "files": {
+                "svg": "take-26-A-left.svg",
+                "png": "take-26-A-left.png"
+              },
+              "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+              "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+              "width": 520,
+              "height": 300
+            },
+            {
+              "frameId": "take-26-B-right",
+              "fileBase": "take-26-B-right",
+              "takeId": "take-26",
+              "angleLabel": "B:right",
+              "files": {
+                "svg": "take-26-B-right.svg",
+                "png": "take-26-B-right.png"
+              },
+              "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+              "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+              "width": 520,
+              "height": 300
+            }
+          ]
+        }
+      },
+      {
+        "id": "fixture-release-15",
+        "title": "夹具 T 释放（joint 轮结束）",
+        "ok": true,
+        "detail": {
+          "occupationId": "OCC-joint-22"
+        }
+      },
+      {
+        "id": "withdrawal-scoped",
+        "title": "撤回仅收回 B-j-22（B:right 对 K 的联合私享）；A-j-21 与 B-s-21 仍有效",
+        "ok": true,
+        "detail": {
+          "withdrawn": "B-j-22",
+          "stillActive": [
+            "A-j-21",
+            "B-s-21"
+          ]
+        }
+      },
+      {
+        "id": "amendment-completed",
+        "title": "领件后授权收回已实际办理补注并取得收件回执",
+        "ok": true,
+        "detail": {
+          "amendmentId": "AM-29-K-27-joint",
+          "originalReceiptId": "K-27-joint",
+          "changes": [
+            {
+              "op": "withdraw-scope-annotation",
+              "credential": "B-j-22",
+              "removedScopes": [
+                "B:right"
+              ],
+              "effect": "授权自撤回时刻起失效；仅影响该授权对应范围"
+            },
+            {
+              "op": "retain-scope",
+              "scopes": [
+                "A:left"
+              ],
+              "effect": "其余授权范围与原领件凭据不变"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fixture-bind-19",
+        "title": "夹具 T 实际绑定 solo",
+        "ok": true,
+        "detail": {
+          "occupationId": "OCC-solo-31",
+          "context": null
+        }
+      },
+      {
+        "id": "solo-fulfilled-after-consented-reschedule",
+        "title": "分支二：F 签署改期后，B 的独立预览在 [31,36] 下一轮用单件标准底板实际交付",
+        "ok": true,
+        "detail": {
+          "receipt": "F-35-solo",
+          "at": 35,
+          "rescheduleWindow": [
+            31,
+            36
+          ],
+          "consentId": "CONS-F-reschedule-22"
+        }
+      },
+      {
+        "id": "withdrawal-does-not-touch-solo",
+        "title": "t=28 撤回 B-j-22 不影响 B-s-21 对 F 的独立预览授权",
+        "ok": true,
+        "detail": {
+          "receipt": "F-35-solo"
+        }
+      },
+      {
+        "id": "fixture-signed-return",
+        "title": "独立预览拍完后夹具 T 凭 signed-release 实际归位",
+        "ok": true,
+        "detail": {
+          "occupationId": "OCC-solo-31",
+          "occupant": "solo",
+          "at": 35
+        }
+      },
+      {
+        "id": "fixture-bind-22",
+        "title": "夹具 T 实际绑定 P",
+        "ok": true,
+        "detail": {
+          "occupationId": "OCC-P-36",
+          "context": null
+        }
+      },
+      {
+        "id": "fixture-no-overlap",
+        "title": "所有夹具占用段在离散刻度上互不重叠",
+        "ok": true,
+        "detail": {
+          "intervals": [
+            {
+              "id": "OCC-joint-22",
+              "occupant": "joint",
+              "start": 22,
+              "end": 27
+            },
+            {
+              "id": "OCC-solo-31",
+              "occupant": "solo",
+              "start": 31,
+              "end": 35
+            },
+            {
+              "id": "OCC-P-36",
+              "occupant": "P",
+              "start": 36,
+              "end": 36
+            }
+          ],
+          "overlap": null
+        }
+      },
+      {
+        "id": "one-round-before-deadline",
+        "title": "夹具在交稿前窗口 [21,27] 只安排 1 轮取景",
+        "ok": true,
+        "detail": {
+          "roundsInWindow": [
+            {
+              "id": "OCC-joint-22",
+              "occupant": "joint",
+              "startAt": 22
+            }
+          ]
+        }
+      },
+      {
+        "id": "one-frame-cannot-serve-both-contracts",
+        "title": "独立预览=单件标准底板 single-b；联合目录=双件 relative-ab；同一画面不兑现两份原约",
+        "ok": true,
+        "detail": {
+          "captures": [
+            {
+              "takeId": "take-26",
+              "slot": "joint",
+              "plate": "relative-ab"
+            },
+            {
+              "takeId": "take-solo-35",
+              "slot": "solo",
+              "plate": "single-b"
+            }
+          ],
+          "platesByTake": [
+            [
+              "take-26",
+              "relative-ab"
+            ],
+            [
+              "take-solo-35",
+              "single-b"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "receipt-auth-K-27-joint",
+        "title": "回执 K-27-joint 领取时全部授权处于有效状态",
+        "ok": true,
+        "detail": {
+          "receipt": "K-27-joint",
+          "at": 27,
+          "authSnapshot": [
+            {
+              "id": "A-j-21",
+              "found": true,
+              "owner": "A",
+              "grantee": "K",
+              "purpose": "joint-private-catalog",
+              "segment": "A:left",
+              "scope": "joint-private",
+              "grantedAt": 22,
+              "withdrawnAt": null,
+              "stateAtDelivery": "active-at-delivery",
+              "sourceSeq": 7
+            },
+            {
+              "id": "B-j-22",
+              "found": true,
+              "owner": "B",
+              "grantee": "K",
+              "purpose": "joint-private-catalog",
+              "segment": "B:right",
+              "scope": "joint-private",
+              "grantedAt": 22,
+              "withdrawnAt": null,
+              "stateAtDelivery": "active-at-delivery",
+              "sourceSeq": 6
+            }
+          ]
+        }
+      },
+      {
+        "id": "receipt-auth-F-35-solo",
+        "title": "回执 F-35-solo 领取时全部授权处于有效状态",
+        "ok": true,
+        "detail": {
+          "receipt": "F-35-solo",
+          "at": 35,
+          "authSnapshot": [
+            {
+              "id": "B-s-21",
+              "found": true,
+              "owner": "B",
+              "grantee": "F",
+              "purpose": "independent-preview-private",
+              "segment": "B:right",
+              "scope": "private-preview",
+              "grantedAt": 21,
+              "withdrawnAt": null,
+              "stateAtDelivery": "active-at-delivery",
+              "sourceSeq": 4
+            }
+          ]
+        }
+      },
+      {
+        "id": "amendment-closed-AM-29-K-27-joint",
+        "title": "补注 AM-29-K-27-joint 已分发并取得回执",
+        "ok": true,
+        "detail": {
+          "amendmentId": "AM-29-K-27-joint",
+          "status": "received",
+          "receivedAt": 29
+        }
+      },
+      {
+        "id": "original-receipt-immutable-AM-29-K-27-joint",
+        "title": "补注不改变原领件凭据 K-27-joint 的哈希",
+        "ok": true,
+        "detail": {
+          "originalReceipt": "K-27-joint"
+        }
+      },
+      {
+        "id": "schedule-entry-P",
+        "title": "新拍摄单 P 进场时刻计算 36 与现场 bind 36 一致",
+        "ok": true,
+        "detail": {
+          "order": "P",
+          "requestedAt": 31,
+          "earliestEntryAt": 36,
+          "observedBindAt": 36,
+          "gate": [
+            "新单请求到达 t=31",
+            "t=31 夹具被其他占用段占满",
+            "t=32 夹具被其他占用段占满",
+            "t=33 夹具被其他占用段占满",
+            "t=34 夹具被其他占用段占满",
+            "t=35 夹具被其他占用段占满",
+            "夹具在 t=36 首次满足“已实归且可绑定”"
+          ],
+          "matchesObserved": true
+        }
+      }
+    ],
+    "scheduleDecisions": [
+      {
+        "order": "P",
+        "requestedAt": 31,
+        "earliestEntryAt": 36,
+        "observedBindAt": 36,
+        "gate": [
+          "新单请求到达 t=31",
+          "t=31 夹具被其他占用段占满",
+          "t=32 夹具被其他占用段占满",
+          "t=33 夹具被其他占用段占满",
+          "t=34 夹具被其他占用段占满",
+          "t=35 夹具被其他占用段占满",
+          "夹具在 t=36 首次满足“已实归且可绑定”"
+        ],
+        "matchesObserved": true
+      }
+    ]
+  },
+  "ledger": {
+    "entries": [
+      {
+        "seq": 0,
+        "kind": "run-started",
+        "at": null,
+        "ref": null,
+        "payload": {
+          "branchId": "branch-2",
+          "expected": "同意改期后联合取景用真实共同实物和双授权让 K 拿到组合，撤回后可补注。F 晚一轮实际拿到独立预览，下一单取得已实归夹具后进场。",
+          "eventCount": 23
+        },
+        "prevHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "hash": "3e8f9fd30ea8d9a02b9fa79cb22549322dc4d82c5a46f501520e2307b0eaab49"
+      },
+      {
+        "seq": 1,
+        "kind": "receipt-registered",
+        "at": 17,
+        "ref": "K-17-old-joint",
+        "payload": {
+          "receiptId": "K-17-old-joint",
+          "kind": "legacy-delivered-preview",
+          "recipient": "K",
+          "clip": "joint",
+          "scope": [
+            "A:left"
+          ]
+        },
+        "prevHash": "3e8f9fd30ea8d9a02b9fa79cb22549322dc4d82c5a46f501520e2307b0eaab49",
+        "hash": "15891642699a780bc47886a13b0df0f9fe0a189eace7e34e84ca617ddb7ea950"
+      },
+      {
+        "seq": 2,
+        "kind": "fixture-handover",
+        "at": 19,
+        "ref": "moved-A-B",
+        "payload": {
+          "rig": "T",
+          "from": "A",
+          "to": "B",
+          "at": 19,
+          "note": "夹具物理交接（操作责任转移），占用事实仍以 actual-fixture-* 为准；A 方仍欠合拍角度"
+        },
+        "prevHash": "15891642699a780bc47886a13b0df0f9fe0a189eace7e34e84ca617ddb7ea950",
+        "hash": "8322789767c5bea9df54d31695b05e6604971b33877e37c22e1829bf0e0b744b"
+      },
+      {
+        "seq": 3,
+        "kind": "retake-window-offered",
+        "at": 21,
+        "ref": null,
+        "payload": {
+          "rig": "T",
+          "candidates": [
+            "joint",
+            "solo"
+          ],
+          "at": 21,
+          "rigContract": {
+            "id": "rig",
+            "fixture": "T",
+            "usableSpan": [
+              21,
+              27
+            ],
+            "rounds": 1
+          }
+        },
+        "prevHash": "8322789767c5bea9df54d31695b05e6604971b33877e37c22e1829bf0e0b744b",
+        "hash": "d83bf8bf3cf36e829325519612fe1cab94d4164cf3b300572c10766c73d35303"
+      },
+      {
+        "seq": 4,
+        "kind": "scope-authorized",
+        "at": 21,
+        "ref": "SCOPE-B-private-preview-21",
+        "payload": {
+          "id": "SCOPE-B-private-preview-21",
+          "owner": "B",
+          "scope": "private-preview",
+          "allowed": [
+            "private-preview"
+          ],
+          "at": 21,
+          "sourceSeq": 3
+        },
+        "prevHash": "d83bf8bf3cf36e829325519612fe1cab94d4164cf3b300572c10766c73d35303",
+        "hash": "511a93cded8688bc505e3513a574813b809156332764821cc653984411564138"
+      },
+      {
+        "seq": 5,
+        "kind": "authorization-registered",
+        "at": 21,
+        "ref": "B-s-21",
+        "payload": {
+          "id": "B-s-21",
+          "purpose": "independent-preview-private",
+          "owner": "B",
+          "grantee": "F",
+          "scope": "private-preview",
+          "segment": "B:right",
+          "at": 21,
+          "withdrawnAt": null,
+          "sourceSeq": 4
+        },
+        "prevHash": "511a93cded8688bc505e3513a574813b809156332764821cc653984411564138",
+        "hash": "7d8db7b36313b4c346e487f1459f38ec201a7ee17eee0bd6de18e4ee4b9d2ac0"
+      },
+      {
+        "seq": 6,
+        "kind": "independent-preview-promised",
+        "at": 21,
+        "ref": "B-s-21",
+        "payload": {
+          "id": "B-s-21",
+          "kind": "independent-preview-promise",
+          "owner": "B",
+          "recipient": "F",
+          "at": 21,
+          "scope": "private-preview",
+          "slot": "solo",
+          "angleLabel": "B:right",
+          "plateId": "single-b",
+          "setupProof": "setup-j-21",
+          "status": "promised",
+          "rescheduleWindow": null,
+          "consentId": null,
+          "deliveryReceiptId": null,
+          "sourceSeq": 4
+        },
+        "prevHash": "7d8db7b36313b4c346e487f1459f38ec201a7ee17eee0bd6de18e4ee4b9d2ac0",
+        "hash": "c46e61785d3d45e976f22b7ccead9ba9598923179d0aadc67a522d27f9caafe5"
+      },
+      {
+        "seq": 7,
+        "kind": "receipt-thread-open",
+        "at": 21,
+        "ref": null,
+        "payload": {
+          "clip": "joint",
+          "customer": "K",
+          "at": 21
+        },
+        "prevHash": "c46e61785d3d45e976f22b7ccead9ba9598923179d0aadc67a522d27f9caafe5",
+        "hash": "9cd33145061366684cd44974010e401689b7809e8b3c26a6d36cea6bea24e211"
+      },
+      {
+        "seq": 8,
+        "kind": "authorization-registered",
+        "at": 22,
+        "ref": "B-j-22",
+        "payload": {
+          "id": "B-j-22",
+          "purpose": "joint-private-catalog",
+          "owner": "B",
+          "grantee": "K",
+          "segment": "B:right",
+          "scope": "joint-private",
+          "at": 22,
+          "withdrawnAt": null,
+          "sourceSeq": 6
+        },
+        "prevHash": "9cd33145061366684cd44974010e401689b7809e8b3c26a6d36cea6bea24e211",
+        "hash": "63449ed2dcc9afc52d829558a39f7598608e9baa64b64b97d71f2826ebb84975"
+      },
+      {
+        "seq": 9,
+        "kind": "joint-authorization-registered",
+        "at": 22,
+        "ref": "B-j-22",
+        "payload": {
+          "credential": "B-j-22",
+          "owner": "B",
+          "grantee": "K",
+          "segment": "B:right",
+          "at": 22
+        },
+        "prevHash": "63449ed2dcc9afc52d829558a39f7598608e9baa64b64b97d71f2826ebb84975",
+        "hash": "e509feefb627c2cfedb5fb7cf1a8f5d5ba95554037c49344aa4117d06372f5d6"
+      },
+      {
+        "seq": 10,
+        "kind": "authorization-registered",
+        "at": 22,
+        "ref": "A-j-21",
+        "payload": {
+          "id": "A-j-21",
+          "purpose": "joint-private-catalog",
+          "owner": "A",
+          "grantee": "K",
+          "segment": "A:left",
+          "scope": "joint-private",
+          "at": 22,
+          "withdrawnAt": null,
+          "sourceSeq": 7
+        },
+        "prevHash": "e509feefb627c2cfedb5fb7cf1a8f5d5ba95554037c49344aa4117d06372f5d6",
+        "hash": "362ba686724ab040d3cf351aacbdd76ddbc396ddd35cfbaf0ec2c2a77e2d8a9e"
+      },
+      {
+        "seq": 11,
+        "kind": "joint-authorization-registered",
+        "at": 22,
+        "ref": "A-j-21",
+        "payload": {
+          "credential": "A-j-21",
+          "owner": "A",
+          "grantee": "K",
+          "segment": "A:left",
+          "at": 22
+        },
+        "prevHash": "362ba686724ab040d3cf351aacbdd76ddbc396ddd35cfbaf0ec2c2a77e2d8a9e",
+        "hash": "8cf2a5f0c412b824d0256dae2ff42ad4e5d719af0da52d10656515e4c345555f"
+      },
+      {
+        "seq": 12,
+        "kind": "recipient-consent",
+        "at": 22,
+        "ref": "CONS-F-reschedule-22",
+        "payload": {
+          "id": "CONS-F-reschedule-22",
+          "kind": "delivery-reschedule",
+          "originalRecipient": "F",
+          "slot": "solo",
+          "window": [
+            31,
+            36
+          ],
+          "at": 22,
+          "signed": true,
+          "sourceSeq": 8
+        },
+        "prevHash": "8cf2a5f0c412b824d0256dae2ff42ad4e5d719af0da52d10656515e4c345555f",
+        "hash": "6f97e29f2ea31511c40355e29e2d165f3ef1e19f445b9a0c8feebd94d89faf29"
+      },
+      {
+        "seq": 13,
+        "kind": "recipient-availability",
+        "at": 22,
+        "ref": null,
+        "payload": {
+          "source": "desk",
+          "rig": "T",
+          "at": 22
+        },
+        "prevHash": "6f97e29f2ea31511c40355e29e2d165f3ef1e19f445b9a0c8feebd94d89faf29",
+        "hash": "e5e151e4c54f42c506bfa74b80e22cb2541cb39bd04df2848694eb2dd41fa3e8"
+      },
+      {
+        "seq": 14,
+        "kind": "fixture-occupied",
+        "at": 22,
+        "ref": "OCC-joint-22",
+        "payload": {
+          "occupationId": "OCC-joint-22",
+          "rig": "T",
+          "occupant": "joint",
+          "startAt": 22,
+          "startKind": "actual-fixture-in-use",
+          "context": null
+        },
+        "prevHash": "e5e151e4c54f42c506bfa74b80e22cb2541cb39bd04df2848694eb2dd41fa3e8",
+        "hash": "701061edf29d289f8ce14305205dd7dd0c59ccd0848efc924e084164390ca576"
+      },
+      {
+        "seq": 15,
+        "kind": "pickup-request",
+        "at": 26,
+        "ref": "REQ-11",
+        "payload": {
+          "id": "REQ-11",
+          "at": 26,
+          "requester": "F",
+          "slot": "solo",
+          "status": "open",
+          "sourceSeq": 11
+        },
+        "prevHash": "701061edf29d289f8ce14305205dd7dd0c59ccd0848efc924e084164390ca576",
+        "hash": "83d65b645288fc2cedc40ccb02ddb1627b88b257ae6695a16a4c7bcd10f5daaa"
+      },
+      {
+        "seq": 16,
+        "kind": "synthetic-frame-materialized",
+        "at": 26,
+        "ref": "take-26",
+        "payload": {
+          "frameId": "take-26-A-left",
+          "takeId": "take-26",
+          "angle": "A:left",
+          "files": {
+            "svg": "take-26-A-left.svg",
+            "png": "take-26-A-left.png"
+          },
+          "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+          "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094"
+        },
+        "prevHash": "83d65b645288fc2cedc40ccb02ddb1627b88b257ae6695a16a4c7bcd10f5daaa",
+        "hash": "4c32be05eee46be10dc24667a57dc66bb514e1f7688e14f685845adada0a5294"
+      },
+      {
+        "seq": 17,
+        "kind": "synthetic-frame-materialized",
+        "at": 26,
+        "ref": "take-26",
+        "payload": {
+          "frameId": "take-26-B-right",
+          "takeId": "take-26",
+          "angle": "B:right",
+          "files": {
+            "svg": "take-26-B-right.svg",
+            "png": "take-26-B-right.png"
+          },
+          "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+          "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01"
+        },
+        "prevHash": "4c32be05eee46be10dc24667a57dc66bb514e1f7688e14f685845adada0a5294",
+        "hash": "dc3304c4e96d52cee3dae7ac985815f7d900243fac77eb19a5e6990e1c56568a"
+      },
+      {
+        "seq": 18,
+        "kind": "capture-recorded",
+        "at": 26,
+        "ref": "take-26",
+        "payload": {
+          "takeId": "take-26",
+          "slot": "joint",
+          "plateId": "relative-ab",
+          "plateKind": "relative-double",
+          "angles": [
+            "A:left",
+            "B:right"
+          ],
+          "relativeMeasurement": {
+            "axis": "relative-x",
+            "spanMm": 120,
+            "gapMm": 64,
+            "measuredFrom": "take-26",
+            "note": "两件同时装入 relative-ab，从同一次相对位置量取"
+          },
+          "frameIds": [
+            "take-26-A-left",
+            "take-26-B-right"
+          ]
+        },
+        "prevHash": "dc3304c4e96d52cee3dae7ac985815f7d900243fac77eb19a5e6990e1c56568a",
+        "hash": "2bf08cfa46d11a2c197e4e09d8e8daa0d210d082eefe86fbc9b536961aaaf01a"
+      },
+      {
+        "seq": 19,
+        "kind": "pickup-request",
+        "at": 27,
+        "ref": "REQ-13",
+        "payload": {
+          "id": "REQ-13",
+          "at": 27,
+          "requester": "K",
+          "slot": "joint",
+          "status": "open",
+          "sourceSeq": 13
+        },
+        "prevHash": "2bf08cfa46d11a2c197e4e09d8e8daa0d210d082eefe86fbc9b536961aaaf01a",
+        "hash": "33ad7487b68b74625eb95f866c7dff82862ea720e8cd48f20699f9db2cbcf8f6"
+      },
+      {
+        "seq": 20,
+        "kind": "receipt-registered",
+        "at": 27,
+        "ref": "K-27-joint",
+        "payload": {
+          "receiptId": "K-27-joint",
+          "kind": "combined-catalog-reception",
+          "recipient": "K",
+          "at": 27,
+          "packageId": "PKG-K-27-joint",
+          "credentialRefs": [
+            "A-j-21",
+            "B-j-22"
+          ],
+          "scope": [
+            "A:left",
+            "B:right"
+          ],
+          "captureTakeId": "take-26",
+          "frameHashes": [
+            "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+            "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28"
+          ]
+        },
+        "prevHash": "33ad7487b68b74625eb95f866c7dff82862ea720e8cd48f20699f9db2cbcf8f6",
+        "hash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20"
+      },
+      {
+        "seq": 21,
+        "kind": "distribution-delivered",
+        "at": 27,
+        "ref": "DLV-K-27-joint",
+        "payload": {
+          "outboxId": "DLV-K-27-joint",
+          "recipient": "K",
+          "packageId": "PKG-K-27-joint",
+          "frameCount": 2,
+          "at": 27
+        },
+        "prevHash": "77bb52008c6c0092d0afb2cc1e1d77527543e8ffc5f1194c73237784aa5a4c20",
+        "hash": "76b579178467235c5fa77ae8bab08c887a5fd3e84e5be33584eff92c58c95df3"
+      },
+      {
+        "seq": 22,
+        "kind": "pickup-request-matched",
+        "at": 27,
+        "ref": "REQ-13",
+        "payload": {
+          "requestId": "REQ-13",
+          "slot": "joint",
+          "recipient": "K",
+          "at": 27
+        },
+        "prevHash": "76b579178467235c5fa77ae8bab08c887a5fd3e84e5be33584eff92c58c95df3",
+        "hash": "9a020bb4cf30afe2007728ed5ba1113df5e5753423bcbbd1602a7a0ad2317386"
+      },
+      {
+        "seq": 23,
+        "kind": "fixture-released",
+        "at": 27,
+        "ref": "OCC-joint-22",
+        "payload": {
+          "occupationId": "OCC-joint-22",
+          "occupant": "joint",
+          "endAt": 27,
+          "mode": "release",
+          "witness": []
+        },
+        "prevHash": "9a020bb4cf30afe2007728ed5ba1113df5e5753423bcbbd1602a7a0ad2317386",
+        "hash": "d6e4b16be8172f97bad4be7fba2340f6c1791b3136d480bda46b95f177379fa0"
+      },
+      {
+        "seq": 24,
+        "kind": "authorization-withdrawn",
+        "at": 28,
+        "ref": "B-j-22",
+        "payload": {
+          "credential": "B-j-22",
+          "owner": "B",
+          "grantee": "K",
+          "at": 28,
+          "scopeEffect": [
+            "B:right"
+          ],
+          "principle": "撤回只影响相应授权；其他授权与原领件凭据不变"
+        },
+        "prevHash": "d6e4b16be8172f97bad4be7fba2340f6c1791b3136d480bda46b95f177379fa0",
+        "hash": "d2d76f141d0a43126ff1ce795d03fd3f722449f49e81afe9a0e9222f3b6899af"
+      },
+      {
+        "seq": 25,
+        "kind": "amendment-issued",
+        "at": 28,
+        "ref": "AM-29-K-27-joint",
+        "payload": {
+          "amendmentId": "AM-29-K-27-joint",
+          "target": "K-27-joint",
+          "removedScopes": [
+            "B:right"
+          ],
+          "retainedScopes": [
+            "A:left"
+          ]
+        },
+        "prevHash": "d2d76f141d0a43126ff1ce795d03fd3f722449f49e81afe9a0e9222f3b6899af",
+        "hash": "806d4014da0eff3c40b3b007b950d1457837a4e46e640f543f8885a13ec49650"
+      },
+      {
+        "seq": 26,
+        "kind": "amendment-received",
+        "at": 29,
+        "ref": "AM-29-K-27-joint",
+        "payload": {
+          "amendmentId": "AM-29-K-27-joint",
+          "at": 29,
+          "recipient": "K",
+          "confirmationArgs": {
+            "originalReceipt": "K-27-joint",
+            "scopeWithdrawn": [
+              "B:right"
+            ],
+            "otherScope": [
+              "A:left"
+            ]
+          },
+          "outboxStatus": "received-by-recipient"
+        },
+        "prevHash": "806d4014da0eff3c40b3b007b950d1457837a4e46e640f543f8885a13ec49650",
+        "hash": "c72b3c089f1c4be5a457d491b7efa11a1940c43b375a8b3e8b76ec095c4be767"
+      },
+      {
+        "seq": 27,
+        "kind": "new-shoot-request",
+        "at": 31,
+        "ref": "ORDER-P",
+        "payload": {
+          "order": "P",
+          "rig": "T",
+          "at": 31
+        },
+        "prevHash": "c72b3c089f1c4be5a457d491b7efa11a1940c43b375a8b3e8b76ec095c4be767",
+        "hash": "0a3c7ae8d21c88db2bb715c0ceb6975459edf57aff7b4ab005b8a5ce7b05d19f"
+      },
+      {
+        "seq": 28,
+        "kind": "fixture-occupied",
+        "at": 31,
+        "ref": "OCC-solo-31",
+        "payload": {
+          "occupationId": "OCC-solo-31",
+          "rig": "T",
+          "occupant": "solo",
+          "startAt": 31,
+          "startKind": "actual-fixture-bind",
+          "context": null
+        },
+        "prevHash": "0a3c7ae8d21c88db2bb715c0ceb6975459edf57aff7b4ab005b8a5ce7b05d19f",
+        "hash": "07526951ae2c6ef05b08b37d76ce4e0d6c51ca3776935226e8e8fd5c369a89cc"
+      },
+      {
+        "seq": 29,
+        "kind": "synthetic-frame-materialized",
+        "at": 35,
+        "ref": "take-solo-35",
+        "payload": {
+          "frameId": "take-solo-35-B-right",
+          "takeId": "take-solo-35",
+          "angle": "B:right",
+          "files": {
+            "svg": "take-solo-35-B-right.svg",
+            "png": "take-solo-35-B-right.png"
+          },
+          "pngSha256": "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f",
+          "svgSha256": "86e99a68a05bb30b227e6676ca7202ae019af86434665f5731aa7f6934233730"
+        },
+        "prevHash": "07526951ae2c6ef05b08b37d76ce4e0d6c51ca3776935226e8e8fd5c369a89cc",
+        "hash": "398d613f06c4e98faf08a173a25d8b16e740a2f1f5292014be2ef2f10ae21bd1"
+      },
+      {
+        "seq": 30,
+        "kind": "capture-recorded",
+        "at": 35,
+        "ref": "take-solo-35",
+        "payload": {
+          "takeId": "take-solo-35",
+          "slot": "solo",
+          "plateId": "single-b",
+          "plateKind": "single-standard",
+          "angles": [
+            "B:right"
+          ],
+          "relativeMeasurement": null,
+          "frameIds": [
+            "take-solo-35-B-right"
+          ]
+        },
+        "prevHash": "398d613f06c4e98faf08a173a25d8b16e740a2f1f5292014be2ef2f10ae21bd1",
+        "hash": "d92eb20f31cbf49cfa9f25c4a88e926e4b129d01e1b7d37fe52495cbf5d4997b"
+      },
+      {
+        "seq": 31,
+        "kind": "receipt-registered",
+        "at": 35,
+        "ref": "F-35-solo",
+        "payload": {
+          "receiptId": "F-35-solo",
+          "kind": "independent-preview-delivery-after-reschedule",
+          "recipient": "F",
+          "at": 35,
+          "packageId": "PKG-F-35-solo",
+          "credentialRefs": [
+            "B-s-21"
+          ],
+          "scope": [
+            "B:right"
+          ],
+          "captureTakeId": "take-solo-35",
+          "frameHashes": [
+            "72d0ba94fedfb8477f9756cfad58401252296d3070c05587cfb23a246ef0840f"
+          ]
+        },
+        "prevHash": "d92eb20f31cbf49cfa9f25c4a88e926e4b129d01e1b7d37fe52495cbf5d4997b",
+        "hash": "68224874b3cdb7c2a36ca12664c0d084605a59a30e82a44185cd97f5dbc9e1de"
+      },
+      {
+        "seq": 32,
+        "kind": "distribution-delivered",
+        "at": 35,
+        "ref": "DLV-F-35-solo",
+        "payload": {
+          "outboxId": "DLV-F-35-solo",
+          "recipient": "F",
+          "packageId": "PKG-F-35-solo",
+          "frameCount": 1,
+          "at": 35
+        },
+        "prevHash": "68224874b3cdb7c2a36ca12664c0d084605a59a30e82a44185cd97f5dbc9e1de",
+        "hash": "9cb6fa87632500f5a263a9b61b04e3ec5803daf6c3fe7f8e3c1d823365f885b5"
+      },
+      {
+        "seq": 33,
+        "kind": "pickup-request-matched",
+        "at": 35,
+        "ref": "REQ-11",
+        "payload": {
+          "requestId": "REQ-11",
+          "slot": "solo",
+          "recipient": "F",
+          "at": 35
+        },
+        "prevHash": "9cb6fa87632500f5a263a9b61b04e3ec5803daf6c3fe7f8e3c1d823365f885b5",
+        "hash": "898ef0d3e6360573e26da661a23f58957e14a9de123d435559b3d7b490249f79"
+      },
+      {
+        "seq": 34,
+        "kind": "fixture-released",
+        "at": 35,
+        "ref": "OCC-solo-31",
+        "payload": {
+          "occupationId": "OCC-solo-31",
+          "occupant": "solo",
+          "endAt": 35,
+          "mode": "signed-return",
+          "witness": [
+            "signed-release"
+          ]
+        },
+        "prevHash": "898ef0d3e6360573e26da661a23f58957e14a9de123d435559b3d7b490249f79",
+        "hash": "d1194d47b6d3be0a6d1965d226f8a7e7528a26ec8f9e3000d5bcf1bd64905a2b"
+      },
+      {
+        "seq": 35,
+        "kind": "fixture-occupied",
+        "at": 36,
+        "ref": "OCC-P-36",
+        "payload": {
+          "occupationId": "OCC-P-36",
+          "rig": "T",
+          "occupant": "P",
+          "startAt": 36,
+          "startKind": "actual-fixture-bind",
+          "context": null
+        },
+        "prevHash": "d1194d47b6d3be0a6d1965d226f8a7e7528a26ec8f9e3000d5bcf1bd64905a2b",
+        "hash": "b4c8479ac303c824dbbe3add1dc1080baa92be05f8898852260b0055604cdcab"
+      },
+      {
+        "seq": 36,
+        "kind": "schedule-entry-decision",
+        "at": 31,
+        "ref": "SCHED-P",
+        "payload": {
+          "order": "P",
+          "requestedAt": 31,
+          "earliestEntryAt": 36,
+          "observedBindAt": 36,
+          "gate": [
+            "新单请求到达 t=31",
+            "t=31 夹具被其他占用段占满",
+            "t=32 夹具被其他占用段占满",
+            "t=33 夹具被其他占用段占满",
+            "t=34 夹具被其他占用段占满",
+            "t=35 夹具被其他占用段占满",
+            "夹具在 t=36 首次满足“已实归且可绑定”"
+          ],
+          "matchesObserved": true
+        },
+        "prevHash": "b4c8479ac303c824dbbe3add1dc1080baa92be05f8898852260b0055604cdcab",
+        "hash": "6e1b5d4d782fe0cec286cf8f6df4cd926427c637da8be56306d6d62a4e327cea"
+      },
+      {
+        "seq": 37,
+        "kind": "run-finalized",
+        "at": null,
+        "ref": null,
+        "payload": {
+          "ok": true,
+          "checkCount": 22,
+          "failed": [],
+          "receiptCount": 3,
+          "captureCount": 2,
+          "amendmentCount": 1,
+          "outboxCount": 3
+        },
+        "prevHash": "6e1b5d4d782fe0cec286cf8f6df4cd926427c637da8be56306d6d62a4e327cea",
+        "hash": "f2519b9d4e5b49b9eea6cb86f2ab80a55d1d2c11d8924cf311264396677c1731"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "legacy-preview-explainable",
+      "title": "t=17 已交组合片段预览保留为可查回凭据",
+      "ok": true,
+      "detail": {
+        "id": "K-17-old-joint",
+        "kind": "legacy-delivered-preview",
+        "recipient": "K",
+        "clip": "joint",
+        "at": 17,
+        "scope": [
+          "A:left"
+        ],
+        "credentialRefs": [],
+        "frameArtifacts": [],
+        "authSnapshot": [],
+        "status": "received-before-window",
+        "sourceEventSeq": 0,
+        "eventHash": "d514708fa6cd53d6e603aeb56371d0233f174edbf6419d510d784d475e5e8129",
+        "raw": {
+          "kind": "old-preview-received",
+          "clip": "joint",
+          "customer": "K",
+          "scope": [
+            "A:left"
+          ],
+          "at": 17
+        },
+        "recordHash": "15891642699a780bc47886a13b0df0f9fe0a189eace7e34e84ca617ddb7ea950"
+      }
+    },
+    {
+      "id": "scope-grant-B-private",
+      "title": "B 方独立预览范围授权（private-preview）登记",
+      "ok": true,
+      "detail": {
+        "id": "SCOPE-B-private-preview-21",
+        "owner": "B",
+        "scope": "private-preview",
+        "allowed": [
+          "private-preview"
+        ],
+        "at": 21,
+        "sourceSeq": 3
+      }
+    },
+    {
+      "id": "reschedule-requires-original-recipient",
+      "title": "独立预览改到下一轮由原收件人 F 签署确认且窗口匹配",
+      "ok": true,
+      "detail": {
+        "id": "CONS-F-reschedule-22",
+        "kind": "delivery-reschedule",
+        "originalRecipient": "F",
+        "slot": "solo",
+        "window": [
+          31,
+          36
+        ],
+        "at": 22,
+        "signed": true,
+        "sourceSeq": 8
+      }
+    },
+    {
+      "id": "fixture-inuse-10",
+      "title": "夹具 T 实际进入占用（joint 取景轮）",
+      "ok": true,
+      "detail": {
+        "occupationId": "OCC-joint-22"
+      }
+    },
+    {
+      "id": "joint-same-scene-proof",
+      "title": "联合目录两角度来自同一已装夹场景 take-26（relative-ab，同一次相对量取）",
+      "ok": true,
+      "detail": {
+        "takeId": "take-26",
+        "plate": "relative-ab",
+        "frameHashes": [
+          {
+            "frameId": "take-26-A-left",
+            "fileBase": "take-26-A-left",
+            "takeId": "take-26",
+            "angleLabel": "A:left",
+            "files": {
+              "svg": "take-26-A-left.svg",
+              "png": "take-26-A-left.png"
+            },
+            "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+            "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+            "width": 520,
+            "height": 300
+          },
+          {
+            "frameId": "take-26-B-right",
+            "fileBase": "take-26-B-right",
+            "takeId": "take-26",
+            "angleLabel": "B:right",
+            "files": {
+              "svg": "take-26-B-right.svg",
+              "png": "take-26-B-right.png"
+            },
+            "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+            "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+            "width": 520,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "id": "joint-combined-reception",
+      "title": "同一客商 K 在 t=27 一次领取组合目录（双授权 + 同场景双角度实物依据）",
+      "ok": true,
+      "detail": {
+        "receipt": "K-27-joint",
+        "authSnapshot": [
+          {
+            "id": "A-j-21",
+            "found": true,
+            "owner": "A",
+            "grantee": "K",
+            "purpose": "joint-private-catalog",
+            "segment": "A:left",
+            "scope": "joint-private",
+            "grantedAt": 22,
+            "withdrawnAt": null,
+            "stateAtDelivery": "active-at-delivery",
+            "sourceSeq": 7
+          },
+          {
+            "id": "B-j-22",
+            "found": true,
+            "owner": "B",
+            "grantee": "K",
+            "purpose": "joint-private-catalog",
+            "segment": "B:right",
+            "scope": "joint-private",
+            "grantedAt": 22,
+            "withdrawnAt": null,
+            "stateAtDelivery": "active-at-delivery",
+            "sourceSeq": 6
+          }
+        ],
+        "frameArtifacts": [
+          {
+            "frameId": "take-26-A-left",
+            "fileBase": "take-26-A-left",
+            "takeId": "take-26",
+            "angleLabel": "A:left",
+            "files": {
+              "svg": "take-26-A-left.svg",
+              "png": "take-26-A-left.png"
+            },
+            "svgSha256": "54f8fed86045880d9035dcd485561e3d1ccad9d4defc92f51b0465405d11d094",
+            "pngSha256": "7e05b4e61f408a7d4d28141fcf4cd17e93dfa62e48b429af38893e6e4448cb12",
+            "width": 520,
+            "height": 300
+          },
+          {
+            "frameId": "take-26-B-right",
+            "fileBase": "take-26-B-right",
+            "takeId": "take-26",
+            "angleLabel": "B:right",
+            "files": {
+              "svg": "take-26-B-right.svg",
+              "png": "take-26-B-right.png"
+            },
+            "svgSha256": "9f091177b8dcc3aca859a7ba0d04539282b84c2f89edb75dc3512e4be0974a01",
+            "pngSha256": "c8aaefce87cf27ff7a524c45044da4072a64dea1a416b31fee46e8728214ed28",
+            "width": 520,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixture-release-15",
+      "title": "夹具 T 释放（joint 轮结束）",
+      "ok": true,
+      "detail": {
+        "occupationId": "OCC-joint-22"
+      }
+    },
+    {
+      "id": "withdrawal-scoped",
+      "title": "撤回仅收回 B-j-22（B:right 对 K 的联合私享）；A-j-21 与 B-s-21 仍有效",
+      "ok": true,
+      "detail": {
+        "withdrawn": "B-j-22",
+        "stillActive": [
+          "A-j-21",
+          "B-s-21"
+        ]
+      }
+    },
+    {
+      "id": "amendment-completed",
+      "title": "领件后授权收回已实际办理补注并取得收件回执",
+      "ok": true,
+      "detail": {
+        "amendmentId": "AM-29-K-27-joint",
+        "originalReceiptId": "K-27-joint",
+        "changes": [
+          {
+            "op": "withdraw-scope-annotation",
+            "credential": "B-j-22",
+            "removedScopes": [
+              "B:right"
+            ],
+            "effect": "授权自撤回时刻起失效；仅影响该授权对应范围"
+          },
+          {
+            "op": "retain-scope",
+            "scopes": [
+              "A:left"
+            ],
+            "effect": "其余授权范围与原领件凭据不变"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixture-bind-19",
+      "title": "夹具 T 实际绑定 solo",
+      "ok": true,
+      "detail": {
+        "occupationId": "OCC-solo-31",
+        "context": null
+      }
+    },
+    {
+      "id": "solo-fulfilled-after-consented-reschedule",
+      "title": "分支二：F 签署改期后，B 的独立预览在 [31,36] 下一轮用单件标准底板实际交付",
+      "ok": true,
+      "detail": {
+        "receipt": "F-35-solo",
+        "at": 35,
+        "rescheduleWindow": [
+          31,
+          36
+        ],
+        "consentId": "CONS-F-reschedule-22"
+      }
+    },
+    {
+      "id": "withdrawal-does-not-touch-solo",
+      "title": "t=28 撤回 B-j-22 不影响 B-s-21 对 F 的独立预览授权",
+      "ok": true,
+      "detail": {
+        "receipt": "F-35-solo"
+      }
+    },
+    {
+      "id": "fixture-signed-return",
+      "title": "独立预览拍完后夹具 T 凭 signed-release 实际归位",
+      "ok": true,
+      "detail": {
+        "occupationId": "OCC-solo-31",
+        "occupant": "solo",
+        "at": 35
+      }
+    },
+    {
+      "id": "fixture-bind-22",
+      "title": "夹具 T 实际绑定 P",
+      "ok": true,
+      "detail": {
+        "occupationId": "OCC-P-36",
+        "context": null
+      }
+    },
+    {
+      "id": "fixture-no-overlap",
+      "title": "所有夹具占用段在离散刻度上互不重叠",
+      "ok": true,
+      "detail": {
+        "intervals": [
+          {
+            "id": "OCC-joint-22",
+            "occupant": "joint",
+            "start": 22,
+            "end": 27
+          },
+          {
+            "id": "OCC-solo-31",
+            "occupant": "solo",
+            "start": 31,
+            "end": 35
+          },
+          {
+            "id": "OCC-P-36",
+            "occupant": "P",
+            "start": 36,
+            "end": 36
+          }
+        ],
+        "overlap": null
+      }
+    },
+    {
+      "id": "one-round-before-deadline",
+      "title": "夹具在交稿前窗口 [21,27] 只安排 1 轮取景",
+      "ok": true,
+      "detail": {
+        "roundsInWindow": [
+          {
+            "id": "OCC-joint-22",
+            "occupant": "joint",
+            "startAt": 22
+          }
+        ]
+      }
+    },
+    {
+      "id": "one-frame-cannot-serve-both-contracts",
+      "title": "独立预览=单件标准底板 single-b；联合目录=双件 relative-ab；同一画面不兑现两份原约",
+      "ok": true,
+      "detail": {
+        "captures": [
+          {
+            "takeId": "take-26",
+            "slot": "joint",
+            "plate": "relative-ab"
+          },
+          {
+            "takeId": "take-solo-35",
+            "slot": "solo",
+            "plate": "single-b"
+          }
+        ],
+        "platesByTake": [
+          [
+            "take-26",
+            "relative-ab"
+          ],
+          [
+            "take-solo-35",
+            "single-b"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "receipt-auth-K-27-joint",
+      "title": "回执 K-27-joint 领取时全部授权处于有效状态",
+      "ok": true,
+      "detail": {
+        "receipt": "K-27-joint",
+        "at": 27,
+        "authSnapshot": [
+          {
+            "id": "A-j-21",
+            "found": true,
+            "owner": "A",
+            "grantee": "K",
+            "purpose": "joint-private-catalog",
+            "segment": "A:left",
+            "scope": "joint-private",
+            "grantedAt": 22,
+            "withdrawnAt": null,
+            "stateAtDelivery": "active-at-delivery",
+            "sourceSeq": 7
+          },
+          {
+            "id": "B-j-22",
+            "found": true,
+            "owner": "B",
+            "grantee": "K",
+            "purpose": "joint-private-catalog",
+            "segment": "B:right",
+            "scope": "joint-private",
+            "grantedAt": 22,
+            "withdrawnAt": null,
+            "stateAtDelivery": "active-at-delivery",
+            "sourceSeq": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "receipt-auth-F-35-solo",
+      "title": "回执 F-35-solo 领取时全部授权处于有效状态",
+      "ok": true,
+      "detail": {
+        "receipt": "F-35-solo",
+        "at": 35,
+        "authSnapshot": [
+          {
+            "id": "B-s-21",
+            "found": true,
+            "owner": "B",
+            "grantee": "F",
+            "purpose": "independent-preview-private",
+            "segment": "B:right",
+            "scope": "private-preview",
+            "grantedAt": 21,
+            "withdrawnAt": null,
+            "stateAtDelivery": "active-at-delivery",
+            "sourceSeq": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "amendment-closed-AM-29-K-27-joint",
+      "title": "补注 AM-29-K-27-joint 已分发并取得回执",
+      "ok": true,
+      "detail": {
+        "amendmentId": "AM-29-K-27-joint",
+        "status": "received",
+        "receivedAt": 29
+      }
+    },
+    {
+      "id": "original-receipt-immutable-AM-29-K-27-joint",
+      "title": "补注不改变原领件凭据 K-27-joint 的哈希",
+      "ok": true,
+      "detail": {
+        "originalReceipt": "K-27-joint"
+      }
+    },
+    {
+      "id": "schedule-entry-P",
+      "title": "新拍摄单 P 进场时刻计算 36 与现场 bind 36 一致",
+      "ok": true,
+      "detail": {
+        "order": "P",
+        "requestedAt": 31,
+        "earliestEntryAt": 36,
+        "observedBindAt": 36,
+        "gate": [
+          "新单请求到达 t=31",
+          "t=31 夹具被其他占用段占满",
+          "t=32 夹具被其他占用段占满",
+          "t=33 夹具被其他占用段占满",
+          "t=34 夹具被其他占用段占满",
+          "t=35 夹具被其他占用段占满",
+          "夹具在 t=36 首次满足“已实归且可绑定”"
+        ],
+        "matchesObserved": true
+      }
+    }
+  ],
+  "chainVerify": {
+    "ok": true,
+    "count": 37
+  },
+  "deviceAudit": {
+    "source": "inputs.json (device-station streams)",
+    "cameraCount": 2,
+    "findings": [
+      {
+        "id": "plate-fact-streams",
+        "severity": "info",
+        "title": "底板在位与稳定角度由独立事实提供",
+        "detail": {
+          "mounted": [
+            {
+              "id": "plate-a",
+              "item": "ring-a",
+              "unit": "L",
+              "at": 2
+            },
+            {
+              "id": "plate-d",
+              "item": "ring-b",
+              "unit": "L",
+              "at": 18
+            },
+            {
+              "id": "plate-e",
+              "item": "ring-a",
+              "unit": "R",
+              "at": 20
+            }
+          ],
+          "settled": [
+            {
+              "id": "plate-b",
+              "unit": "L",
+              "angle": 45,
+              "span": [
+                8,
+                19
+              ],
+              "trigger": "t4"
+            },
+            {
+              "id": "plate-f",
+              "unit": "R",
+              "angle": 45,
+              "span": [
+                23,
+                27
+              ],
+              "trigger": "t5"
+            }
+          ],
+          "removed": [
+            {
+              "id": "plate-c",
+              "item": "ring-a",
+              "unit": "L",
+              "at": 16
+            }
+          ]
+        }
+      },
+      {
+        "id": "trigger-chain-plate-b",
+        "severity": "warning",
+        "title": "触发链 t4（plate-b）未闭合",
+        "detail": {
+          "plate": "plate-b",
+          "trigger": "t4",
+          "unit": "L",
+          "angle": 45,
+          "span": [
+            8,
+            19
+          ],
+          "frame": null,
+          "camera": null,
+          "cameraTriggerRef": null,
+          "unitMatch": null,
+          "frameLocalAtInSettledSpan": null,
+          "closed": false,
+          "verdict": "open",
+          "reason": "稳定角度有事实但没有同触发编号的帧"
+        }
+      },
+      {
+        "id": "trigger-chain-plate-f",
+        "severity": "ok",
+        "title": "触发链 t5（plate-f）闭合",
+        "detail": {
+          "plate": "plate-f",
+          "trigger": "t5",
+          "unit": "R",
+          "angle": 45,
+          "span": [
+            23,
+            27
+          ],
+          "frame": "f3",
+          "camera": "c-new",
+          "cameraTriggerRef": true,
+          "unitMatch": true,
+          "frameLocalAtInSettledSpan": true,
+          "closed": true,
+          "verdict": "closed",
+          "reason": "触发-稳定角度-帧三者闭合"
+        }
+      },
+      {
+        "id": "clock-reconciliation",
+        "severity": "info",
+        "title": "相机时钟偏移按台架时标解释",
+        "detail": [
+          {
+            "frame": "f2",
+            "camera": "c-legacy",
+            "localAt": 17,
+            "shutter": 21,
+            "delta": [
+              -2,
+              2
+            ],
+            "rigWindow": [
+              15,
+              19
+            ],
+            "hasTrigger": false,
+            "cameraTriggerRef": false,
+            "note": "按同一演练台架时标解释偏移带；无 triggerRef 的相机不能把帧回链到 settled 触发"
+          },
+          {
+            "frame": "f3",
+            "camera": "c-new",
+            "reconciled": false,
+            "reason": "无同步偏移记录"
+          }
+        ]
+      },
+      {
+        "id": "rights-s1",
+        "severity": "ok",
+        "title": "拍摄单 s1（ring-a/private）角度授权全覆盖",
+        "detail": {
+          "shoot": "s1",
+          "item": "ring-a",
+          "customer": "A",
+          "area": "private",
+          "required": [
+            0,
+            45
+          ],
+          "grantedAngles": [
+            0,
+            45
+          ],
+          "missing": [],
+          "covered": true
+        }
+      },
+      {
+        "id": "rights-s2",
+        "severity": "ok",
+        "title": "拍摄单 s2（ring-b/public）角度授权全覆盖",
+        "detail": {
+          "shoot": "s2",
+          "item": "ring-b",
+          "customer": "B",
+          "area": "public",
+          "required": [
+            0,
+            45
+          ],
+          "grantedAngles": [
+            0,
+            45
+          ],
+          "missing": [],
+          "covered": true
+        }
+      },
+      {
+        "id": "rights-s3",
+        "severity": "ok",
+        "title": "拍摄单 s3（ring-a/private）角度授权全覆盖",
+        "detail": {
+          "shoot": "s3",
+          "item": "ring-a",
+          "customer": null,
+          "area": "private",
+          "required": [
+            45
+          ],
+          "grantedAngles": [
+            0,
+            45
+          ],
+          "missing": [],
+          "covered": true
+        }
+      },
+      {
+        "id": "delivered-a1",
+        "severity": "ok",
+        "title": "已交预览 pre-a -> buyer-A 的授权与实物可查回",
+        "detail": {
+          "releaseId": "a1",
+          "kind": "delivered",
+          "package": "pre-a",
+          "recipient": "buyer-A",
+          "angles": [
+            0
+          ],
+          "delivery": {
+            "id": "pre-a",
+            "item": "ring-a",
+            "kind": "private",
+            "priorAngles": [
+              0
+            ]
+          },
+          "authorization": {
+            "item": "ring-a",
+            "for": "private",
+            "angles": [
+              0,
+              45
+            ]
+          },
+          "anglesWithinRights": true,
+          "pendingAngles": [
+            45,
+            45
+          ]
+        }
+      }
+    ],
+    "triggerChains": [
+      {
+        "plate": "plate-b",
+        "trigger": "t4",
+        "unit": "L",
+        "angle": 45,
+        "span": [
+          8,
+          19
+        ],
+        "frame": null,
+        "camera": null,
+        "cameraTriggerRef": null,
+        "unitMatch": null,
+        "frameLocalAtInSettledSpan": null,
+        "closed": false,
+        "verdict": "open",
+        "reason": "稳定角度有事实但没有同触发编号的帧"
+      },
+      {
+        "plate": "plate-f",
+        "trigger": "t5",
+        "unit": "R",
+        "angle": 45,
+        "span": [
+          23,
+          27
+        ],
+        "frame": "f3",
+        "camera": "c-new",
+        "cameraTriggerRef": true,
+        "unitMatch": true,
+        "frameLocalAtInSettledSpan": true,
+        "closed": true,
+        "verdict": "closed",
+        "reason": "触发-稳定角度-帧三者闭合"
+      }
+    ],
+    "clockReconciliation": [
+      {
+        "frame": "f2",
+        "camera": "c-legacy",
+        "localAt": 17,
+        "shutter": 21,
+        "delta": [
+          -2,
+          2
+        ],
+        "rigWindow": [
+          15,
+          19
+        ],
+        "hasTrigger": false,
+        "cameraTriggerRef": false,
+        "note": "按同一演练台架时标解释偏移带；无 triggerRef 的相机不能把帧回链到 settled 触发"
+      },
+      {
+        "frame": "f3",
+        "camera": "c-new",
+        "reconciled": false,
+        "reason": "无同步偏移记录"
+      }
+    ],
+    "rightsCoverage": [
+      {
+        "shoot": "s1",
+        "item": "ring-a",
+        "customer": "A",
+        "area": "private",
+        "required": [
+          0,
+          45
+        ],
+        "grantedAngles": [
+          0,
+          45
+        ],
+        "missing": [],
+        "covered": true
+      },
+      {
+        "shoot": "s2",
+        "item": "ring-b",
+        "customer": "B",
+        "area": "public",
+        "required": [
+          0,
+          45
+        ],
+        "grantedAngles": [
+          0,
+          45
+        ],
+        "missing": [],
+        "covered": true
+      },
+      {
+        "shoot": "s3",
+        "item": "ring-a",
+        "customer": null,
+        "area": "private",
+        "required": [
+          45
+        ],
+        "grantedAngles": [
+          0,
+          45
+        ],
+        "missing": [],
+        "covered": true
+      }
+    ],
+    "deliveredPreviews": [
+      {
+        "releaseId": "a1",
+        "kind": "delivered",
+        "package": "pre-a",
+        "recipient": "buyer-A",
+        "angles": [
+          0
+        ],
+        "delivery": {
+          "id": "pre-a",
+          "item": "ring-a",
+          "kind": "private",
+          "priorAngles": [
+            0
+          ]
+        },
+        "authorization": {
+          "item": "ring-a",
+          "for": "private",
+          "angles": [
+            0,
+            45
+          ]
+        },
+        "anglesWithinRights": true,
+        "pendingAngles": [
+          45,
+          45
+        ]
+      }
+    ],
+    "summary": {
+      "closedTriggerChains": [
+        "plate-f"
+      ],
+      "openTriggerChains": [
+        {
+          "plate": "plate-b",
+          "reason": "稳定角度有事实但没有同触发编号的帧"
+        }
+      ],
+      "deliveredPreviewCount": 1,
+      "chainOk": true
+    },
+    "inputHash": "6393460cf7e85c44749da4bbe99b898ca1b9a0eaa4715c6dedc73530256e1e1b"
+  }
+}
